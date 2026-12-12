@@ -1,6 +1,6 @@
 # Sunlight, the interactive study
 
-[Watch First Light](public/media/sunlight.mp4) · [English captions](public/media/sunlight.vtt) · 1 minute
+[Open the Space](https://huggingface.co/spaces/mahimnp/sunlight) · [Watch First Light](https://huggingface.co/spaces/mahimnp/sunlight#film) · [English captions](public/media/sunlight.vtt) · 1 minute
 
 Fly through a world made of paper. A warning says two spreadsheets are wrong. Would you change them? The film follows [case 509](../docs/cases.md#case-509). It plays on request, and you can follow the story with the sound off.
 
@@ -8,7 +8,7 @@ Start with six spreadsheets. Follow the €805 row, see why a wrong warning move
 
 ## Build from the public fork
 
-From this directory, use Python 3.11 or newer and a current Node.js release (tested with Node 26). The scripts find the [project](../README.md) one level up.
+Run these commands from this directory. The scripts find the [project](../README.md) one level up. The site build uses Python 3.11 or newer and Node.js 26. To match our files byte for byte, we used Python 3.13.18 and Node.js 26.14.0 on macOS. Python 3.12 can write a different operating system byte in the gzip header. The unpacked data matched in both builds.
 
 ```sh
 npm ci
@@ -25,7 +25,7 @@ npm run offline
 - `Sunlight.html` is a single file. Open it from disk in a current Chromium browser. This copy includes the grader and all the data.
 - `npm run dev` is the local editing view.
 
-When you know the public addresses, set `VITE_CODE_URL`, `VITE_MODEL_URL`, `VITE_DATA_URL` and `VITE_POST_URL` for the build. The page omits links with no destination. Build and packaging commands only write local files.
+The [entry page](index.html) carries the public links. The build and packaging commands only write local files.
 
 ## Check the experience
 

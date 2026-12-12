@@ -1,6 +1,6 @@
 ![Sunlight. The file was fine. The AI “fixed” it.](docs/sunlight.png)
 
-[Follow the file](https://huggingface.co/spaces/mahimnp/sunlight) · [Try a case](https://huggingface.co/spaces/mahimnp/sunlight#try) · [Model](https://huggingface.co/mahimnp/sunlight-ministral-8b) · [Training data](https://huggingface.co/datasets/mahimnp/sunlight-retry)
+[Follow the file](https://huggingface.co/spaces/mahimnp/sunlight) · [Watch 1 min](https://huggingface.co/spaces/mahimnp/sunlight#film) · [Try a case](https://huggingface.co/spaces/mahimnp/sunlight#try) · [Model](https://huggingface.co/mahimnp/sunlight-ministral-8b) · [Training data](https://huggingface.co/datasets/mahimnp/sunlight-retry)
 
 A reviewer questioned two spreadsheets. The AI decided to rewrite them before it saw the latest numbers. A row with €805 moved for no reason. [See the edit](docs/cases.md#case-509).
 

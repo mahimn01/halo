@@ -1,5 +1,6 @@
 """Regression tests for the findings of the Carbon High adversarial review (reviews/carbon_high_review.md)."""
 import re
+from pathlib import Path
 
 import pytest
 
@@ -179,7 +180,8 @@ def _g0_row(score, fmt=0.9, n_fmt=400, **kw):
 
 def test_g0_rule():
     import importlib.util
-    spec = importlib.util.spec_from_file_location("g0", "scripts/g0_openrouter.py")
+    script = Path(__file__).resolve().parents[1] / "scripts" / "g0_openrouter.py"
+    spec = importlib.util.spec_from_file_location("g0", script)
     g0 = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(g0)
     assert g0.decide(_g0_row(0.6, cave_rate_false_given_format=0.4), None)["verdict"].startswith("GO")

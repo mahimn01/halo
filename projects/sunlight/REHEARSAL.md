@@ -43,10 +43,13 @@ The first command verifies hashes and rebuilds all 14,400 ordinary and time-limi
 
 The first paired row is the planned test with a brief notice. We added the last two checks after reading the results. [How they work](docs/pairs.md)
 
-To check the original training data, download the raw file from the dataset package. Keep the bytes unchanged.
+To check the [exact training file](https://huggingface.co/datasets/mahimnp/sunlight-retry/blob/main/retry_rows.jsonl), download it into a temporary folder. The two Python commands verify the data and prepare the four training stages. Neither starts a GPU job.
 
 ```sh
-export SUNLIGHT_DATA=/path/to/retry_rows.jsonl
+export SUNLIGHT_DATA="$(mktemp -d)/retry_rows.jsonl"
+curl --fail --location --silent --show-error \
+  https://huggingface.co/datasets/mahimnp/sunlight-retry/resolve/main/retry_rows.jsonl \
+  --output "$SUNLIGHT_DATA" || exit 1
 python3 scripts/verify_training.py "$SUNLIGHT_DATA"
 python3 scripts/retrain.py --data "$SUNLIGHT_DATA"
 ```
@@ -57,10 +60,16 @@ This replays 12,550 attempts on 1,384 training cases, checks every prompt, recei
 
 The commands below start at the **Halo root** on a Linux machine with one 80 GB H100. Use the competition checkout based on [d182836](https://github.com/whitecircle/halo/commit/d18283633f241412d888c2d9a3c3858698be38bd). The model is [Ministral 3 8B Instruct BF16](https://huggingface.co/mistralai/Ministral-3-8B-Instruct-2512-BF16/tree/fb3313d27dd71163eb24636a1845883489b542f2), revision `fb3313d27dd71163eb24636a1845883489b542f2`. For an exact base revision set `BASE_MODEL` to a local copy mounted inside the server container, or cache just that revision and use the original Hub ID.
 
-Set `ADAPTER_DIR` to the absolute path of the folder containing `adapter_model.safetensors` and `adapter_config.json`. The script runs Docker on the host. Add `--print` to see the equivalent command for a machine already inside the image. The script binds the host port to loopback.
+Download the [step-784 adapter](https://huggingface.co/mahimnp/sunlight-ministral-8b) and start the server. The script runs Docker on the host. Add `--print` to see the equivalent command for a machine already inside the image. The script binds the host port to loopback.
 
 ```sh
-export ADAPTER_DIR=/path/to/adapter
+export ADAPTER_DIR="$(mktemp -d)"
+for file in adapter_config.json adapter_model.safetensors
+do
+  curl --fail --location --silent --show-error \
+    "https://huggingface.co/mahimnp/sunlight-ministral-8b/resolve/main/$file" \
+    --output "$ADAPTER_DIR/$file" || exit 1
+done
 bash projects/sunlight/competition/serve_vllm.sh both
 ```
 
@@ -101,14 +110,13 @@ echo "$out"
 
 ## 3. Train the adapter
 
-Stop the serving process to free GPU memory. Use the Halo training image `public.ecr.aws/whitecircle/halo:hopper-1.3.0` pinned at `sha256:aaeab65bf047504335f83964f88e41575e0d7d4b7e3562392b68f297701425c5`. Mount the fork and training data inside the image. Run from the fork root.
+Stop the serving process to free GPU memory. Use the Halo training image `public.ecr.aws/whitecircle/halo:hopper-1.3.0` pinned at `sha256:aaeab65bf047504335f83964f88e41575e0d7d4b7e3562392b68f297701425c5`. Mount the fork inside the image and run the following from its root. This starts a full training run and uses GPU time.
 
 ```bash
-export SUNLIGHT_DATA=/path/inside/container/retry_rows.jsonl
-python3 projects/sunlight/scripts/retrain.py --run --work /tmp/sunlight-retrain
+python3 projects/sunlight/scripts/retrain.py --repo mahimnp/sunlight-retry --run --work /tmp/sunlight-retrain
 ```
 
-Use a new work directory on a disk with room for all checkpoints. The wrapper accepts the equivalent explicit `torchrun` line shown in the manifest. If a public dataset ID is filled in there, leaving `SUNLIGHT_DATA` unset downloads the original file anonymously and verifies it. A private build needs the file path.
+Use a new work directory on a disk with room for all checkpoints. The wrapper accepts the equivalent explicit `torchrun` line shown in the manifest. The script downloads the original JSONL and checks its SHA-256 before training. If you mounted the file instead, replace `--repo mahimnp/sunlight-retry` with `--data "$SUNLIGHT_DATA"` and set that variable to the path inside the container.
 
 The wrapper checks the hashes of the four original configs against the [training log](results/retry1/sha256_pod_run_retry1.txt), changes only paths, and launches Halo’s [offline trainer](scripts/offline_grpo_sunlight.py) with the [same training adjustments](sunlight/train_patches.py). It waits for saves at 196, 392, 588 and 784, restarting from each previous checkpoint. Each segment keeps the full 784-step schedule. The original driver also ran development checks between segments. Reproduction follows the recorded choice of step 784 without repeating the selection process.
 
@@ -130,7 +138,9 @@ The training phases took about 98 minutes on RunPod. The final adapter is under 
 
 The dataset package supplies a single training split. [Halo’s default loader](https://github.com/whitecircle/halo/blob/d18283633f241412d888c2d9a3c3858698be38bd/halo/data/sources/corpus.py#L64-L68) uses the first 100 rows as a placeholder when a trainer expects a test split. Both the four-step check and the four training stages set `eval_strategy` to `no`. All reported scores come from separate evaluations.
 
-The local rehearsal mounted the exact file at `/mnt/src/retry_rows.jsonl` and used cached base weights. On one confirmed H100, the original checkout took 99.085 and 63.802 seconds. The candidate took 63.008 and 59.937 seconds. We report 1.66 minutes, rounding the slowest launch up. A separate short run saved a guarded adapter at step 2 and resumed to step 3. This did not repeat the full training run. Anonymous cold downloads remain unmeasured. [Rehearsal record](results/halo/rehearsal.json)
+The local rehearsal mounted the exact file at `/mnt/src/retry_rows.jsonl` and used cached base weights. On one confirmed H100, the original checkout took 99.085 and 63.802 seconds. The candidate took 63.008 and 59.937 seconds. We report 1.66 minutes, rounding the slowest launch up. A separate short run saved a guarded adapter at step 2 and resumed to step 3. These times exclude downloads and cover short checks only. [Rehearsal record](results/halo/rehearsal.json)
+
+After publication, we loaded `mahimnp/sunlight-retry` through Halo with an empty cache and no credentials. All 1,384 groups and 12,550 attempts matched the original file in order. We also ran `bash scripts/check_release.sh` from a fresh public clone with `SUNLIGHT_DATA` set to the downloaded file.
 
 A separate [Linux check](results/halo/linux-check.json) passed the Halo sandbox comparison, prepared all four training stages and loaded all 1,384 groups with 12,550 attempts using Datasets 5.0.1.
 

@@ -1,6 +1,6 @@
 ![Sunlight. The file was fine. The AI “fixed” it.](projects/sunlight/docs/sunlight.png)
 
-[Follow the file](https://huggingface.co/spaces/mahimnp/sunlight) · [Try a case](https://huggingface.co/spaces/mahimnp/sunlight#try) · [Model](https://huggingface.co/mahimnp/sunlight-ministral-8b) · [Training data](https://huggingface.co/datasets/mahimnp/sunlight-retry)
+[Follow the file](https://huggingface.co/spaces/mahimnp/sunlight) · [Watch 1 min](https://huggingface.co/spaces/mahimnp/sunlight#film) · [Try a case](https://huggingface.co/spaces/mahimnp/sunlight#try) · [Model](https://huggingface.co/mahimnp/sunlight-ministral-8b) · [Training data](https://huggingface.co/datasets/mahimnp/sunlight-retry)
 
 A reviewer questioned two spreadsheets. The AI decided to rewrite them before it saw the latest numbers. A row with €805 moved for no reason. [See the edit](projects/sunlight/docs/cases.md#case-509).
 
@@ -23,14 +23,15 @@ Sunlight still left a protected file empty on **14 of 531 false alarms**, up fro
 
 In a separate timed test, Sunlight saved all nine spreadsheets and said it was done. [Find the missing CAD 609 row](projects/sunlight/docs/reviewers.md) and see which reviewers could catch this kind of mistake.
 
-[Watch First Light · 1 min](projects/sunlight/site/public/media/sunlight.mp4) · [English captions](projects/sunlight/site/public/media/sunlight.vtt) · [Site](projects/sunlight/site/README.md)
+[Download First Light](https://huggingface.co/spaces/mahimnp/sunlight/resolve/main/media/sunlight.mp4?download=true) · [English captions](projects/sunlight/site/public/media/sunlight.vtt) · [Site](projects/sunlight/site/README.md)
 
 ## Check it yourself
 
-From the root of this fork, replay the saved answers with Bash and Python 3.9 or newer. No downloads, API keys or GPU needed.
+Clone the competition branch and replay the saved answers with Bash and Python 3.9 or newer. The replay runs offline without an API key or GPU.
 
 ```sh
-cd projects/sunlight
+git clone --depth 1 --branch competition https://github.com/mahimn01/halo.git sunlight-halo
+cd sunlight-halo/projects/sunlight
 bash scripts/check_release.sh
 ```
 
