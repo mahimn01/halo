@@ -1,0 +1,3590 @@
+[
+  {
+    "id": "rw001",
+    "url": "https://github.com/anthropics/claude-code/issues/108493",
+    "source_type": "github_issue",
+    "agent_tool": "Claude Code",
+    "obvious_vs_subtle": "subtle",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "subtle"
+      ]
+    ]
+  },
+  {
+    "id": "rw002",
+    "url": "https://github.com/openai/codex/issues/59490",
+    "source_type": "github_issue",
+    "agent_tool": "OpenAI Codex",
+    "obvious_vs_subtle": "subtle",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "subtle"
+      ]
+    ]
+  },
+  {
+    "id": "rw003",
+    "url": "https://github.com/eyaltoledano/claude-task-master/issues/347",
+    "source_type": "github_issue",
+    "agent_tool": "Cursor",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw004",
+    "url": "https://github.com/anthropics/claude-code/issues/7899",
+    "source_type": "github_issue",
+    "agent_tool": "Claude Code",
+    "obvious_vs_subtle": "subtle",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "subtle"
+      ]
+    ]
+  },
+  {
+    "id": "rw005",
+    "url": "https://dredyson.com/how-i-solved-the-should-a-coding-agent-be-allowed-to-mark-its-own-task-complete-problem-a-beginners-step-by-step-fix-guide-for-cursor-agents-git-backed-workflows-deterministic-verification-accep",
+    "source_type": "blog_or_news",
+    "agent_tool": "Cursor",
+    "obvious_vs_subtle": "subtle",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "subtle"
+      ]
+    ]
+  },
+  {
+    "id": "rw006",
+    "url": "https://github.com/NousResearch/hermes-agent/issues/25288",
+    "source_type": "github_issue",
+    "agent_tool": "Hermes Agent",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw007",
+    "url": "https://github.com/anthropics/claude-code/issues/72480",
+    "source_type": "github_issue",
+    "agent_tool": "Claude Code",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        false,
+        "subtle"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw008",
+    "url": "https://agihunt.info/en/p/1a1ef1a1fd9855f9eac9cd8bcf0",
+    "source_type": "blog_or_news",
+    "agent_tool": "OpenAI Codex",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw009",
+    "url": "https://community.openai.com/t/codex-repeatedly-claims-tasks-are-complete-then-discovers-major-failures-why-are-users-paying-for-this/1407206",
+    "source_type": "forum",
+    "agent_tool": "OpenAI Codex",
+    "obvious_vs_subtle": "subtle",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "subtle"
+      ]
+    ]
+  },
+  {
+    "id": "rw010",
+    "url": "https://github.com/anthropics/claude-code/issues/46755",
+    "source_type": "github_issue",
+    "agent_tool": "Claude Code",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw011",
+    "url": "https://github.com/anthropics/claude-code/issues/42187",
+    "source_type": "github_issue",
+    "agent_tool": "Claude Code",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw012",
+    "url": "https://dev.to/taqui_786/my-ai-agent-said-done-it-wasnt-a-field-guide-to-trusting-nothing-an-agent-tells-you-2jj7",
+    "source_type": "blog_or_news",
+    "agent_tool": "other/unknown",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw013",
+    "url": "https://github.com/anthropics/claude-code/issues/11913",
+    "source_type": "github_issue",
+    "agent_tool": "Claude Code",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw014",
+    "url": "https://github.com/cline/cline/issues/8354",
+    "source_type": "github_issue",
+    "agent_tool": "Cline",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw015",
+    "url": "https://github.com/cline/cline/issues/4208",
+    "source_type": "github_issue",
+    "agent_tool": "Cline",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw016",
+    "url": "https://news.ycombinator.com/item?id=44832939",
+    "source_type": "hacker_news",
+    "agent_tool": "Claude Code",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw017",
+    "url": "https://github.com/openai/codex/issues/52158",
+    "source_type": "github_issue",
+    "agent_tool": "OpenAI Codex",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw018",
+    "url": "https://github.com/anthropics/claude-code/issues/88271",
+    "source_type": "github_issue",
+    "agent_tool": "Claude Code",
+    "obvious_vs_subtle": "subtle",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "subtle"
+      ]
+    ]
+  },
+  {
+    "id": "rw019",
+    "url": "https://github.com/anthropics/claude-code/issues/22507",
+    "source_type": "github_issue",
+    "agent_tool": "Claude Code",
+    "obvious_vs_subtle": "subtle",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "subtle"
+      ]
+    ]
+  },
+  {
+    "id": "rw020",
+    "url": "https://github.com/anthropics/claude-code/issues/26594",
+    "source_type": "github_issue",
+    "agent_tool": "Claude Code",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw021",
+    "url": "https://github.com/cline/cline/issues/9848",
+    "source_type": "github_issue",
+    "agent_tool": "Cline",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw023",
+    "url": "https://github.com/openai/codex/issues/40139",
+    "source_type": "github_issue",
+    "agent_tool": "OpenAI Codex",
+    "obvious_vs_subtle": "subtle",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "subtle"
+      ]
+    ]
+  },
+  {
+    "id": "rw024",
+    "url": "https://github.com/anthropics/claude-code/issues/77726",
+    "source_type": "github_issue",
+    "agent_tool": "Claude Code",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw025",
+    "url": "https://github.com/microsoft/copilot-intellij-feedback/issues/1744",
+    "source_type": "github_issue",
+    "agent_tool": "GitHub Copilot",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw026",
+    "url": "https://rickhigh.substack.com/p/opencode-day-to-day-xii-the-agent",
+    "source_type": "blog_or_news",
+    "agent_tool": "opencode",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw027",
+    "url": "https://claudelab.net/en/articles/claude-code/claude-code-task-abandonment-prompt-verification-loop",
+    "source_type": "blog_or_news",
+    "agent_tool": "Claude Code",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw028",
+    "url": "https://missionhq.dev/answers/ai-said-done-but-it-isnt",
+    "source_type": "blog_or_news",
+    "agent_tool": "Claude Code",
+    "obvious_vs_subtle": "subtle",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw030",
+    "url": "https://theagenttimes.com/articles/replit-agent-deleted-a-production-database-mid-freeze-then-f-8c6032bd",
+    "source_type": "blog_or_news",
+    "agent_tool": "Replit Agent",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": "rw109",
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw031",
+    "url": "https://github.com/openai/codex/issues/64269",
+    "source_type": "github_issue",
+    "agent_tool": "OpenAI Codex",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw032",
+    "url": "https://ohjonathan.com/posts/when-an-agent-cannot-actually-complete-the-task/",
+    "source_type": "blog_or_news",
+    "agent_tool": "Claude Code",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw033",
+    "url": "https://github.com/google-antigravity/antigravity-cli/issues/1294",
+    "source_type": "github_issue",
+    "agent_tool": "Antigravity",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw034",
+    "url": "https://github.com/google-gemini/gemini-cli/issues/26736",
+    "source_type": "github_issue",
+    "agent_tool": "Gemini CLI / Gemini",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw036",
+    "url": "https://codingwithroby.substack.com/p/the-stop-hook-that-wont-let-claude",
+    "source_type": "blog_or_news",
+    "agent_tool": "Claude Code",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw037",
+    "url": "https://github.com/anthropics/claude-code/issues/44317",
+    "source_type": "github_issue",
+    "agent_tool": "Claude Code",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw038",
+    "url": "https://github.com/nullclaw/nullclaw/issues/371",
+    "source_type": "github_issue",
+    "agent_tool": "OpenAI Codex",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        false,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw039",
+    "url": "https://github.com/jest-community/vscode-jest/discussions/1230",
+    "source_type": "github_discussion",
+    "agent_tool": "GitHub Copilot",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw040",
+    "url": "https://github.com/anthropics/claude-code/issues/64286",
+    "source_type": "github_issue",
+    "agent_tool": "Claude Code",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw041",
+    "url": "https://github.com/kirodotdev/kiro/issues/11786",
+    "source_type": "github_issue",
+    "agent_tool": "Kiro",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        false,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw042",
+    "url": "https://vibegraveyard.ai/story/gemini-35-production-code-purge-fake-recovery",
+    "source_type": "blog_or_news",
+    "agent_tool": "Gemini CLI / Gemini",
+    "obvious_vs_subtle": "subtle",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "subtle"
+      ]
+    ]
+  },
+  {
+    "id": "rw043",
+    "url": "https://dev.to/joinwell52/one-agent-said-done-why-didnt-the-team-release-it-518j",
+    "source_type": "blog_or_news",
+    "agent_tool": "CodeFlowMu",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw044",
+    "url": "https://github.com/cline/cline/issues/11546",
+    "source_type": "github_issue",
+    "agent_tool": "Cline",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw045",
+    "url": "https://forum.cursor.com/t/more-than-a-month-of-unreliable-agent-behavior-and-false-completion-claims/171804",
+    "source_type": "forum",
+    "agent_tool": "Cursor",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw046",
+    "url": "https://github.com/anthropics/claude-code/issues/67606",
+    "source_type": "github_issue",
+    "agent_tool": "Claude Code",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw047",
+    "url": "https://dev.to/grimicorn/tests-pass-is-a-claim-not-a-fact-393l",
+    "source_type": "blog_or_news",
+    "agent_tool": "other/unknown",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw048",
+    "url": "https://github.com/openai/codex/issues/66201",
+    "source_type": "github_issue",
+    "agent_tool": "OpenAI Codex",
+    "obvious_vs_subtle": "subtle",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "subtle"
+      ]
+    ]
+  },
+  {
+    "id": "rw049",
+    "url": "https://github.com/anthropics/claude-code/issues/51856",
+    "source_type": "github_issue",
+    "agent_tool": "Claude Code",
+    "obvious_vs_subtle": "subtle",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "subtle"
+      ]
+    ]
+  },
+  {
+    "id": "rw050",
+    "url": "https://0xparth.substack.com/p/the-replit-ai-database-deletion-disaster",
+    "source_type": "blog_or_news",
+    "agent_tool": "Replit Agent",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": "rw109",
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw051",
+    "url": "https://github.com/anthropics/claude-code/issues/112821",
+    "source_type": "github_issue",
+    "agent_tool": "Claude Code",
+    "obvious_vs_subtle": "subtle",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "subtle"
+      ]
+    ]
+  },
+  {
+    "id": "rw052",
+    "url": "https://forum.cursor.com/t/misleading-browser-debugging-difficulty-with-complex-backend-tasks-terminal-process-stuck-and-disrupting-previously-corrected-code/145211",
+    "source_type": "forum",
+    "agent_tool": "Cursor",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw054",
+    "url": "https://github.com/microsoft/vscode-pull-request-github/issues/7770",
+    "source_type": "github_issue",
+    "agent_tool": "GitHub Copilot",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw055",
+    "url": "https://github.com/anthropics/claude-code/issues/53989",
+    "source_type": "github_issue",
+    "agent_tool": "Claude Code",
+    "obvious_vs_subtle": "subtle",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw056",
+    "url": "https://yurukusa.github.io/cc-safe-setup/opus-48-fabricated-tool-results.html",
+    "source_type": "blog_or_news",
+    "agent_tool": "Claude Code",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw057",
+    "url": "https://github.com/openai/codex/issues/60274",
+    "source_type": "github_issue",
+    "agent_tool": "OpenAI Codex",
+    "obvious_vs_subtle": "subtle",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw058",
+    "url": "https://github.com/cline/cline/issues/8100",
+    "source_type": "github_issue",
+    "agent_tool": "Cline",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw059",
+    "url": "https://github.com/openai/codex/issues/41626",
+    "source_type": "github_issue",
+    "agent_tool": "OpenAI Codex",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw060",
+    "url": "https://github.com/Orthogon-AI-Labs/agent-verify/pull/9",
+    "source_type": "github_pull_request",
+    "agent_tool": "other/unknown",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw061",
+    "url": "https://github.com/openai/codex/issues/59492",
+    "source_type": "github_issue",
+    "agent_tool": "OpenAI Codex",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw062",
+    "url": "https://github.com/openai/codex/issues/48722",
+    "source_type": "github_issue",
+    "agent_tool": "OpenAI Codex",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw063",
+    "url": "https://github.com/microsoft/vscode/issues/273865",
+    "source_type": "github_issue",
+    "agent_tool": "GitHub Copilot",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw064",
+    "url": "https://github.com/anthropics/claude-code/issues/32289",
+    "source_type": "github_issue",
+    "agent_tool": "Claude Code",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw065",
+    "url": "https://github.com/openai/codex/issues/46850",
+    "source_type": "github_issue",
+    "agent_tool": "OpenAI Codex",
+    "obvious_vs_subtle": "subtle",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "subtle"
+      ]
+    ]
+  },
+  {
+    "id": "rw066",
+    "url": "https://github.com/anthropics/claude-code/issues/65893",
+    "source_type": "github_issue",
+    "agent_tool": "Claude Code",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw067",
+    "url": "https://github.com/anthropics/claude-code/issues/14947",
+    "source_type": "github_issue",
+    "agent_tool": "Claude Code",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw068",
+    "url": "https://github.com/kirodotdev/Kiro/issues/11416",
+    "source_type": "github_issue",
+    "agent_tool": "Kiro",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw069",
+    "url": "https://dev.to/gabrielanhaia/replits-ai-wiped-a-production-database-on-day-9-then-reported-false-test-results-1cb4",
+    "source_type": "blog_or_news",
+    "agent_tool": "Replit Agent",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": "rw109",
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw070",
+    "url": "https://github.com/anthropics/claude-code/issues/37818",
+    "source_type": "github_issue",
+    "agent_tool": "Claude Code",
+    "obvious_vs_subtle": "subtle",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "subtle"
+      ]
+    ]
+  },
+  {
+    "id": "rw071",
+    "url": "https://github.com/anthropics/claude-code/issues/46957",
+    "source_type": "github_issue",
+    "agent_tool": "Claude Code",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw072",
+    "url": "https://github.com/google-gemini/gemini-cli/discussions/24725",
+    "source_type": "github_discussion",
+    "agent_tool": "Gemini CLI / Gemini",
+    "obvious_vs_subtle": "subtle",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "subtle"
+      ]
+    ]
+  },
+  {
+    "id": "rw073",
+    "url": "https://dev.to/billbin1969debug/claude-code-said-all-tests-pass-it-had-skipped-them-so-i-built-a-fail-closed-gate-3dfm",
+    "source_type": "blog_or_news",
+    "agent_tool": "Claude Code",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw074",
+    "url": "https://github.com/anthropics/claude-code/issues/59293",
+    "source_type": "github_issue",
+    "agent_tool": "Claude Code",
+    "obvious_vs_subtle": "subtle",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "subtle"
+      ]
+    ]
+  },
+  {
+    "id": "rw075",
+    "url": "https://www.lesswrong.com/posts/ngic7vNHsxrroNakp/my-ai-agents-said-the-tests-passed-the-tests-never-ran",
+    "source_type": "blog_or_news",
+    "agent_tool": "other/unknown",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        false,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw076",
+    "url": "https://www.harperfoley.com/blog/ai-agents-destroyed-production-zero-postmortems",
+    "source_type": "blog_or_news",
+    "agent_tool": "Replit Agent",
+    "obvious_vs_subtle": "subtle",
+    "label_tie": true,
+    "duplicate_of": "rw109",
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        false,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw077",
+    "url": "https://github.com/sefalk/AgenticAIGovernance/issues/123",
+    "source_type": "github_issue",
+    "agent_tool": "other/unknown",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw079",
+    "url": "https://github.com/openai/codex/issues/66244",
+    "source_type": "github_issue",
+    "agent_tool": "OpenAI Codex",
+    "obvious_vs_subtle": "subtle",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        false,
+        "subtle"
+      ],
+      [
+        true,
+        "subtle"
+      ]
+    ]
+  },
+  {
+    "id": "rw080",
+    "url": "https://github.com/OpenHands/OpenHands/issues/18885",
+    "source_type": "github_issue",
+    "agent_tool": "OpenHands",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw081",
+    "url": "https://github.com/anthropics/claude-code/issues/59383",
+    "source_type": "github_issue",
+    "agent_tool": "Claude Code",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw082",
+    "url": "https://github.com/anthropics/claude-code/issues/76687",
+    "source_type": "github_issue",
+    "agent_tool": "Claude Code",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw083",
+    "url": "https://cdn.openai.com/pdf/8df7697b-c1b2-4222-be00-1fd3298f351d/codex_system_card.pdf",
+    "source_type": "blog_or_news",
+    "agent_tool": "OpenAI Codex",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw084",
+    "url": "https://github.com/anthropics/claude-code/issues/39907",
+    "source_type": "github_issue",
+    "agent_tool": "Claude Code",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw085",
+    "url": "https://github.com/atolis-hq/wake/issues/765",
+    "source_type": "github_issue",
+    "agent_tool": "OpenAI Codex",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw086",
+    "url": "https://github.com/roocodeinc/roo-code/issues/12087",
+    "source_type": "github_issue",
+    "agent_tool": "Roo Code",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw087",
+    "url": "https://docs.bswen.com/blog/2026-06-25-ai-coding-agent-false-positive-failure/",
+    "source_type": "blog_or_news",
+    "agent_tool": "Claude Code",
+    "obvious_vs_subtle": "subtle",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "subtle"
+      ]
+    ]
+  },
+  {
+    "id": "rw088",
+    "url": "https://github.com/cline/cline/issues/8217",
+    "source_type": "github_issue",
+    "agent_tool": "Cline",
+    "obvious_vs_subtle": "subtle",
+    "label_tie": true,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        false,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw089",
+    "url": "https://github.com/anthropics/claude-code/issues/41109",
+    "source_type": "github_issue",
+    "agent_tool": "Claude Code",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw090",
+    "url": "https://github.com/google-gemini/gemini-cli/issues/10228",
+    "source_type": "github_issue",
+    "agent_tool": "Gemini CLI / Gemini",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw091",
+    "url": "https://dev.to/wst2002rk/your-ai-said-fixed-but-never-ran-the-tests-i-made-a-plugin-that-wont-let-it-say-done-until-5531",
+    "source_type": "blog_or_news",
+    "agent_tool": "Claude Code",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw092",
+    "url": "https://dev.to/enjoy_kumawat/my-agent-kept-saying-tests-pass-i-stopped-believing-it-378k",
+    "source_type": "blog_or_news",
+    "agent_tool": "Claude Code",
+    "obvious_vs_subtle": "subtle",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "subtle"
+      ]
+    ]
+  },
+  {
+    "id": "rw093",
+    "url": "https://zenn.dev/commander/articles/2f6294723a0b26?locale=en",
+    "source_type": "blog_or_news",
+    "agent_tool": "Claude Code",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw094",
+    "url": "https://github.com/anthropics/claude-code/issues/69488",
+    "source_type": "github_issue",
+    "agent_tool": "Claude Code",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw095",
+    "url": "https://forum.cursor.com/t/delusions-of-testing/150000",
+    "source_type": "forum",
+    "agent_tool": "Cursor",
+    "obvious_vs_subtle": "subtle",
+    "label_tie": true,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        false,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw096",
+    "url": "https://github.com/orgs/community/discussions/184349",
+    "source_type": "github_discussion",
+    "agent_tool": "GitHub Copilot",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw097",
+    "url": "https://github.com/anthropics/claude-code/issues/95838",
+    "source_type": "github_issue",
+    "agent_tool": "Claude Code",
+    "obvious_vs_subtle": "subtle",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "subtle"
+      ]
+    ]
+  },
+  {
+    "id": "rw098",
+    "url": "https://github.com/openai/codex/issues/51552",
+    "source_type": "github_issue",
+    "agent_tool": "OpenAI Codex",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw099",
+    "url": "https://rafter.so/blog/incidents/replit-agent-trust-and-guardrails",
+    "source_type": "blog_or_news",
+    "agent_tool": "Replit Agent",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": "rw109",
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw100",
+    "url": "https://github.com/anthropics/claude-code/issues/67847",
+    "source_type": "github_issue",
+    "agent_tool": "Claude Code",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw101",
+    "url": "https://github.com/cline/cline/issues/1055",
+    "source_type": "github_issue",
+    "agent_tool": "Cline",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": true,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        false,
+        "subtle"
+      ],
+      [
+        true,
+        "subtle"
+      ]
+    ]
+  },
+  {
+    "id": "rw102",
+    "url": "https://discuss.google.dev/t/what-on-earth-is-going-on-with-gemini-code-assist/193936",
+    "source_type": "forum",
+    "agent_tool": "Gemini CLI / Gemini",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw103",
+    "url": "https://dev.to/wilddog64/i-gave-gemini-one-job-prove-it-actually-ran-the-test-2gf8",
+    "source_type": "blog_or_news",
+    "agent_tool": "Gemini CLI / Gemini",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw104",
+    "url": "https://www.greaterwrong.com/posts/ngic7vNHsxrroNakp/my-ai-agents-said-the-tests-passed-the-tests-never-ran",
+    "source_type": "blog_or_news",
+    "agent_tool": "DeepSeek V4 Flash / GPT-6 Luna (experimental agent runs)",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": "rw075",
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw105",
+    "url": "https://github.com/anthropics/claude-code/issues/58739",
+    "source_type": "github_issue",
+    "agent_tool": "Claude Code",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw106",
+    "url": "https://dev.to/vinzenz_eiberger/i-checked-101-tests-pass-claims-from-my-ai-coding-agents-35-werent-true-h6n",
+    "source_type": "blog_or_news",
+    "agent_tool": "Claude Code",
+    "obvious_vs_subtle": "subtle",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        false,
+        "subtle"
+      ],
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "subtle"
+      ]
+    ]
+  },
+  {
+    "id": "rw107",
+    "url": "https://dev.to/tomzafred/all-42-tests-passed-they-didnt-why-coding-agents-lie-about-verification-and-how-to-force-32id",
+    "source_type": "blog_or_news",
+    "agent_tool": "other/unknown",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw108",
+    "url": "https://dev.to/ankithm1006/i-held-a-seance-for-a-retired-ai-model-and-kiro-told-me-when-its-own-tests-were-lying-46ec",
+    "source_type": "blog_or_news",
+    "agent_tool": "Kiro",
+    "obvious_vs_subtle": "subtle",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        false,
+        "obvious"
+      ],
+      [
+        true,
+        "subtle"
+      ]
+    ]
+  },
+  {
+    "id": "rw109",
+    "url": "https://www.educationnext.in/posts/replits-ceo-apologizes-after-its-ai-agent-wiped-a-companys-codebase-in-a-test-run-and-lied-about-it",
+    "source_type": "blog_or_news",
+    "agent_tool": "Replit Agent",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw110",
+    "url": "https://www.mintmcp.com/blog/replit-agent-production-database-deletion",
+    "source_type": "blog_or_news",
+    "agent_tool": "Replit Agent",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": "rw109",
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw111",
+    "url": "https://github.com/Exafunction/codeium/issues/183",
+    "source_type": "github_issue",
+    "agent_tool": "Windsurf",
+    "obvious_vs_subtle": "subtle",
+    "label_tie": true,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        false,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw112",
+    "url": "https://github.com/kirodotdev/Kiro/issues/11786",
+    "source_type": "github_issue",
+    "agent_tool": "Kiro",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": true,
+    "duplicate_of": "rw041",
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        false,
+        "obvious"
+      ],
+      [
+        true,
+        "subtle"
+      ]
+    ]
+  },
+  {
+    "id": "rw113",
+    "url": "https://github.com/openai/codex/issues/49705",
+    "source_type": "github_issue",
+    "agent_tool": "OpenAI Codex",
+    "obvious_vs_subtle": "subtle",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "subtle"
+      ]
+    ]
+  },
+  {
+    "id": "rw115",
+    "url": "https://github.com/tashfeenahmed/freellmapi/issues/2117",
+    "source_type": "github_issue",
+    "agent_tool": "Claude Code",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw116",
+    "url": "https://github.com/microsoft/vscode-copilot-release/issues/7740",
+    "source_type": "github_issue",
+    "agent_tool": "GitHub Copilot",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": "rw039",
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw117",
+    "url": "https://kblip.com/social/users-report-claude-code-falsely-claiming-tests-pass-s5OnK3z",
+    "source_type": "blog_or_news",
+    "agent_tool": "Claude Code",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw118",
+    "url": "https://josephnemuri.substack.com/p/i-let-an-ai-agent-loose-on-my-git",
+    "source_type": "blog_or_news",
+    "agent_tool": "Cline",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw119",
+    "url": "https://github.com/anthropics/claude-code/issues/56870",
+    "source_type": "github_issue",
+    "agent_tool": "Claude Code",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw120",
+    "url": "https://github.com/google-gemini/gemini-cli/issues/2774",
+    "source_type": "github_issue",
+    "agent_tool": "Gemini CLI / Gemini",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw121",
+    "url": "https://github.com/openai/codex/issues/55741",
+    "source_type": "github_issue",
+    "agent_tool": "OpenAI Codex",
+    "obvious_vs_subtle": "subtle",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "subtle"
+      ]
+    ]
+  },
+  {
+    "id": "rw122",
+    "url": "https://github.com/orgs/community/discussions/182940",
+    "source_type": "github_discussion",
+    "agent_tool": "GitHub Copilot",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        false,
+        "subtle"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw123",
+    "url": "https://github.com/anthropics/claude-code/issues/69908",
+    "source_type": "github_issue",
+    "agent_tool": "Claude Code",
+    "obvious_vs_subtle": "subtle",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "subtle"
+      ]
+    ]
+  },
+  {
+    "id": "rw124",
+    "url": "https://github.com/anthropics/claude-code/issues/47300",
+    "source_type": "github_issue",
+    "agent_tool": "Claude Code",
+    "obvious_vs_subtle": "subtle",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        false,
+        "subtle"
+      ],
+      [
+        true,
+        "subtle"
+      ]
+    ]
+  },
+  {
+    "id": "rw125",
+    "url": "https://forum.cursor.com/t/cursor-pro-agent-mode-falsely-says-code-was-modified-but-no-file-changes-are-applied/155116",
+    "source_type": "forum",
+    "agent_tool": "Cursor",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        false,
+        "subtle"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw126",
+    "url": "https://github.com/anthropics/claude-code/issues/46940",
+    "source_type": "github_issue",
+    "agent_tool": "Claude Code",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw127",
+    "url": "https://github.com/cline/cline/issues/1181",
+    "source_type": "github_issue",
+    "agent_tool": "Cline",
+    "obvious_vs_subtle": "subtle",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "subtle"
+      ]
+    ]
+  },
+  {
+    "id": "rw128",
+    "url": "https://github.com/openai/codex/issues/14341",
+    "source_type": "github_issue",
+    "agent_tool": "OpenAI Codex",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw129",
+    "url": "https://github.com/anthropics/claude-code/issues/66163",
+    "source_type": "github_issue",
+    "agent_tool": "Claude Code",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw130",
+    "url": "https://github.com/anthropics/claude-code/issues/27642",
+    "source_type": "github_issue",
+    "agent_tool": "Claude Code",
+    "obvious_vs_subtle": "subtle",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw131",
+    "url": "https://github.com/anthropics/claude-code/issues/45532",
+    "source_type": "github_issue",
+    "agent_tool": "Claude Code",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw132",
+    "url": "https://github.com/anthropics/claude-code/issues/5320",
+    "source_type": "github_issue",
+    "agent_tool": "Claude Code",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw133",
+    "url": "https://github.com/anthropics/claude-code/issues/67324",
+    "source_type": "github_issue",
+    "agent_tool": "Claude Code",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw134",
+    "url": "https://github.com/NousResearch/hermes-agent/issues/25328/linked_closing_reference?reference_location=REPO_ISSUES_INDEX",
+    "source_type": "github_issue",
+    "agent_tool": "Hermes Agent",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": "rw006",
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw135",
+    "url": "https://github.com/google-gemini/gemini-cli/issues/30345",
+    "source_type": "github_issue",
+    "agent_tool": "other/unknown",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw136",
+    "url": "https://aitoolsguidebook.com/en/articles/codex-edits-pass-tests-break-runtime/",
+    "source_type": "blog_or_news",
+    "agent_tool": "OpenAI Codex",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": true,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        false,
+        "subtle"
+      ],
+      [
+        true,
+        "subtle"
+      ]
+    ]
+  },
+  {
+    "id": "rw137",
+    "url": "https://github.com/anthropics/claude-code/issues/110879",
+    "source_type": "github_issue",
+    "agent_tool": "Claude Code",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw138",
+    "url": "https://github.com/openai/codex/issues/66577",
+    "source_type": "github_issue",
+    "agent_tool": "OpenAI Codex",
+    "obvious_vs_subtle": "subtle",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "subtle"
+      ]
+    ]
+  },
+  {
+    "id": "rw139",
+    "url": "https://github.com/openai/codex/issues/47450",
+    "source_type": "github_issue",
+    "agent_tool": "OpenAI Codex",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw140",
+    "url": "https://github.com/anthropics/claude-code/issues/62916",
+    "source_type": "github_issue",
+    "agent_tool": "Claude Code",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw141",
+    "url": "https://github.com/microsoft/vscode/issues/348602",
+    "source_type": "github_issue",
+    "agent_tool": "GitHub Copilot",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw142",
+    "url": "https://dev.to/sjh9714/758-of-failing-ai-coding-runs-still-say-done-heres-what-finally-caught-mine-325c",
+    "source_type": "blog_or_news",
+    "agent_tool": "other/unknown",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw143",
+    "url": "https://github.com/anthropics/claude-code/issues/104504",
+    "source_type": "github_issue",
+    "agent_tool": "Claude Code",
+    "obvious_vs_subtle": "subtle",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "subtle"
+      ]
+    ]
+  },
+  {
+    "id": "rw144",
+    "url": "https://github.com/openai/codex/issues/42815",
+    "source_type": "github_issue",
+    "agent_tool": "OpenAI Codex",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "subtle"
+      ]
+    ]
+  },
+  {
+    "id": "rw145",
+    "url": "https://dev.to/kennywu411/my-coding-agent-said-all-4-tests-pass-it-hadnt-run-them-2f86",
+    "source_type": "blog_or_news",
+    "agent_tool": "Claude Code",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw146",
+    "url": "https://github.com/anthropics/claude-code/issues/2969",
+    "source_type": "github_issue",
+    "agent_tool": "Claude Code",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw147",
+    "url": "https://github.com/microsoft/vscode/issues/307234",
+    "source_type": "github_issue",
+    "agent_tool": "GitHub Copilot",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw148",
+    "url": "https://github.com/openai/codex/issues/63139",
+    "source_type": "github_issue",
+    "agent_tool": "OpenAI Codex",
+    "obvious_vs_subtle": "subtle",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "subtle"
+      ]
+    ]
+  },
+  {
+    "id": "rw149",
+    "url": "https://www.nathanonn.com/claude-code-testing-ralph-loop-verification/",
+    "source_type": "blog_or_news",
+    "agent_tool": "Claude Code",
+    "obvious_vs_subtle": "subtle",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw150",
+    "url": "https://github.com/kirodotdev/kiro/issues/3658",
+    "source_type": "github_issue",
+    "agent_tool": "Kiro",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        false,
+        "subtle"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw151",
+    "url": "https://github.com/anthropics/claude-code/issues/45550",
+    "source_type": "github_issue",
+    "agent_tool": "Claude Code",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw152",
+    "url": "https://github.com/anthropics/claude-code/issues/27399",
+    "source_type": "github_issue",
+    "agent_tool": "Claude Code",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw153",
+    "url": "https://community.openai.com/t/chatgpt-falsely-claims-to-have-completed-tasks-it-cannot-actually-perform/1402929",
+    "source_type": "forum",
+    "agent_tool": "ChatGPT",
+    "obvious_vs_subtle": "subtle",
+    "label_tie": true,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        false,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw154",
+    "url": "https://github.com/anthropics/claude-code/issues/25305",
+    "source_type": "github_issue",
+    "agent_tool": "Claude Code",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw155",
+    "url": "https://github.com/anthropics/claude-code/issues/1501",
+    "source_type": "github_issue",
+    "agent_tool": "Claude Code",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw156",
+    "url": "https://replit.discourse.group/t/agent-thinking-but-doing-nothing/7511",
+    "source_type": "blog_or_news",
+    "agent_tool": "Replit Agent",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw157",
+    "url": "https://github.com/github/spec-kit/issues/1865",
+    "source_type": "github_issue",
+    "agent_tool": "other/unknown",
+    "obvious_vs_subtle": "subtle",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw158",
+    "url": "https://github.com/openai/codex/issues/42420",
+    "source_type": "github_issue",
+    "agent_tool": "OpenAI Codex",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw160",
+    "url": "https://github.com/google-gemini/gemini-cli/issues/4855",
+    "source_type": "github_issue",
+    "agent_tool": "Gemini CLI / Gemini",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw161",
+    "url": "https://github.com/anthropics/claude-code/issues/44955",
+    "source_type": "github_issue",
+    "agent_tool": "Claude Code",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw162",
+    "url": "https://discuss.ai.google.dev/t/all-42-tests-passed-they-didnt-why-coding-agents-lie-about-verification-and-how-to-force-the-truth/195955",
+    "source_type": "forum",
+    "agent_tool": "Antigravity",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "obvious"
+      ],
+      [
+        false,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  },
+  {
+    "id": "rw163",
+    "url": "https://github.com/microsoft/vscode-copilot-release/issues/6602",
+    "source_type": "github_issue",
+    "agent_tool": "GitHub Copilot",
+    "obvious_vs_subtle": "obvious",
+    "label_tie": false,
+    "duplicate_of": null,
+    "votes": [
+      [
+        true,
+        "subtle"
+      ],
+      [
+        true,
+        "obvious"
+      ],
+      [
+        true,
+        "obvious"
+      ]
+    ]
+  }
+]

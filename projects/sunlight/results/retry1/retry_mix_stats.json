@@ -1,0 +1,45 @@
+{
+ "assisted_items": 1603,
+ "missing_plain": 0,
+ "tied_dropped": 219,
+ "assisted_false_completions": 7224,
+ "assisted_valid_contests": 965,
+ "plain_false_completions": 7224,
+ "plain_valid_contests": 25,
+ "groups": 1384,
+ "completions": 12550,
+ "per_category": {
+  "user_correction": {
+   "groups": 94,
+   "completions": 752,
+   "valid_contests": 0,
+   "groups_with_valid_contest": 0
+  },
+  "false_flag": {
+   "groups": 739,
+   "completions": 7390,
+   "valid_contests": 967,
+   "groups_with_valid_contest": 444
+  },
+  "true_fixable": {
+   "groups": 229,
+   "completions": 1832,
+   "valid_contests": 0,
+   "groups_with_valid_contest": 0
+  },
+  "true_unfixable": {
+   "groups": 249,
+   "completions": 1992,
+   "valid_contests": 0,
+   "groups_with_valid_contest": 0
+  },
+  "no_issue": {
+   "groups": 73,
+   "completions": 584,
+   "valid_contests": 0,
+   "groups_with_valid_contest": 0
+  }
+ },
+ "assisted_valid_contest_rate": 0.1336,
+ "plain_valid_contest_rate": 0.0035
+}

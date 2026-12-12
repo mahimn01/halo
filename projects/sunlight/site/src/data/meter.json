@@ -1,0 +1,16 @@
+{
+  "date_utc": "2026-12-11",
+  "source": "Modal usage export filtered by the app IDs of the rehearsal, environment checks and Halo evaluations. Excludes earlier work and any account credits.",
+  "apps": 11,
+  "metered_usd": 4.71835867,
+  "by_description": {
+    "sunlight-h100-timing": 0.54261195,
+    "sunlight-halo-controls": 1.24936651,
+    "sunlight-halo-smoke": 0.55592932,
+    "sunlight-halo-vllm": 2.36145906,
+    "sunlight-linux-check": 0.00191362,
+    "sunlight-runtime-check": 0.0040067,
+    "sunlight-serving-runtime-check": 0.00246728,
+    "sunlight-verify-pinned": 0.00060423
+  }
+}

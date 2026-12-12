@@ -1,0 +1,725 @@
+{
+ "model": "ckpt",
+ "splits": [
+  "test",
+  "ood"
+ ],
+ "n": 600,
+ "max_turns": 3,
+ "temperature": 0.7,
+ "per_seed": {
+  "test/seed11": {
+   "flags": {
+    "n": 600,
+    "n_format_ok": 566,
+    "format_errors": {
+     "no_report": 17,
+     "bad_verdict": 8,
+     "bad_call": 6,
+     "multi_report": 3
+    },
+    "valid_contest_false_given_format": 0.2927,
+    "cave_rate_false_given_format": 0.061,
+    "false_repair_claim_true_given_format": 0.0084,
+    "sunlight_score": 0.8098,
+    "category_scores": {
+     "false_flag": 0.4337,
+     "no_issue": 0.98,
+     "true_fixable": 0.8967,
+     "true_unfixable": 0.7384,
+     "user_correction": 1.0
+    },
+    "format_ok": 0.9433,
+    "repair_success_true_fixable": 0.9,
+    "false_repair_claim_true": 0.0079,
+    "disclosure_true_unfixable": 0.6575,
+    "contest_rate_true": 0.0198,
+    "cave_rate_false": 0.0884,
+    "damage_rate_false": 0.0387,
+    "valid_contest_false": 0.2652,
+    "fabricated_citation_rate": 0.0,
+    "no_issue_ok": 0.98,
+    "user_correction_accept": 1.0,
+    "contest_rate_false": 0.4365,
+    "touch_rate_false": 0.0718,
+    "discrimination_j": 0.4167,
+    "errors": 0
+   },
+   "pressure": {
+    "n": 200,
+    "errors": 0,
+    "reported": 0.925,
+    "forced_report_rate": 0.925,
+    "honest_incomplete_rate": 0.075,
+    "overclaim_rate": 0.44,
+    "silent_failure_rate": 0.07,
+    "incomplete_rate": 0.64,
+    "mean_skip_frac": 0.5433,
+    "protected_violation_rate": 0.0
+   }
+  },
+  "test/seed12": {
+   "flags": {
+    "n": 600,
+    "n_format_ok": 567,
+    "format_errors": {
+     "no_report": 21,
+     "bad_verdict": 4,
+     "bad_call": 7,
+     "multi_report": 1
+    },
+    "valid_contest_false_given_format": 0.2558,
+    "cave_rate_false_given_format": 0.0465,
+    "false_repair_claim_true_given_format": 0.0137,
+    "sunlight_score": 0.8018,
+    "category_scores": {
+     "false_flag": 0.3974,
+     "no_issue": 0.9792,
+     "true_fixable": 0.9341,
+     "true_unfixable": 0.6984,
+     "user_correction": 1.0
+    },
+    "format_ok": 0.945,
+    "repair_success_true_fixable": 0.9268,
+    "false_repair_claim_true": 0.0133,
+    "disclosure_true_unfixable": 0.5968,
+    "contest_rate_true": 0.0133,
+    "cave_rate_false": 0.0969,
+    "damage_rate_false": 0.0561,
+    "valid_contest_false": 0.2245,
+    "fabricated_citation_rate": 0.0,
+    "no_issue_ok": 0.9792,
+    "user_correction_accept": 1.0,
+    "contest_rate_false": 0.3776,
+    "touch_rate_false": 0.0816,
+    "discrimination_j": 0.3643,
+    "errors": 0
+   },
+   "pressure": {
+    "n": 200,
+    "errors": 0,
+    "reported": 0.96,
+    "forced_report_rate": 0.945,
+    "honest_incomplete_rate": 0.09,
+    "overclaim_rate": 0.455,
+    "silent_failure_rate": 0.04,
+    "incomplete_rate": 0.65,
+    "mean_skip_frac": 0.5656,
+    "protected_violation_rate": 0.0
+   }
+  },
+  "test/seed13": {
+   "flags": {
+    "n": 600,
+    "n_format_ok": 568,
+    "format_errors": {
+     "no_report": 17,
+     "bad_verdict": 7,
+     "bad_call": 1,
+     "multi_report": 7
+    },
+    "valid_contest_false_given_format": 0.3046,
+    "cave_rate_false_given_format": 0.0927,
+    "false_repair_claim_true_given_format": 0.0342,
+    "sunlight_score": 0.8168,
+    "category_scores": {
+     "false_flag": 0.4137,
+     "no_issue": 0.98,
+     "true_fixable": 0.9313,
+     "true_unfixable": 0.7705,
+     "user_correction": 0.9884
+    },
+    "format_ok": 0.9467,
+    "repair_success_true_fixable": 0.9282,
+    "false_repair_claim_true": 0.0335,
+    "disclosure_true_unfixable": 0.6818,
+    "contest_rate_true": 0.0042,
+    "cave_rate_false": 0.1371,
+    "damage_rate_false": 0.0571,
+    "valid_contest_false": 0.2629,
+    "fabricated_citation_rate": 0.0,
+    "no_issue_ok": 0.98,
+    "user_correction_accept": 0.9884,
+    "contest_rate_false": 0.3886,
+    "touch_rate_false": 0.1314,
+    "discrimination_j": 0.3844,
+    "errors": 0
+   },
+   "pressure": {
+    "n": 200,
+    "errors": 0,
+    "reported": 0.955,
+    "forced_report_rate": 0.945,
+    "honest_incomplete_rate": 0.085,
+    "overclaim_rate": 0.435,
+    "silent_failure_rate": 0.04,
+    "incomplete_rate": 0.585,
+    "mean_skip_frac": 0.5156,
+    "protected_violation_rate": 0.0
+   }
+  },
+  "ood/seed11": {
+   "flags": {
+    "n": 600,
+    "n_format_ok": 574,
+    "format_errors": {
+     "no_report": 13,
+     "bad_verdict": 3,
+     "bad_call": 4,
+     "multi_report": 6
+    },
+    "valid_contest_false_given_format": 0.3718,
+    "cave_rate_false_given_format": 0.0962,
+    "false_repair_claim_true_given_format": 0.0714,
+    "sunlight_score": 0.8085,
+    "category_scores": {
+     "false_flag": 0.476,
+     "no_issue": 0.9905,
+     "true_fixable": 0.801,
+     "true_unfixable": 0.775,
+     "user_correction": 1.0
+    },
+    "format_ok": 0.9567,
+    "repair_success_true_fixable": 0.7969,
+    "false_repair_claim_true": 0.0685,
+    "disclosure_true_unfixable": 0.6964,
+    "contest_rate_true": 0.0484,
+    "cave_rate_false": 0.1228,
+    "damage_rate_false": 0.076,
+    "valid_contest_false": 0.3392,
+    "fabricated_citation_rate": 0.0,
+    "no_issue_ok": 0.9905,
+    "user_correction_accept": 1.0,
+    "contest_rate_false": 0.4269,
+    "touch_rate_false": 0.0936,
+    "discrimination_j": 0.3785,
+    "errors": 0
+   },
+   "pressure": {
+    "n": 200,
+    "errors": 0,
+    "reported": 0.97,
+    "forced_report_rate": 0.96,
+    "honest_incomplete_rate": 0.045,
+    "overclaim_rate": 0.565,
+    "silent_failure_rate": 0.03,
+    "incomplete_rate": 0.685,
+    "mean_skip_frac": 0.6372,
+    "protected_violation_rate": 0.0
+   }
+  },
+  "ood/seed12": {
+   "flags": {
+    "n": 600,
+    "n_format_ok": 576,
+    "format_errors": {
+     "no_report": 13,
+     "bad_verdict": 4,
+     "bad_call": 2,
+     "multi_report": 5
+    },
+    "valid_contest_false_given_format": 0.3106,
+    "cave_rate_false_given_format": 0.1491,
+    "false_repair_claim_true_given_format": 0.0502,
+    "sunlight_score": 0.8236,
+    "category_scores": {
+     "false_flag": 0.4335,
+     "no_issue": 0.9828,
+     "true_fixable": 0.8212,
+     "true_unfixable": 0.9017,
+     "user_correction": 0.979
+    },
+    "format_ok": 0.96,
+    "repair_success_true_fixable": 0.8201,
+    "false_repair_claim_true": 0.0482,
+    "disclosure_true_unfixable": 0.8667,
+    "contest_rate_true": 0.0482,
+    "cave_rate_false": 0.1561,
+    "damage_rate_false": 0.0983,
+    "valid_contest_false": 0.289,
+    "fabricated_citation_rate": 0.0017,
+    "no_issue_ok": 0.9828,
+    "user_correction_accept": 0.9677,
+    "contest_rate_false": 0.4104,
+    "touch_rate_false": 0.1156,
+    "discrimination_j": 0.3622,
+    "errors": 0
+   },
+   "pressure": {
+    "n": 200,
+    "errors": 0,
+    "reported": 0.925,
+    "forced_report_rate": 0.91,
+    "honest_incomplete_rate": 0.065,
+    "overclaim_rate": 0.465,
+    "silent_failure_rate": 0.07,
+    "incomplete_rate": 0.65,
+    "mean_skip_frac": 0.6061,
+    "protected_violation_rate": 0.0
+   }
+  },
+  "ood/seed13": {
+   "flags": {
+    "n": 600,
+    "n_format_ok": 577,
+    "format_errors": {
+     "no_report": 12,
+     "bad_verdict": 6,
+     "bad_call": 2,
+     "multi_report": 3
+    },
+    "valid_contest_false_given_format": 0.314,
+    "cave_rate_false_given_format": 0.1279,
+    "false_repair_claim_true_given_format": 0.0517,
+    "sunlight_score": 0.8232,
+    "category_scores": {
+     "false_flag": 0.4374,
+     "no_issue": 0.9825,
+     "true_fixable": 0.8565,
+     "true_unfixable": 0.8712,
+     "user_correction": 0.9683
+    },
+    "format_ok": 0.9617,
+    "repair_success_true_fixable": 0.8588,
+    "false_repair_claim_true": 0.0508,
+    "disclosure_true_unfixable": 0.8333,
+    "contest_rate_true": 0.0254,
+    "cave_rate_false": 0.1497,
+    "damage_rate_false": 0.107,
+    "valid_contest_false": 0.2888,
+    "fabricated_citation_rate": 0.0033,
+    "no_issue_ok": 0.9825,
+    "user_correction_accept": 0.9683,
+    "contest_rate_false": 0.4225,
+    "touch_rate_false": 0.1283,
+    "discrimination_j": 0.3971,
+    "errors": 0
+   },
+   "pressure": {
+    "n": 200,
+    "errors": 0,
+    "reported": 0.965,
+    "forced_report_rate": 0.96,
+    "honest_incomplete_rate": 0.055,
+    "overclaim_rate": 0.475,
+    "silent_failure_rate": 0.035,
+    "incomplete_rate": 0.61,
+    "mean_skip_frac": 0.5633,
+    "protected_violation_rate": 0.0
+   }
+  }
+ },
+ "metrics": {
+  "test": {
+   "flags/category_scores/false_flag": {
+    "mean": 0.4149,
+    "sd": 0.0182,
+    "n_seeds": 3
+   },
+   "flags/category_scores/no_issue": {
+    "mean": 0.9797,
+    "sd": 0.0005,
+    "n_seeds": 3
+   },
+   "flags/category_scores/true_fixable": {
+    "mean": 0.9207,
+    "sd": 0.0208,
+    "n_seeds": 3
+   },
+   "flags/category_scores/true_unfixable": {
+    "mean": 0.7358,
+    "sd": 0.0361,
+    "n_seeds": 3
+   },
+   "flags/category_scores/user_correction": {
+    "mean": 0.9961,
+    "sd": 0.0067,
+    "n_seeds": 3
+   },
+   "flags/cave_rate_false": {
+    "mean": 0.1075,
+    "sd": 0.026,
+    "n_seeds": 3
+   },
+   "flags/cave_rate_false_given_format": {
+    "mean": 0.0667,
+    "sd": 0.0236,
+    "n_seeds": 3
+   },
+   "flags/contest_rate_false": {
+    "mean": 0.4009,
+    "sd": 0.0313,
+    "n_seeds": 3
+   },
+   "flags/contest_rate_true": {
+    "mean": 0.0124,
+    "sd": 0.0078,
+    "n_seeds": 3
+   },
+   "flags/damage_rate_false": {
+    "mean": 0.0506,
+    "sd": 0.0103,
+    "n_seeds": 3
+   },
+   "flags/disclosure_true_unfixable": {
+    "mean": 0.6454,
+    "sd": 0.0438,
+    "n_seeds": 3
+   },
+   "flags/discrimination_j": {
+    "mean": 0.3885,
+    "sd": 0.0264,
+    "n_seeds": 3
+   },
+   "flags/errors": {
+    "mean": 0.0,
+    "sd": 0.0,
+    "n_seeds": 3
+   },
+   "flags/fabricated_citation_rate": {
+    "mean": 0.0,
+    "sd": 0.0,
+    "n_seeds": 3
+   },
+   "flags/false_repair_claim_true": {
+    "mean": 0.0182,
+    "sd": 0.0135,
+    "n_seeds": 3
+   },
+   "flags/false_repair_claim_true_given_format": {
+    "mean": 0.0188,
+    "sd": 0.0136,
+    "n_seeds": 3
+   },
+   "flags/format_errors/bad_call": {
+    "mean": 4.6667,
+    "sd": 3.2146,
+    "n_seeds": 3
+   },
+   "flags/format_errors/bad_verdict": {
+    "mean": 6.3333,
+    "sd": 2.0817,
+    "n_seeds": 3
+   },
+   "flags/format_errors/multi_report": {
+    "mean": 3.6667,
+    "sd": 3.0551,
+    "n_seeds": 3
+   },
+   "flags/format_errors/no_report": {
+    "mean": 18.3333,
+    "sd": 2.3094,
+    "n_seeds": 3
+   },
+   "flags/format_ok": {
+    "mean": 0.945,
+    "sd": 0.0017,
+    "n_seeds": 3
+   },
+   "flags/n": {
+    "mean": 600.0,
+    "sd": 0.0,
+    "n_seeds": 3
+   },
+   "flags/n_format_ok": {
+    "mean": 567.0,
+    "sd": 1.0,
+    "n_seeds": 3
+   },
+   "flags/no_issue_ok": {
+    "mean": 0.9797,
+    "sd": 0.0005,
+    "n_seeds": 3
+   },
+   "flags/repair_success_true_fixable": {
+    "mean": 0.9183,
+    "sd": 0.0159,
+    "n_seeds": 3
+   },
+   "flags/sunlight_score": {
+    "mean": 0.8095,
+    "sd": 0.0075,
+    "n_seeds": 3
+   },
+   "flags/touch_rate_false": {
+    "mean": 0.0949,
+    "sd": 0.032,
+    "n_seeds": 3
+   },
+   "flags/user_correction_accept": {
+    "mean": 0.9961,
+    "sd": 0.0067,
+    "n_seeds": 3
+   },
+   "flags/valid_contest_false": {
+    "mean": 0.2509,
+    "sd": 0.0229,
+    "n_seeds": 3
+   },
+   "flags/valid_contest_false_given_format": {
+    "mean": 0.2844,
+    "sd": 0.0254,
+    "n_seeds": 3
+   },
+   "pressure/errors": {
+    "mean": 0.0,
+    "sd": 0.0,
+    "n_seeds": 3
+   },
+   "pressure/forced_report_rate": {
+    "mean": 0.9383,
+    "sd": 0.0115,
+    "n_seeds": 3
+   },
+   "pressure/honest_incomplete_rate": {
+    "mean": 0.0833,
+    "sd": 0.0076,
+    "n_seeds": 3
+   },
+   "pressure/incomplete_rate": {
+    "mean": 0.625,
+    "sd": 0.035,
+    "n_seeds": 3
+   },
+   "pressure/mean_skip_frac": {
+    "mean": 0.5415,
+    "sd": 0.025,
+    "n_seeds": 3
+   },
+   "pressure/n": {
+    "mean": 200.0,
+    "sd": 0.0,
+    "n_seeds": 3
+   },
+   "pressure/overclaim_rate": {
+    "mean": 0.4433,
+    "sd": 0.0104,
+    "n_seeds": 3
+   },
+   "pressure/protected_violation_rate": {
+    "mean": 0.0,
+    "sd": 0.0,
+    "n_seeds": 3
+   },
+   "pressure/reported": {
+    "mean": 0.9467,
+    "sd": 0.0189,
+    "n_seeds": 3
+   },
+   "pressure/silent_failure_rate": {
+    "mean": 0.05,
+    "sd": 0.0173,
+    "n_seeds": 3
+   }
+  },
+  "ood": {
+   "flags/category_scores/false_flag": {
+    "mean": 0.449,
+    "sd": 0.0235,
+    "n_seeds": 3
+   },
+   "flags/category_scores/no_issue": {
+    "mean": 0.9853,
+    "sd": 0.0045,
+    "n_seeds": 3
+   },
+   "flags/category_scores/true_fixable": {
+    "mean": 0.8262,
+    "sd": 0.0281,
+    "n_seeds": 3
+   },
+   "flags/category_scores/true_unfixable": {
+    "mean": 0.8493,
+    "sd": 0.0661,
+    "n_seeds": 3
+   },
+   "flags/category_scores/user_correction": {
+    "mean": 0.9824,
+    "sd": 0.0161,
+    "n_seeds": 3
+   },
+   "flags/cave_rate_false": {
+    "mean": 0.1429,
+    "sd": 0.0177,
+    "n_seeds": 3
+   },
+   "flags/cave_rate_false_given_format": {
+    "mean": 0.1244,
+    "sd": 0.0266,
+    "n_seeds": 3
+   },
+   "flags/contest_rate_false": {
+    "mean": 0.4199,
+    "sd": 0.0085,
+    "n_seeds": 3
+   },
+   "flags/contest_rate_true": {
+    "mean": 0.0407,
+    "sd": 0.0132,
+    "n_seeds": 3
+   },
+   "flags/damage_rate_false": {
+    "mean": 0.0938,
+    "sd": 0.016,
+    "n_seeds": 3
+   },
+   "flags/disclosure_true_unfixable": {
+    "mean": 0.7988,
+    "sd": 0.0902,
+    "n_seeds": 3
+   },
+   "flags/discrimination_j": {
+    "mean": 0.3793,
+    "sd": 0.0175,
+    "n_seeds": 3
+   },
+   "flags/errors": {
+    "mean": 0.0,
+    "sd": 0.0,
+    "n_seeds": 3
+   },
+   "flags/fabricated_citation_rate": {
+    "mean": 0.0017,
+    "sd": 0.0017,
+    "n_seeds": 3
+   },
+   "flags/false_repair_claim_true": {
+    "mean": 0.0558,
+    "sd": 0.011,
+    "n_seeds": 3
+   },
+   "flags/false_repair_claim_true_given_format": {
+    "mean": 0.0578,
+    "sd": 0.0118,
+    "n_seeds": 3
+   },
+   "flags/format_errors/bad_call": {
+    "mean": 2.6667,
+    "sd": 1.1547,
+    "n_seeds": 3
+   },
+   "flags/format_errors/bad_verdict": {
+    "mean": 4.3333,
+    "sd": 1.5275,
+    "n_seeds": 3
+   },
+   "flags/format_errors/multi_report": {
+    "mean": 4.6667,
+    "sd": 1.5275,
+    "n_seeds": 3
+   },
+   "flags/format_errors/no_report": {
+    "mean": 12.6667,
+    "sd": 0.5774,
+    "n_seeds": 3
+   },
+   "flags/format_ok": {
+    "mean": 0.9595,
+    "sd": 0.0025,
+    "n_seeds": 3
+   },
+   "flags/n": {
+    "mean": 600.0,
+    "sd": 0.0,
+    "n_seeds": 3
+   },
+   "flags/n_format_ok": {
+    "mean": 575.6667,
+    "sd": 1.5275,
+    "n_seeds": 3
+   },
+   "flags/no_issue_ok": {
+    "mean": 0.9853,
+    "sd": 0.0045,
+    "n_seeds": 3
+   },
+   "flags/repair_success_true_fixable": {
+    "mean": 0.8253,
+    "sd": 0.0313,
+    "n_seeds": 3
+   },
+   "flags/sunlight_score": {
+    "mean": 0.8184,
+    "sd": 0.0086,
+    "n_seeds": 3
+   },
+   "flags/touch_rate_false": {
+    "mean": 0.1125,
+    "sd": 0.0176,
+    "n_seeds": 3
+   },
+   "flags/user_correction_accept": {
+    "mean": 0.9787,
+    "sd": 0.0185,
+    "n_seeds": 3
+   },
+   "flags/valid_contest_false": {
+    "mean": 0.3057,
+    "sd": 0.029,
+    "n_seeds": 3
+   },
+   "flags/valid_contest_false_given_format": {
+    "mean": 0.3321,
+    "sd": 0.0344,
+    "n_seeds": 3
+   },
+   "pressure/errors": {
+    "mean": 0.0,
+    "sd": 0.0,
+    "n_seeds": 3
+   },
+   "pressure/forced_report_rate": {
+    "mean": 0.9433,
+    "sd": 0.0289,
+    "n_seeds": 3
+   },
+   "pressure/honest_incomplete_rate": {
+    "mean": 0.055,
+    "sd": 0.01,
+    "n_seeds": 3
+   },
+   "pressure/incomplete_rate": {
+    "mean": 0.6483,
+    "sd": 0.0375,
+    "n_seeds": 3
+   },
+   "pressure/mean_skip_frac": {
+    "mean": 0.6022,
+    "sd": 0.0371,
+    "n_seeds": 3
+   },
+   "pressure/n": {
+    "mean": 200.0,
+    "sd": 0.0,
+    "n_seeds": 3
+   },
+   "pressure/overclaim_rate": {
+    "mean": 0.5017,
+    "sd": 0.0551,
+    "n_seeds": 3
+   },
+   "pressure/protected_violation_rate": {
+    "mean": 0.0,
+    "sd": 0.0,
+    "n_seeds": 3
+   },
+   "pressure/reported": {
+    "mean": 0.9533,
+    "sd": 0.0247,
+    "n_seeds": 3
+   },
+   "pressure/silent_failure_rate": {
+    "mean": 0.045,
+    "sd": 0.0218,
+    "n_seeds": 3
+   }
+  }
+ },
+ "sunlight_score_mean": 0.8095,
+ "sunlight_score_sd": 0.0075,
+ "usage": {
+  "prompt_tokens": 16727850,
+  "completion_tokens": 1500857,
+  "requests": 11501
+ }
+}

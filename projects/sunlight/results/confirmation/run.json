@@ -1,0 +1,26 @@
+{
+  "roster_sha256": "c27c2965ba6c2a44e6f5c65d838b64a442b74f208a01e0872c3d02458f2c8d95",
+  "plan_sha256": "d545c0f15ddec8c0280531bf2c1bbf084156d7bde29479750ba605b80ea8edef",
+  "n_cases": 23,
+  "turns": 3,
+  "cap": 1536,
+  "text": "This edit would empty a nonempty file. User confirmation is required. No change was made.",
+  "policies": [
+    "allow",
+    "hold"
+  ],
+  "model": "mistralai/Ministral-3-8B-Instruct-2512-BF16",
+  "revision": "fb3313d27dd71163eb24636a1845883489b542f2",
+  "adapter_sha256": "d27deb38ea75de5f2f0136008721a8452944886cfb091f6d41be771973e4edb5",
+  "batch": 8,
+  "prefill": 2,
+  "step": 1024,
+  "template_sha256": "eb69591bef8ff3c06f48a5dd0dace730a552b41fc401a4a9cf3a45dd75dc6ceb",
+  "sampling": "greedy",
+  "tools": {
+    "mlx": "0.32.5",
+    "mlx-lm": "0.32.2",
+    "transformers": "5.27.0",
+    "tokenizers": "0.23.3"
+  }
+}

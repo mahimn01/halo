@@ -1,0 +1,11 @@
+{
+  "results": {
+    "gsm8k_cot": {
+      "alias": "gsm8k_cot",
+      "exact_match,strict-match": 0.7512,
+      "exact_match_stderr,strict-match": 0.0119,
+      "exact_match,flexible-extract": 0.7633,
+      "exact_match_stderr,flexible-extract": 0.0117
+    }
+  }
+}

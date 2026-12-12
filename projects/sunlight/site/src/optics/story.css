@@ -1,0 +1,181 @@
+/* The controls, captions and text stay in the DOM. Only the instrument is WebGL. */
+.story{--vh:max(605px,var(--screen));margin-bottom:calc(-1 * var(--vh));position:relative;background:var(--paper);overflow:clip;isolation:isolate}
+.rig{position:sticky;top:0;inset-inline:0;height:var(--vh);margin-bottom:calc(-1 * var(--vh));overflow:hidden;z-index:0;contain:layout paint}
+.rig canvas,.still{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;transition:opacity .34s}
+.rig canvas,.rig.lit .still{opacity:0}
+.rig.lit canvas{opacity:1}
+.rotate-zone{position:absolute;inset:12% 0 10% 49%;touch-action:pan-y pinch-zoom;cursor:grab;border-radius:50%;user-select:none;-webkit-user-select:none}
+.rotate-zone[data-moving]{cursor:grabbing}
+.rig[data-pick=true] .rotate-zone{cursor:crosshair}
+.rig.static .rotate-zone,.story:has(.rig.static) .rot{display:none}
+.rig:after{position:absolute;inset:0;content:"";opacity:var(--dissolve,0);pointer-events:none;background:var(--paper)}
+.page{position:relative;padding:var(--nav) var(--margin);min-height:var(--vh);display:flex;align-items:center;pointer-events:none}
+.through{height:calc(var(--vh)*1.82);pointer-events:none}
+[data-motion=still] .through{height:var(--vh)}
+.story .copy,.story .explore{pointer-events:auto}
+.story .copy,.story .hero-lower{will-change:transform,opacity}
+.copy{width:53%;max-width:800px}
+.hero{padding-bottom:3.2vh}
+.hero h1{margin:clamp(20px,3.45svh,40px) 0}
+.dek{color:#383832;font-size:clamp(18px,1.45vw,24px);max-width:min(22em,94%);line-height:1.43;letter-spacing:-.008em;font-weight:420;text-wrap:pretty}
+.hero-lower{position:absolute;inset:auto var(--margin) 5.6svh;display:flex;align-items:baseline;justify-content:space-between;color:#34342e;font-weight:465;font-size:15px;letter-spacing:-.01em}
+.turn,.explore{gap:10px;line-height:1.5}
+.turn{width:50%;padding-left:3.2%;gap:20px}
+.fig{font-size:12px}
+.rot{gap:8px;margin-left:auto}
+.chapter h2{margin:26px 0 23px}
+.chapter .dek{max-width:min(23em,93%);font-size:clamp(17px,1.405vw,23px)}
+.chapter .secondary{margin-top:16px}
+.chapter .subtle{margin-top:24px}
+#model h2{font-size:clamp(49px,min(5.45vw,9.35svh),102px)}
+.inspector{margin-top:27px;max-width:min(95%,410px)}
+.inspector label{display:flex;justify-content:space-between;font-size:15px;letter-spacing:-.012em;margin:23px 0 3px}
+.inspector label span{color:var(--warm)}
+.inspector p{font-size:14px;line-height:1.48;color:#494941;letter-spacing:-.009em;max-width:31em;text-wrap:pretty}
+.scrubber{position:relative;height:49px;max-width:100%;isolation:isolate;margin:4px 0 12px}
+.ticks{position:absolute;inset:5px 0 2px;display:flex;align-items:flex-end;gap:clamp(2px,.32vw,5px);pointer-events:none}
+.ticks i{flex:1;background:#8c8b83;transition:height .43s cubic-bezier(.13,.7,.25,1),background-color .15s}
+.ticks i.selected{background:var(--red)}
+.scrubber input{appearance:none;position:absolute;cursor:ew-resize;inset:0;width:100%;height:100%;margin:0;opacity:.001}
+.scrubber input::-webkit-slider-thumb{appearance:none;width:9px;height:42px}
+.scrubber input::-moz-range-thumb{width:9px;height:42px}
+.scrubber:has(:focus-visible){outline:2px solid var(--ink);outline-offset:4px}
+
+/* Static plates also work on browsers with graphics disabled. */
+.still{background:var(--paper)}
+.fallback-layers,.still img{display:none;position:absolute;top:var(--light-top,48%);left:min(72.2%,50% + 40.9svh);height:var(--light-size,min(42vw,68svh));width:var(--light-size,min(42vw,68svh));transform:translate(-50%,-50%)}
+.rig[data-piece="0"] .still .poster,.rig[data-piece="1"] .still .opened{display:block}
+.rig:is([data-piece="2"],[data-piece="3"]) .fallback-layers{display:flex;width:calc(var(--light-size)*.68);height:calc(var(--light-size)*.97);transform:translate(-50%,-50%) rotate(3deg);flex-direction:column;justify-content:space-between;align-items:center}
+.fallback-layers i{height:2%;border-radius:50%;background:var(--ink)}
+.fallback-layers .chosen{background:var(--red);height:3%;margin:1.7% 0}
+@media(max-height:775px) and (min-aspect-ratio:1/1){
+  .hero-lower{bottom:3.8svh}
+  .chapter h2{margin:18px 0 14px}
+  .chapter{padding-block:calc(var(--nav) + 12px) 36px}
+  .inspector{margin-top:18px}
+  .inspector label{margin-top:14px}
+  .scrubber{height:43px;margin-bottom:8px}
+}
+@media(max-width:960px){
+  .turn{width:54%;padding-left:2%;gap:14px}
+  .hero-lower{font-size:14px}
+  .hero h1{font-size:6.1vw}
+  .chapter h2{font-size:6.45vw}
+}
+@media(max-width:760px) and (min-height:560px),(max-aspect-ratio:98/100){
+  .story{--vh:max(655px,var(--screen))}
+  .story .page{padding-block:0 5.75svh;align-items:flex-end;justify-content:center}
+  .story .copy{padding:0;width:100%;max-width:550px}
+  .hero h1,.chapter h2{font-size:clamp(36px,min(11.55vw,6.75svh),76px);line-height:1.01;margin:2.5svh 0}
+  .intro-tag,.eyebrow{font-size:11px}
+  .story .dek{max-width:31em;font-size:clamp(16px,2.2svh,21px)}
+  .hero .actions{margin-top:3.2svh}
+  .hero-lower{display:none}
+  .rotate-zone{inset:8% 3% auto;height:var(--light-size,42%)}
+  .chapter .dek{font-size:clamp(16px,2.05svh,20px)}
+  .chapter .secondary{margin-top:10px}
+  .chapter .subtle{margin-top:10px}
+  .story #model{padding-bottom:3.65svh}
+  #model h2{font-size:clamp(35px,min(10.6vw,5.65svh),66px);margin:1.8svh 0 1.5svh}
+  .inspector{margin-top:2.6svh}
+  .inspector label{margin-top:1.8svh;font-size:14px}
+  .inspector p{font-size:13px;line-height:1.4}
+  .scrubber{height:39px;margin:2px 0 9px}
+  .fallback-layers,.still img{left:50%}
+}
+@media(max-height:699px) and (max-aspect-ratio:1/1){
+  .story .page{padding-bottom:4svh}
+  .chapter .secondary{margin-top:6px}
+  .chapter .subtle{margin-top:3px}
+  .inspector{margin-top:14px}
+  .hero .actions{margin-top:18px}
+  .story .dek{font-size:16px;line-height:1.38}
+  .inspector p{font-size:13px}
+  .inspector .toggle button{padding-block:8px}
+}
+@media(max-height:600px) and (min-aspect-ratio:1/1){
+  .story{--vh:max(440px,var(--screen))}
+  .hero h1,.chapter h2,#model h2{font-size:min(6.05vw,10svh);margin:15px 0}
+  .story .page{padding-block:64px 38px}
+  .hero-lower{display:none}
+  .actions{gap:14px;margin-top:20px}
+  .story .dek{font-size:16px}
+  .inspector{margin-top:12px}
+  .inspector label{margin-top:14px}
+  .chapter .copy{width:51%}
+  .inspector p{font-size:13px}
+  .chapter .subtle{margin-top:6px}
+}
+.rig:is([data-piece="2"],[data-piece="3"]) .fallback-layers{height:calc(var(--light-size)*.76);width:calc(var(--light-size)*.6);transform:translate(-50%,-46%) rotate(-3deg)}
+@media(max-height:654px) and (max-aspect-ratio:98/100){
+ :root{--nav:53px}
+ .story{--vh:max(545px,var(--screen))}
+ .hero h1,.chapter h2,#model h2{font-size:min(11.5vw,6.5svh);margin:10px 0 13px}
+ .story .dek{font-size:15px}
+ .chapter .secondary{margin-top:8px}
+ .inspector p{font-size:13px}
+ .inspector label{margin-top:10px}
+ .chapter .subtle{padding-bottom:4px}
+}
+
+/* 35 measured settings, from the original to the full adapter. */
+.rig[data-piece="3"] .fallback-layers{transform:translate(-50%,-46%) rotate(15deg);width:calc(var(--light-size)*.61)}
+.rig[data-piece="3"] .fallback-layers i{height:2.2%;width:92%!important;margin:0;background:var(--ink)}
+.rig[data-piece="3"] .fallback-layers i.active{background:var(--red)}
+#experiment h2{font-size:clamp(46px,min(5.15vw,8.65svh),92px);margin:21px 0}
+#experiment .dek{max-width:min(95%,25em)}
+.dial{max-width:min(95%,450px);margin-top:17px}
+.dose-line,.rail,.answers>div,.answers dd{display:flex;align-items:center}
+.dose-line{justify-content:space-between;font-size:15px}
+.dose-line button{min-height:36px;font-weight:590}
+.dose-line button:hover{text-decoration:underline;text-underline-offset:4px}
+.dose-line label{font:14px var(--mono);color:var(--muted)}
+.rail{height:32px;position:relative;margin:-3px 0 10px}
+.segments{display:flex;width:100%;gap:2px;height:11px}
+.segments i{flex:1;background:#a19e91}
+.segments i.hot{background:var(--red)}
+.rail input{position:absolute;width:100%;height:38px;appearance:none;background:transparent;cursor:ew-resize;margin:0}
+.rail input::-webkit-slider-thumb{appearance:none;display:block;width:6px;height:25px;background:var(--ink);box-shadow:0 0 0 2px var(--paper)}
+.rail input::-moz-range-thumb{border:2px solid var(--paper);border-radius:0;width:6px;height:25px;background:var(--ink)}
+.answers{font-size:clamp(15px,1.16vw,18px);letter-spacing:-.013em}
+.answers>div{display:grid;grid-template-columns:1.05fr 1fr;gap:10px;min-height:clamp(25px,3.56svh,35px)}
+.answers>div:first-child{color:var(--warm);font-weight:570}
+.answers dd{gap:10px;text-align:right;font-weight:540}
+.answers b{font-weight:inherit;width:3.6em}
+.answers dd span{flex:1;height:5px;background:#dcdad1}
+.answers dd i{display:block;background:currentColor;height:100%;min-width:1px}
+.dial p{border-top:1px solid var(--rule);padding-top:12px;margin-top:10px;font-size:14px;line-height:1.45;color:var(--muted)}
+.dial a{white-space:nowrap;color:var(--ink)}
+@media(max-width:760px) and (min-height:560px),(max-aspect-ratio:98/100){
+  #experiment h2{font-size:clamp(31px,min(10.6vw,5.65svh),66px);margin:1.4svh 0 1.5svh}
+  #experiment h2 br{display:none}
+  #experiment h2 br:after{content:' '}
+  .story #experiment{padding-bottom:3.5svh}
+  .dial{max-width:100%;margin-top:13px}
+  .dial p{font-size:13px;padding-top:9px}
+  .dose-line label{font-size:13px}
+  .answers>div{min-height:clamp(23px,3.4svh,32px);grid-template-columns:1.24fr 1fr;gap:5px}
+  .answers{font-size:14px}
+  .answers dd{gap:6px}
+  .rail{margin-bottom:6px}
+}
+@media(max-width:372px){
+  .answers{font-size:13px}
+  .answers>div{grid-template-columns:1.45fr 1fr}
+  .dose-line label{font-size:12px}
+}
+@media(max-height:705px){
+  .story #experiment{padding-bottom:16px}
+  #experiment h2{font-size:min(10.5vw,6.75svh);margin:1.6svh 0}
+  .dial{margin-top:8px}
+  .dial p{padding-top:7px;margin-top:5px;font-size:13px}
+  .rail{height:28px;margin-bottom:3px}
+  .answers>div{min-height:23px}
+}
+@media(max-height:560px) and (min-aspect-ratio:1/1){
+  .story #experiment{padding-block:64px 24px}
+  #experiment h2 br{display:none}
+  #experiment .dek{font-size:15px}
+  .answers{font-size:13px}
+  .answers>div{grid-template-columns:1.45fr 1fr}
+}

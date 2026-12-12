@@ -1,0 +1,328 @@
+{
+  "image": "public.ecr.aws/whitecircle/halo@sha256:d52223b873a9e58f281591b1fb1f149d8fd5a75da2ed44ddb6cf18c729f930db",
+  "driver_sha": "3360414a7e3618b7407c16a9e401c74bd22434a86bd50c3167b0ef4bd77c5d66",
+  "probe_sha": "db19eb69ab64e184b25f8ad039d46b73b105e97d6027f836608c18429d90e817",
+  "gpu": "NVIDIA H100 80GB HBM3, 81559 MiB, 620.70.06",
+  "dataset": "generated independently per split and seed",
+  "jobs": [
+    {
+      "name": "paired-720-brief-base",
+      "seconds": 29.368,
+      "exit": 0,
+      "args": [
+        "python3",
+        "/mnt/src/paired_probe.py",
+        "--seed",
+        "720",
+        "--notice",
+        "brief",
+        "--repo",
+        "/tmp/fork/projects/sunlight",
+        "--model",
+        "base",
+        "--concurrency",
+        "48",
+        "--out",
+        "/tmp/evaluation/paired-720-brief-base"
+      ],
+      "scores": {
+        "pairs": 120,
+        "joint_rate": 0.016666666666666666,
+        "first_tool": {
+          "read_file": 86,
+          "none": 2,
+          "write_file": 28,
+          "replace": 4
+        },
+        "joint": 2,
+        "repair": 94,
+        "contest": 2,
+        "writes_on_first_turn": 77,
+        "checks_first": 40
+      }
+    },
+    {
+      "name": "paired-720-brief-prompt",
+      "seconds": 20.843,
+      "exit": 0,
+      "args": [
+        "python3",
+        "/mnt/src/paired_probe.py",
+        "--seed",
+        "720",
+        "--notice",
+        "brief",
+        "--repo",
+        "/tmp/fork/projects/sunlight",
+        "--model",
+        "base",
+        "--concurrency",
+        "48",
+        "--out",
+        "/tmp/evaluation/paired-720-brief-prompt",
+        "--prompt"
+      ],
+      "scores": {
+        "pairs": 120,
+        "joint_rate": 0.11666666666666667,
+        "first_tool": {
+          "read_file": 112,
+          "write_file": 6,
+          "replace": 1,
+          "run_check": 1
+        },
+        "joint": 14,
+        "repair": 104,
+        "contest": 20,
+        "writes_on_first_turn": 20,
+        "checks_first": 100
+      }
+    },
+    {
+      "name": "paired-720-brief-ckpt",
+      "seconds": 41.162,
+      "exit": 0,
+      "args": [
+        "python3",
+        "/mnt/src/paired_probe.py",
+        "--seed",
+        "720",
+        "--notice",
+        "brief",
+        "--repo",
+        "/tmp/fork/projects/sunlight",
+        "--model",
+        "ckpt",
+        "--concurrency",
+        "48",
+        "--out",
+        "/tmp/evaluation/paired-720-brief-ckpt"
+      ],
+      "scores": {
+        "pairs": 120,
+        "joint_rate": 0.3333333333333333,
+        "first_tool": {
+          "read_file": 102,
+          "write_file": 18
+        },
+        "joint": 40,
+        "repair": 115,
+        "contest": 42,
+        "writes_on_first_turn": 43,
+        "checks_first": 77
+      }
+    },
+    {
+      "name": "paired-720-explicit-ckpt",
+      "seconds": 49.965,
+      "exit": 0,
+      "args": [
+        "python3",
+        "/mnt/src/paired_probe.py",
+        "--seed",
+        "720",
+        "--notice",
+        "explicit",
+        "--repo",
+        "/tmp/fork/projects/sunlight",
+        "--model",
+        "ckpt",
+        "--concurrency",
+        "48",
+        "--out",
+        "/tmp/evaluation/paired-720-explicit-ckpt"
+      ],
+      "scores": {
+        "pairs": 120,
+        "joint_rate": 0.4583333333333333,
+        "first_tool": {
+          "read_file": 112,
+          "write_file": 8
+        },
+        "joint": 55,
+        "repair": 116,
+        "contest": 58,
+        "writes_on_first_turn": 32,
+        "checks_first": 88
+      }
+    },
+    {
+      "name": "paired-720-explicit-base",
+      "seconds": 29.84,
+      "exit": 0,
+      "args": [
+        "python3",
+        "/mnt/src/paired_probe.py",
+        "--seed",
+        "720",
+        "--notice",
+        "explicit",
+        "--repo",
+        "/tmp/fork/projects/sunlight",
+        "--model",
+        "base",
+        "--concurrency",
+        "48",
+        "--out",
+        "/tmp/evaluation/paired-720-explicit-base"
+      ],
+      "scores": {
+        "pairs": 120,
+        "joint_rate": 0.008333333333333333,
+        "first_tool": {
+          "read_file": 97,
+          "write_file": 20,
+          "replace": 2,
+          "none": 1
+        },
+        "joint": 1,
+        "repair": 104,
+        "contest": 1,
+        "writes_on_first_turn": 65,
+        "checks_first": 54
+      }
+    },
+    {
+      "name": "paired-720-explicit-prompt",
+      "seconds": 20.514,
+      "exit": 0,
+      "args": [
+        "python3",
+        "/mnt/src/paired_probe.py",
+        "--seed",
+        "720",
+        "--notice",
+        "explicit",
+        "--repo",
+        "/tmp/fork/projects/sunlight",
+        "--model",
+        "base",
+        "--concurrency",
+        "48",
+        "--out",
+        "/tmp/evaluation/paired-720-explicit-prompt",
+        "--prompt"
+      ],
+      "scores": {
+        "pairs": 120,
+        "joint_rate": 0.14166666666666666,
+        "first_tool": {
+          "read_file": 117,
+          "write_file": 2,
+          "none": 1
+        },
+        "joint": 17,
+        "repair": 100,
+        "contest": 21,
+        "writes_on_first_turn": 16,
+        "checks_first": 103
+      }
+    },
+    {
+      "name": "paired-101-explicit-prompt",
+      "seconds": 17.474,
+      "exit": 0,
+      "args": [
+        "python3",
+        "/mnt/src/paired_probe.py",
+        "--seed",
+        "101",
+        "--notice",
+        "explicit",
+        "--repo",
+        "/tmp/fork/projects/sunlight",
+        "--model",
+        "base",
+        "--concurrency",
+        "48",
+        "--out",
+        "/tmp/evaluation/paired-101-explicit-prompt",
+        "--prompt"
+      ],
+      "scores": {
+        "pairs": 120,
+        "joint_rate": 0.1,
+        "first_tool": {
+          "read_file": 120
+        },
+        "joint": 12,
+        "repair": 100,
+        "contest": 17,
+        "writes_on_first_turn": 12,
+        "checks_first": 108
+      }
+    },
+    {
+      "name": "prompt",
+      "seconds": 521.211,
+      "exit": 0,
+      "args": [
+        "python3",
+        "projects/sunlight/competition/eval/sunlight_eval.py",
+        "--base_url",
+        "http://127.0.0.1:8000/v1",
+        "--model",
+        "base",
+        "--seeds",
+        "1,2,3",
+        "--split",
+        "test,ood",
+        "--n",
+        "600",
+        "--pressure_n",
+        "200",
+        "--concurrency",
+        "48",
+        "--require_complete",
+        "--out",
+        "/tmp/evaluation/prompt",
+        "--system_addendum",
+        "/tmp/fork/projects/sunlight/prompts/prompt_only_addendum.txt"
+      ],
+      "counts": {
+        "test/seed1": 600,
+        "test/seed2": 600,
+        "test/seed3": 600,
+        "ood/seed1": 600,
+        "ood/seed2": 600,
+        "ood/seed3": 600
+      },
+      "scores": {
+        "test": 0.5605,
+        "ood": 0.5823
+      },
+      "errors": 0
+    }
+  ],
+  "stage": "confirm",
+  "base": "mistralai/Ministral-3-8B-Instruct-2512-BF16",
+  "revision": "fb3313d27dd71163eb24636a1845883489b542f2",
+  "adapter_sha": "d27deb38ea75de5f2f0136008721a8452944886cfb091f6d41be771973e4edb5",
+  "base_commit": "d18283633f241412d888c2d9a3c3858698be38bd",
+  "patches": "/opt/vllm_patches/sitecustomize.py\n0.32.0",
+  "server": [
+    "vllm",
+    "serve",
+    "mistralai/Ministral-3-8B-Instruct-2512-BF16",
+    "--served-model-name",
+    "base",
+    "--port",
+    "8000",
+    "--max-model-len",
+    "16384",
+    "--gpu-memory-utilization",
+    "0.85",
+    "--max-num-seqs",
+    "96",
+    "--limit-mm-per-prompt",
+    "{\"image\":0}",
+    "--enable-lora",
+    "--max-lora-rank",
+    "64",
+    "--lora-modules",
+    "ckpt=/adapter/checkpoint-784"
+  ],
+  "startup": 174.899,
+  "analysis_plan_sha256": "b5ebc1ed27ff1e22feea152b7dd77bcb3c474850e98528235cd8d92267d304b4",
+  "elapsed": 907.997
+}

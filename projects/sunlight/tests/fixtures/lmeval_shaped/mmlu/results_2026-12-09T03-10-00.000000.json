@@ -1,0 +1,17 @@
+{
+  "results": {
+    "mmlu": {
+      "alias": "mmlu",
+      "acc,none": 0.7345,
+      "acc_stderr,none": 0.0036
+    }
+  },
+  "group_subtasks": {
+    "mmlu": [
+      "mmlu_stem",
+      "mmlu_humanities",
+      "mmlu_social_sciences",
+      "mmlu_other"
+    ]
+  }
+}

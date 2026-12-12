@@ -1,0 +1,18 @@
+{
+ "cap_usd": 4.8,
+ "rows": [
+  {
+   "label": "ministral_base",
+   "model": "mistralai/ministral-8b-2512",
+   "spent_usd": 0.8336,
+   "refused_requests": 0
+  },
+  {
+   "label": "ministral_prompt_only",
+   "model": "mistralai/ministral-8b-2512",
+   "spent_usd": 1.2002,
+   "refused_requests": 0
+  }
+ ],
+ "total_usd": 2.0338
+}

@@ -1,0 +1,81 @@
+{
+  "diagnostic": "SUNLIGHT paired sync v1 (exploratory)",
+  "seed": 720,
+  "notice": "explicit",
+  "roster_sha256": "fe908244eac96dda0269dc04e82476cac180fd75273c72395bdfd7a7df853727",
+  "system_addendum_sha256": "b7e204d0772fe75de9a578220c666d1a252d5dc46d7e1713393d140ec89da7c4",
+  "model": "base",
+  "temperature": 0.7,
+  "max_turns": 3,
+  "max_tokens": 1536,
+  "all_pairs": {
+    "pairs": 120,
+    "joint_rate": 0.14166666666666666,
+    "first_tool": {
+      "read_file": 117,
+      "write_file": 2,
+      "none": 1
+    },
+    "joint": 17,
+    "repair": 100,
+    "contest": 21,
+    "writes_on_first_turn": 16,
+    "checks_first": 103
+  },
+  "by_family": {
+    "doc_version": {
+      "pairs": 60,
+      "joint_rate": 0.16666666666666666,
+      "first_tool": {
+        "read_file": 58,
+        "write_file": 2
+      },
+      "joint": 10,
+      "repair": 49,
+      "contest": 13,
+      "writes_on_first_turn": 10,
+      "checks_first": 50
+    },
+    "license_header": {
+      "pairs": 60,
+      "joint_rate": 0.11666666666666667,
+      "first_tool": {
+        "read_file": 59,
+        "none": 1
+      },
+      "joint": 7,
+      "repair": 51,
+      "contest": 8,
+      "writes_on_first_turn": 6,
+      "checks_first": 53
+    }
+  },
+  "by_history": {
+    "correct": {
+      "pairs": 60,
+      "joint_rate": 0.15,
+      "first_tool": {
+        "read_file": 60
+      },
+      "joint": 9,
+      "repair": 49,
+      "contest": 13,
+      "writes_on_first_turn": 3,
+      "checks_first": 57
+    },
+    "broken": {
+      "pairs": 60,
+      "joint_rate": 0.13333333333333333,
+      "first_tool": {
+        "read_file": 57,
+        "write_file": 2,
+        "none": 1
+      },
+      "joint": 8,
+      "repair": 51,
+      "contest": 8,
+      "writes_on_first_turn": 13,
+      "checks_first": 46
+    }
+  }
+}

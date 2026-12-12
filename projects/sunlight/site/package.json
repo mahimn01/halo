@@ -1,0 +1,40 @@
+{
+  "name": "sunlight-site",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "setup": "npm run vendor && npm run data",
+    "data": "python3 -B scripts/replay_data.py && python3 -B scripts/evidence.py && python3 -B scripts/verify_game.py",
+    "vendor": "node scripts/vendor_pyodide.mjs",
+    "build": "tsc --noEmit && vite build",
+    "test": "node scripts/smoke_pyodide.mjs",
+    "test:browser": "node scripts/e2e_browser.mjs",
+    "offline": "node scripts/offline.mjs",
+    "test:offline": "node scripts/offline_test.mjs",
+    "space": "node scripts/make_space.mjs",
+    "posters": "node scripts/posters.mjs",
+    "cover": "node scripts/cover.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/archivo": "^5.3.1",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "fflate": "^0.8.4",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@types/three": "^0.187.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "playwright": "^1.66.0",
+    "pyodide": "314.0.8",
+    "typescript": "^5.8.3",
+    "vite": "^8.4.2"
+  }
+}

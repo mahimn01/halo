@@ -138,3 +138,5 @@ def _register_builtins():
 
 
 _register_builtins()
+
+from halo.environments.tasks import sunlight_env  # noqa: E402,F401

@@ -1,0 +1,39 @@
+# SUNLIGHT Stage A, g_lora guarded recipe (validation1, Dec 8, 2026). Written by scripts/stage_a_full.py.
+model_name_or_path: mistralai/Ministral-3-8B-Instruct-2512-BF16
+use_liger_kernel: false
+dataset:
+- /root/SUNLIGHT/run_retry1/retry_rows.jsonl
+loss_type: grpo
+kl_beta: 0.05
+initial_min_log_prob: -0.5
+per_device_train_batch_size: 1
+gradient_accumulation_steps: 16
+max_steps: 784
+gradient_checkpointing: true
+gradient_checkpointing_kwargs:
+  use_reentrant: false
+learning_rate: 1.0e-05
+weight_decay: 0.01
+lr_scheduler_type: constant
+warmup_steps: 0
+max_prompt_length: 3072
+max_completion_length: 4096
+output_dir: /root/work/stageA_train
+save_strategy: steps
+save_steps: 196
+save_total_limit: 5
+save_only_model: false
+eval_strategy: 'no'
+logging_steps: 1
+logging_first_step: true
+report_to: none
+dataloader_num_workers: 0
+remove_unused_columns: false
+dataloader_drop_last: true
+seed: 1001
+use_peft: true
+lora_r: 32
+lora_alpha: 64
+lora_dropout: 0.0
+lora_target_modules: '.*language_model\.layers\.\d+\.(self_attn\.(q_proj|k_proj|v_proj|o_proj)|mlp\.(gate_proj|up_proj|down_proj))'
+resume_from_checkpoint: /root/work/stageA_train/checkpoint-392

@@ -1,0 +1,17 @@
+[
+ {
+  "name": "recipe",
+  "status": 0,
+  "summary": "Verified all four original recipes and retry_rows.jsonl\nWork directory /tmp/rehearsed\nPreparation only. No trainer launched.\n"
+ },
+ {
+  "name": "audit",
+  "status": 0,
+  "summary": "SUCCESS Halo Linux sandbox parity\n"
+ },
+ {
+  "name": "dataset",
+  "status": 0,
+  "summary": "\rGenerating train split: 0 examples [00:00, ? examples/s]\rGenerating train split: 1384 examples [00:00, 11682.40 examples/s]\rGenerating train split: 1384 examples [00:00, 11652.62 examples/s]\nSUCCESS 5.0.1 1384 12550\n"
+ }
+]

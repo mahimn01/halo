@@ -1,0 +1,12 @@
+node_modules/
+dist/
+space/
+.env*
+public/pyodide/
+public/py/sunlight/
+public/data/
+Sunlight.html
+captures/
+.DS_Store
+__pycache__/
+*.pyc

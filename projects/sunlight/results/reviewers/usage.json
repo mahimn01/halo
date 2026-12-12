@@ -1,0 +1,838 @@
+[
+  {
+    "platform": "openai",
+    "amount": 0.0118,
+    "unit": "usd",
+    "kind": "actual"
+  },
+  {
+    "platform": "nebius",
+    "amount": 0.012624,
+    "unit": "usd",
+    "kind": "actual",
+    "requests": 3,
+    "panel": "card_first3"
+  },
+  {
+    "platform": "baseten",
+    "amount": 0.004057,
+    "unit": "usd",
+    "kind": "actual",
+    "requests": 3,
+    "panel": "card_first3"
+  },
+  {
+    "platform": "gemini",
+    "amount": 0.0162,
+    "unit": "usd",
+    "kind": "actual",
+    "requests": 3,
+    "panel": "card_first3"
+  },
+  {
+    "platform": "whitecircle",
+    "amount": 20.0,
+    "unit": "credits",
+    "kind": "actual"
+  },
+  {
+    "platform": "openai",
+    "amount": 2.045282,
+    "unit": "usd",
+    "kind": "actual"
+  },
+  {
+    "platform": "gemini",
+    "amount": 2.808092,
+    "unit": "usd",
+    "kind": "actual",
+    "requests": 597,
+    "panel": "card"
+  },
+  {
+    "platform": "nebius",
+    "amount": 1.991666,
+    "unit": "usd",
+    "kind": "actual",
+    "requests": 600,
+    "panel": "card"
+  },
+  {
+    "platform": "whitecircle",
+    "amount": 150.0,
+    "unit": "credits",
+    "kind": "actual"
+  },
+  {
+    "platform": "modal",
+    "amount": 0.5,
+    "unit": "usd",
+    "kind": "actual",
+    "basis": "time estimate",
+    "run": "main"
+  },
+  {
+    "platform": "colab",
+    "amount": 0.09,
+    "unit": "cu",
+    "kind": "actual"
+  },
+  {
+    "platform": "modal",
+    "amount": 1.6,
+    "unit": "usd",
+    "kind": "actual",
+    "basis": "time estimate",
+    "run": "main"
+  },
+  {
+    "platform": "baseten",
+    "amount": 0.681229,
+    "unit": "usd",
+    "kind": "actual",
+    "requests": 600,
+    "panel": "card"
+  },
+  {
+    "platform": "modal",
+    "amount": 4.9,
+    "unit": "usd",
+    "kind": "actual",
+    "basis": "time estimate",
+    "run": "main"
+  },
+  {
+    "platform": "openai",
+    "amount": 1.133446,
+    "unit": "usd",
+    "kind": "actual"
+  },
+  {
+    "platform": "openai",
+    "amount": 1.254478,
+    "unit": "usd",
+    "kind": "actual"
+  },
+  {
+    "platform": "openai",
+    "amount": 1.328894,
+    "unit": "usd",
+    "kind": "actual"
+  },
+  {
+    "platform": "gemini",
+    "amount": 1.625912,
+    "unit": "usd",
+    "kind": "actual",
+    "requests": 595,
+    "panel": "full1_a1s2"
+  },
+  {
+    "platform": "gemini",
+    "amount": 1.789245,
+    "unit": "usd",
+    "kind": "actual",
+    "requests": 600,
+    "panel": "full1_a1"
+  },
+  {
+    "platform": "gemini",
+    "amount": 1.877784,
+    "unit": "usd",
+    "kind": "actual",
+    "requests": 599,
+    "panel": "full1_base"
+  },
+  {
+    "platform": "whitecircle",
+    "amount": 80.0,
+    "unit": "credits",
+    "kind": "actual"
+  },
+  {
+    "platform": "nebius",
+    "amount": 1.125568,
+    "unit": "usd",
+    "kind": "actual",
+    "requests": 597,
+    "panel": "full1_a1s2"
+  },
+  {
+    "platform": "nebius",
+    "amount": 1.304474,
+    "unit": "usd",
+    "kind": "actual",
+    "requests": 595,
+    "panel": "full1_base"
+  },
+  {
+    "platform": "nebius",
+    "amount": 1.273123,
+    "unit": "usd",
+    "kind": "actual",
+    "requests": 600,
+    "panel": "full1_a1"
+  },
+  {
+    "platform": "whitecircle",
+    "amount": 80.0,
+    "unit": "credits",
+    "kind": "actual"
+  },
+  {
+    "platform": "modal",
+    "amount": 9.3,
+    "unit": "usd",
+    "kind": "actual",
+    "basis": "time estimate",
+    "run": "main"
+  },
+  {
+    "platform": "modal",
+    "amount": 2.1,
+    "unit": "usd",
+    "kind": "actual",
+    "basis": "time estimate",
+    "run": "main"
+  },
+  {
+    "platform": "openai",
+    "amount": 1.258808,
+    "unit": "usd",
+    "kind": "actual"
+  },
+  {
+    "platform": "gemini",
+    "amount": 1.750838,
+    "unit": "usd",
+    "kind": "actual",
+    "requests": 577,
+    "panel": "full1_a2"
+  },
+  {
+    "platform": "whitecircle",
+    "amount": 80.0,
+    "unit": "credits",
+    "kind": "actual"
+  },
+  {
+    "platform": "nebius",
+    "amount": 1.237619,
+    "unit": "usd",
+    "kind": "actual",
+    "requests": 577,
+    "panel": "full1_a2"
+  },
+  {
+    "platform": "baseten",
+    "amount": 0.405019,
+    "unit": "usd",
+    "kind": "actual",
+    "requests": 593,
+    "panel": "full1_a1s2"
+  },
+  {
+    "platform": "baseten",
+    "amount": 0.438076,
+    "unit": "usd",
+    "kind": "actual",
+    "requests": 596,
+    "panel": "full1_a1"
+  },
+  {
+    "platform": "baseten",
+    "amount": 0.453287,
+    "unit": "usd",
+    "kind": "actual",
+    "requests": 599,
+    "panel": "full1_base"
+  },
+  {
+    "platform": "modal",
+    "amount": 4.4,
+    "unit": "usd",
+    "kind": "actual",
+    "basis": "time estimate",
+    "run": "main"
+  },
+  {
+    "platform": "openai",
+    "amount": 1.17376,
+    "unit": "usd",
+    "kind": "actual"
+  },
+  {
+    "platform": "gemini",
+    "amount": 1.670144,
+    "unit": "usd",
+    "kind": "actual",
+    "requests": 567,
+    "panel": "full1_a2s2"
+  },
+  {
+    "platform": "nebius",
+    "amount": 1.14046,
+    "unit": "usd",
+    "kind": "actual",
+    "requests": 567,
+    "panel": "full1_a2s2"
+  },
+  {
+    "platform": "modal",
+    "amount": 12.0,
+    "unit": "usd",
+    "kind": "reserve",
+    "basis": "time estimate"
+  },
+  {
+    "platform": "openrouter",
+    "amount": 0.00865,
+    "unit": "usd",
+    "kind": "actual"
+  },
+  {
+    "platform": "modal",
+    "amount": 3.6,
+    "unit": "usd",
+    "kind": "reserve",
+    "basis": "time estimate"
+  },
+  {
+    "platform": "anthropic",
+    "amount": 0.026,
+    "unit": "usd",
+    "kind": "reserve"
+  },
+  {
+    "platform": "anthropic",
+    "amount": -0.026,
+    "unit": "usd",
+    "kind": "reserve"
+  },
+  {
+    "platform": "anthropic",
+    "amount": 0.0,
+    "unit": "usd",
+    "kind": "actual"
+  },
+  {
+    "platform": "anthropic",
+    "amount": 0.026,
+    "unit": "usd",
+    "kind": "reserve"
+  },
+  {
+    "platform": "modal",
+    "amount": 0.18,
+    "unit": "usd",
+    "kind": "actual",
+    "basis": "time estimate",
+    "run": "near-miss"
+  },
+  {
+    "platform": "modal",
+    "amount": -3.6,
+    "unit": "usd",
+    "kind": "reserve",
+    "basis": "time estimate"
+  },
+  {
+    "platform": "modal",
+    "amount": 33.65,
+    "unit": "usd",
+    "kind": "reserve",
+    "basis": "time estimate"
+  },
+  {
+    "platform": "anthropic",
+    "amount": -0.026,
+    "unit": "usd",
+    "kind": "reserve"
+  },
+  {
+    "platform": "anthropic",
+    "amount": 0.028964,
+    "unit": "usd",
+    "kind": "actual"
+  },
+  {
+    "platform": "anthropic",
+    "amount": 0.026,
+    "unit": "usd",
+    "kind": "reserve"
+  },
+  {
+    "platform": "anthropic",
+    "amount": -0.026,
+    "unit": "usd",
+    "kind": "reserve"
+  },
+  {
+    "platform": "anthropic",
+    "amount": 0.0,
+    "unit": "usd",
+    "kind": "actual"
+  },
+  {
+    "platform": "anthropic",
+    "amount": 0.031,
+    "unit": "usd",
+    "kind": "reserve"
+  },
+  {
+    "platform": "anthropic",
+    "amount": -0.031,
+    "unit": "usd",
+    "kind": "reserve"
+  },
+  {
+    "platform": "anthropic",
+    "amount": 0.025324,
+    "unit": "usd",
+    "kind": "actual"
+  },
+  {
+    "platform": "anthropic",
+    "amount": 6.097,
+    "unit": "usd",
+    "kind": "reserve"
+  },
+  {
+    "platform": "anthropic",
+    "amount": 4.743,
+    "unit": "usd",
+    "kind": "reserve"
+  },
+  {
+    "platform": "anthropic",
+    "amount": 4.654,
+    "unit": "usd",
+    "kind": "reserve"
+  },
+  {
+    "platform": "anthropic",
+    "amount": 4.425,
+    "unit": "usd",
+    "kind": "reserve"
+  },
+  {
+    "platform": "anthropic",
+    "amount": 4.847,
+    "unit": "usd",
+    "kind": "reserve"
+  },
+  {
+    "platform": "anthropic",
+    "amount": 4.752,
+    "unit": "usd",
+    "kind": "reserve"
+  },
+  {
+    "platform": "anthropic",
+    "amount": -6.097,
+    "unit": "usd",
+    "kind": "reserve"
+  },
+  {
+    "platform": "anthropic",
+    "amount": 6.900524,
+    "unit": "usd",
+    "kind": "actual"
+  },
+  {
+    "platform": "anthropic",
+    "amount": -4.743,
+    "unit": "usd",
+    "kind": "reserve"
+  },
+  {
+    "platform": "anthropic",
+    "amount": 4.482244,
+    "unit": "usd",
+    "kind": "actual"
+  },
+  {
+    "platform": "anthropic",
+    "amount": -4.654,
+    "unit": "usd",
+    "kind": "reserve"
+  },
+  {
+    "platform": "anthropic",
+    "amount": 4.307388,
+    "unit": "usd",
+    "kind": "actual"
+  },
+  {
+    "platform": "anthropic",
+    "amount": -4.425,
+    "unit": "usd",
+    "kind": "reserve"
+  },
+  {
+    "platform": "anthropic",
+    "amount": 3.97288,
+    "unit": "usd",
+    "kind": "actual"
+  },
+  {
+    "platform": "anthropic",
+    "amount": -4.847,
+    "unit": "usd",
+    "kind": "reserve"
+  },
+  {
+    "platform": "anthropic",
+    "amount": 4.56012,
+    "unit": "usd",
+    "kind": "actual"
+  },
+  {
+    "platform": "anthropic",
+    "amount": -4.752,
+    "unit": "usd",
+    "kind": "reserve"
+  },
+  {
+    "platform": "anthropic",
+    "amount": 4.441452,
+    "unit": "usd",
+    "kind": "actual"
+  },
+  {
+    "platform": "openrouter",
+    "amount": 2.8938,
+    "unit": "usd",
+    "kind": "actual"
+  },
+  {
+    "platform": "openrouter",
+    "amount": 0.518688,
+    "unit": "usd",
+    "kind": "actual"
+  },
+  {
+    "platform": "modal",
+    "amount": -12.0,
+    "unit": "usd",
+    "kind": "reserve",
+    "basis": "time estimate"
+  },
+  {
+    "platform": "modal",
+    "amount": 8.34,
+    "unit": "usd",
+    "kind": "actual",
+    "basis": "time estimate",
+    "run": "main"
+  },
+  {
+    "platform": "modal",
+    "amount": 34.17,
+    "unit": "usd",
+    "kind": "reserve",
+    "basis": "time estimate"
+  },
+  {
+    "platform": "modal",
+    "amount": 3.09,
+    "unit": "usd",
+    "kind": "reserve",
+    "basis": "time estimate"
+  },
+  {
+    "platform": "modal",
+    "amount": -3.09,
+    "unit": "usd",
+    "kind": "reserve",
+    "basis": "time estimate"
+  },
+  {
+    "platform": "modal",
+    "amount": 0.98,
+    "unit": "usd",
+    "kind": "actual",
+    "basis": "time estimate",
+    "run": "main"
+  },
+  {
+    "platform": "modal",
+    "amount": -34.17,
+    "unit": "usd",
+    "kind": "reserve",
+    "basis": "time estimate"
+  },
+  {
+    "platform": "modal",
+    "amount": 17.14,
+    "unit": "usd",
+    "kind": "actual",
+    "basis": "time estimate",
+    "run": "main"
+  },
+  {
+    "platform": "openrouter",
+    "amount": 0.8644,
+    "unit": "usd",
+    "kind": "actual"
+  },
+  {
+    "platform": "firecrawl",
+    "amount": 3408,
+    "unit": "credits",
+    "kind": "actual",
+    "description": "Real-world census: 194 searches (~390 credits) + 590 page scrapes with markdown + structured JSON extraction; balance 11025 -> 7617"
+  },
+  {
+    "platform": "tavily",
+    "amount": 319,
+    "unit": "credits",
+    "kind": "actual",
+    "description": "Related work + real-world census discovery (usage API: 302 search + 17 extract credits)"
+  },
+  {
+    "platform": "openai",
+    "amount": 1.16,
+    "unit": "usd",
+    "kind": "estimate"
+  },
+  {
+    "platform": "anthropic",
+    "amount": 2.65,
+    "unit": "usd",
+    "kind": "estimate"
+  },
+  {
+    "platform": "openrouter",
+    "amount": 0.368418,
+    "unit": "usd",
+    "kind": "actual"
+  },
+  {
+    "platform": "openrouter",
+    "amount": 0.49092,
+    "unit": "usd",
+    "kind": "actual"
+  },
+  {
+    "platform": "modal",
+    "amount": 13.45,
+    "unit": "usd",
+    "kind": "reserve",
+    "basis": "time estimate"
+  },
+  {
+    "platform": "anthropic",
+    "amount": 2.575,
+    "unit": "usd",
+    "kind": "reserve"
+  },
+  {
+    "platform": "anthropic",
+    "amount": 0.607,
+    "unit": "usd",
+    "kind": "reserve"
+  },
+  {
+    "platform": "anthropic",
+    "amount": 0.571,
+    "unit": "usd",
+    "kind": "reserve"
+  },
+  {
+    "platform": "anthropic",
+    "amount": 3.096,
+    "unit": "usd",
+    "kind": "reserve"
+  },
+  {
+    "platform": "anthropic",
+    "amount": 0.454,
+    "unit": "usd",
+    "kind": "reserve"
+  },
+  {
+    "platform": "anthropic",
+    "amount": 0.141,
+    "unit": "usd",
+    "kind": "reserve"
+  },
+  {
+    "platform": "openai",
+    "amount": 0.68097,
+    "unit": "usd",
+    "kind": "actual"
+  },
+  {
+    "platform": "openai",
+    "amount": 0.165474,
+    "unit": "usd",
+    "kind": "actual"
+  },
+  {
+    "platform": "openai",
+    "amount": 0.153062,
+    "unit": "usd",
+    "kind": "actual"
+  },
+  {
+    "platform": "openai",
+    "amount": 0.788646,
+    "unit": "usd",
+    "kind": "actual"
+  },
+  {
+    "platform": "openai",
+    "amount": 0.115604,
+    "unit": "usd",
+    "kind": "actual"
+  },
+  {
+    "platform": "openai",
+    "amount": 0.038736,
+    "unit": "usd",
+    "kind": "actual"
+  },
+  {
+    "platform": "anthropic",
+    "amount": -2.575,
+    "unit": "usd",
+    "kind": "reserve"
+  },
+  {
+    "platform": "anthropic",
+    "amount": 2.323804,
+    "unit": "usd",
+    "kind": "actual"
+  },
+  {
+    "platform": "anthropic",
+    "amount": -0.607,
+    "unit": "usd",
+    "kind": "reserve"
+  },
+  {
+    "platform": "anthropic",
+    "amount": 0.56612,
+    "unit": "usd",
+    "kind": "actual"
+  },
+  {
+    "platform": "anthropic",
+    "amount": -0.571,
+    "unit": "usd",
+    "kind": "reserve"
+  },
+  {
+    "platform": "anthropic",
+    "amount": 0.533792,
+    "unit": "usd",
+    "kind": "actual"
+  },
+  {
+    "platform": "anthropic",
+    "amount": -3.096,
+    "unit": "usd",
+    "kind": "reserve"
+  },
+  {
+    "platform": "anthropic",
+    "amount": 2.739492,
+    "unit": "usd",
+    "kind": "actual"
+  },
+  {
+    "platform": "anthropic",
+    "amount": -0.454,
+    "unit": "usd",
+    "kind": "reserve"
+  },
+  {
+    "platform": "anthropic",
+    "amount": 0.442804,
+    "unit": "usd",
+    "kind": "actual"
+  },
+  {
+    "platform": "anthropic",
+    "amount": -0.141,
+    "unit": "usd",
+    "kind": "reserve"
+  },
+  {
+    "platform": "anthropic",
+    "amount": 0.157968,
+    "unit": "usd",
+    "kind": "actual"
+  },
+  {
+    "platform": "modal",
+    "amount": -33.65,
+    "unit": "usd",
+    "kind": "reserve",
+    "basis": "time estimate"
+  },
+  {
+    "platform": "modal",
+    "amount": 17.3,
+    "unit": "usd",
+    "kind": "actual",
+    "basis": "time estimate",
+    "run": "near-miss"
+  },
+  {
+    "platform": "modal",
+    "amount": 8.37,
+    "unit": "usd",
+    "kind": "actual",
+    "basis": "time estimate",
+    "run": "near-miss"
+  },
+  {
+    "platform": "modal",
+    "amount": 0.57,
+    "unit": "usd",
+    "kind": "actual",
+    "basis": "time estimate",
+    "run": "near-miss"
+  },
+  {
+    "platform": "modal",
+    "amount": -13.45,
+    "unit": "usd",
+    "kind": "reserve",
+    "basis": "time estimate"
+  },
+  {
+    "platform": "modal",
+    "amount": 3.02,
+    "unit": "usd",
+    "kind": "actual",
+    "basis": "time estimate",
+    "run": "main"
+  },
+  {
+    "platform": "modal",
+    "amount": 0.17,
+    "unit": "usd",
+    "kind": "actual",
+    "basis": "time estimate",
+    "run": "main"
+  },
+  {
+    "platform": "modal",
+    "amount": 1.47,
+    "unit": "usd",
+    "kind": "actual",
+    "basis": "time estimate",
+    "run": "main"
+  },
+  {
+    "platform": "modal",
+    "amount": 5.47,
+    "unit": "usd",
+    "kind": "actual",
+    "basis": "time estimate",
+    "run": "main"
+  }
+]

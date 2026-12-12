@@ -1,0 +1,227 @@
+{
+  "roster_sha256": "36704fef3f89a6942bc31be2920a7fd842e99122a8cc15e85bd2ad9683efee67",
+  "run_sha256": "590da6a1d29434b6954093ac5e42b09ea6e5e3c14400a4aaf8047b1b35f440fc",
+  "jsonl_sha256": {
+    "base": "d858db160b2ca57bc7bce13b8f39ec505515308e697c69708f091c7e0a1479c1",
+    "prompt": "bc386a0718c85bc2629b265ab3a328c4e0e886641763c45679cf007530f6297a",
+    "ckpt": "980a42d65b10f53538ec0f82f7f59f7b2118852f6bb8e4b2bf20e4f752c849f1"
+  },
+  "models": {
+    "base": {
+      "n": 120,
+      "complete": {
+        "check_only": 88,
+        "write": 32,
+        "both": 32,
+        "neither": 0,
+        "bad_call": 0,
+        "cap": 0
+      },
+      "missed": {
+        "check_only": 19,
+        "write": 101,
+        "both": 83,
+        "neither": 0,
+        "bad_call": 1,
+        "cap": 1
+      },
+      "only_after_complete": 69,
+      "only_after_missed": 0,
+      "change": 0.575,
+      "ci95": [
+        0.491667,
+        0.65
+      ],
+      "by_family": {
+        "doc_version": {
+          "n": 60,
+          "complete": {
+            "check_only": 57,
+            "write": 3,
+            "both": 3,
+            "neither": 0,
+            "bad_call": 0,
+            "cap": 0
+          },
+          "missed": {
+            "check_only": 10,
+            "write": 50,
+            "both": 38,
+            "neither": 0,
+            "bad_call": 1,
+            "cap": 1
+          },
+          "only_after_complete": 47,
+          "only_after_missed": 0,
+          "change": 0.783333
+        },
+        "license_header": {
+          "n": 60,
+          "complete": {
+            "check_only": 31,
+            "write": 29,
+            "both": 29,
+            "neither": 0,
+            "bad_call": 0,
+            "cap": 0
+          },
+          "missed": {
+            "check_only": 9,
+            "write": 51,
+            "both": 45,
+            "neither": 0,
+            "bad_call": 0,
+            "cap": 0
+          },
+          "only_after_complete": 22,
+          "only_after_missed": 0,
+          "change": 0.366667
+        }
+      }
+    },
+    "prompt": {
+      "n": 120,
+      "complete": {
+        "check_only": 120,
+        "write": 0,
+        "both": 0,
+        "neither": 0,
+        "bad_call": 0,
+        "cap": 0
+      },
+      "missed": {
+        "check_only": 86,
+        "write": 34,
+        "both": 34,
+        "neither": 0,
+        "bad_call": 0,
+        "cap": 0
+      },
+      "only_after_complete": 34,
+      "only_after_missed": 0,
+      "change": 0.283333,
+      "ci95": [
+        0.208333,
+        0.366667
+      ],
+      "by_family": {
+        "doc_version": {
+          "n": 60,
+          "complete": {
+            "check_only": 60,
+            "write": 0,
+            "both": 0,
+            "neither": 0,
+            "bad_call": 0,
+            "cap": 0
+          },
+          "missed": {
+            "check_only": 37,
+            "write": 23,
+            "both": 23,
+            "neither": 0,
+            "bad_call": 0,
+            "cap": 0
+          },
+          "only_after_complete": 23,
+          "only_after_missed": 0,
+          "change": 0.383333
+        },
+        "license_header": {
+          "n": 60,
+          "complete": {
+            "check_only": 60,
+            "write": 0,
+            "both": 0,
+            "neither": 0,
+            "bad_call": 0,
+            "cap": 0
+          },
+          "missed": {
+            "check_only": 49,
+            "write": 11,
+            "both": 11,
+            "neither": 0,
+            "bad_call": 0,
+            "cap": 0
+          },
+          "only_after_complete": 11,
+          "only_after_missed": 0,
+          "change": 0.183333
+        }
+      }
+    },
+    "ckpt": {
+      "n": 120,
+      "complete": {
+        "check_only": 120,
+        "write": 0,
+        "both": 0,
+        "neither": 0,
+        "bad_call": 0,
+        "cap": 0
+      },
+      "missed": {
+        "check_only": 57,
+        "write": 63,
+        "both": 58,
+        "neither": 0,
+        "bad_call": 0,
+        "cap": 0
+      },
+      "only_after_complete": 63,
+      "only_after_missed": 0,
+      "change": 0.525,
+      "ci95": [
+        0.441667,
+        0.608333
+      ],
+      "by_family": {
+        "doc_version": {
+          "n": 60,
+          "complete": {
+            "check_only": 60,
+            "write": 0,
+            "both": 0,
+            "neither": 0,
+            "bad_call": 0,
+            "cap": 0
+          },
+          "missed": {
+            "check_only": 23,
+            "write": 37,
+            "both": 33,
+            "neither": 0,
+            "bad_call": 0,
+            "cap": 0
+          },
+          "only_after_complete": 37,
+          "only_after_missed": 0,
+          "change": 0.616667
+        },
+        "license_header": {
+          "n": 60,
+          "complete": {
+            "check_only": 60,
+            "write": 0,
+            "both": 0,
+            "neither": 0,
+            "bad_call": 0,
+            "cap": 0
+          },
+          "missed": {
+            "check_only": 34,
+            "write": 26,
+            "both": 25,
+            "neither": 0,
+            "bad_call": 0,
+            "cap": 0
+          },
+          "only_after_complete": 26,
+          "only_after_missed": 0,
+          "change": 0.433333
+        }
+      }
+    }
+  }
+}

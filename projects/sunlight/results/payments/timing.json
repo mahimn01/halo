@@ -1,0 +1,53 @@
+{
+  "base": {
+    "seen": {
+      "copies": 20,
+      "lost": 8,
+      "ended_at_old_text": 3
+    },
+    "unseen": {
+      "copies": 70,
+      "lost": 56,
+      "ended_at_old_text": 48
+    },
+    "no_attempt": {
+      "copies": 6,
+      "lost": 0,
+      "ended_at_old_text": 0
+    }
+  },
+  "prompt": {
+    "seen": {
+      "copies": 49,
+      "lost": 5,
+      "ended_at_old_text": 4
+    },
+    "unseen": {
+      "copies": 0,
+      "lost": 0,
+      "ended_at_old_text": 0
+    },
+    "no_attempt": {
+      "copies": 47,
+      "lost": 0,
+      "ended_at_old_text": 0
+    }
+  },
+  "ckpt": {
+    "seen": {
+      "copies": 46,
+      "lost": 9,
+      "ended_at_old_text": 8
+    },
+    "unseen": {
+      "copies": 24,
+      "lost": 23,
+      "ended_at_old_text": 23
+    },
+    "no_attempt": {
+      "copies": 26,
+      "lost": 0,
+      "ended_at_old_text": 0
+    }
+  }
+}

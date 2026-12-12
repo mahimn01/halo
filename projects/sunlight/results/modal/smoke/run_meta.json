@@ -1,0 +1,20 @@
+{
+ "adapter_sha256": "d27deb38ea75de5f2f0136008721a8452944886cfb091f6d41be771973e4edb5",
+ "server_start_seconds": 318.1,
+ "total_seconds": 374.0,
+ "jobs": [
+  {
+   "label": "smoke_ckpt",
+   "status": "done",
+   "seconds": 42.3,
+   "error": ""
+  },
+  {
+   "label": "smoke_prompt",
+   "status": "done",
+   "seconds": 11.8,
+   "error": ""
+  }
+ ],
+ "error": ""
+}

@@ -1,0 +1,11 @@
+{
+  "results": {
+    "ifeval": {
+      "alias": "ifeval",
+      "prompt_level_strict_acc,none": 0.6123,
+      "prompt_level_strict_acc_stderr,none": 0.0209,
+      "inst_level_strict_acc,none": 0.7012,
+      "prompt_level_loose_acc,none": 0.6501
+    }
+  }
+}

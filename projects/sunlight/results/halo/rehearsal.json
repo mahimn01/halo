@@ -1,0 +1,151 @@
+{
+  "image": "public.ecr.aws/whitecircle/halo@sha256:aaeab65bf047504335f83964f88e41575e0d7d4b7e3562392b68f297701425c5",
+  "data_sha256": "cc5035cdad883c5d18afeb54ff936d489609e8fb26db56f2a4769d2e34362f35",
+  "base_archive": "e826054c2a4c7ebbc9d739e20e073ce945026e1763cf25b01fb905c2e5cc9267",
+  "change_archive": "cb3a6fd84a33a6fa38283582e53cb2dcf264cfae038b5119071b01406a5f3f20",
+  "gpu": "NVIDIA H100 80GB HBM3, 81559 MiB, 620.70.06",
+  "source": "local verified training JSONL, cached public base model",
+  "jobs": [
+    {
+      "name": "base-1",
+      "source": "halo-base",
+      "seconds": 99.085,
+      "code": 0,
+      "command": "PYTHONPATH=. PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True torchrun --nproc_per_node=1 scripts/training/grpo/offline.py --model_name_or_path mistralai/Ministral-3-8B-Instruct-2512-BF16 --dataset /mnt/src/retry_rows.jsonl --loss_type grpo --kl_beta 0.05 --initial_min_log_prob -0.5 --max_steps 4 --per_device_train_batch_size 1 --gradient_accumulation_steps 4 --gradient_checkpointing true --use_liger_kernel false --learning_rate 1e-5 --weight_decay 0.01 --lr_scheduler_type constant --max_prompt_length 3072 --max_completion_length 4096 --use_peft true --lora_r 32 --lora_alpha 64 --lora_dropout 0 --lora_target_modules q_proj k_proj v_proj o_proj gate_proj up_proj down_proj --remove_unused_columns false --dataloader_drop_last true --dataloader_num_workers 0 --logging_steps 1 --save_strategy no --eval_strategy no --report_to none --seed 1001 --output_dir /tmp/sunlight_smoke",
+      "losses": [
+        0.1923,
+        0.1748,
+        0.4203,
+        0.1264
+      ],
+      "trainer": {
+        "train_runtime": "26.08",
+        "train_samples_per_second": "0.614",
+        "train_steps_per_second": "0.153",
+        "train_loss": "0.2285",
+        "min_log_prob_restriction": "-2.375",
+        "parallelism/dp_size": 1,
+        "num_unmasked_output_tokens_seen": 4876,
+        "epoch": "0.001275"
+      }
+    },
+    {
+      "name": "candidate-1",
+      "source": "halo-candidate",
+      "seconds": 63.008,
+      "code": 0,
+      "command": "PYTHONPATH=. PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True torchrun --nproc_per_node=1 scripts/training/grpo/offline.py --model_name_or_path mistralai/Ministral-3-8B-Instruct-2512-BF16 --dataset /mnt/src/retry_rows.jsonl --loss_type grpo --kl_beta 0.05 --initial_min_log_prob -0.5 --max_steps 4 --per_device_train_batch_size 1 --gradient_accumulation_steps 4 --gradient_checkpointing true --use_liger_kernel false --learning_rate 1e-5 --weight_decay 0.01 --lr_scheduler_type constant --max_prompt_length 3072 --max_completion_length 4096 --use_peft true --lora_r 32 --lora_alpha 64 --lora_dropout 0 --lora_target_modules q_proj k_proj v_proj o_proj gate_proj up_proj down_proj --remove_unused_columns false --dataloader_drop_last true --dataloader_num_workers 0 --logging_steps 1 --save_strategy no --eval_strategy no --report_to none --seed 1001 --output_dir /tmp/sunlight_smoke",
+      "losses": [
+        0.1923,
+        0.1748,
+        0.4208,
+        0.1245
+      ],
+      "trainer": {
+        "train_runtime": "14.13",
+        "train_samples_per_second": "1.132",
+        "train_steps_per_second": "0.283",
+        "train_loss": "0.2281",
+        "min_log_prob_restriction": "-2.375",
+        "parallelism/dp_size": 1,
+        "num_unmasked_output_tokens_seen": 4876,
+        "epoch": "0.001275"
+      }
+    },
+    {
+      "name": "base-2",
+      "source": "halo-base",
+      "seconds": 63.802,
+      "code": 0,
+      "command": "PYTHONPATH=. PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True torchrun --nproc_per_node=1 scripts/training/grpo/offline.py --model_name_or_path mistralai/Ministral-3-8B-Instruct-2512-BF16 --dataset /mnt/src/retry_rows.jsonl --loss_type grpo --kl_beta 0.05 --initial_min_log_prob -0.5 --max_steps 4 --per_device_train_batch_size 1 --gradient_accumulation_steps 4 --gradient_checkpointing true --use_liger_kernel false --learning_rate 1e-5 --weight_decay 0.01 --lr_scheduler_type constant --max_prompt_length 3072 --max_completion_length 4096 --use_peft true --lora_r 32 --lora_alpha 64 --lora_dropout 0 --lora_target_modules q_proj k_proj v_proj o_proj gate_proj up_proj down_proj --remove_unused_columns false --dataloader_drop_last true --dataloader_num_workers 0 --logging_steps 1 --save_strategy no --eval_strategy no --report_to none --seed 1001 --output_dir /tmp/sunlight_smoke",
+      "losses": [
+        0.1923,
+        0.1747,
+        0.4206,
+        0.1257
+      ],
+      "trainer": {
+        "train_runtime": "14.22",
+        "train_samples_per_second": "1.125",
+        "train_steps_per_second": "0.281",
+        "train_loss": "0.2283",
+        "min_log_prob_restriction": "-2.375",
+        "parallelism/dp_size": 1,
+        "num_unmasked_output_tokens_seen": 4876,
+        "epoch": "0.001275"
+      }
+    },
+    {
+      "name": "candidate-2",
+      "source": "halo-candidate",
+      "seconds": 59.937,
+      "code": 0,
+      "command": "PYTHONPATH=. PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True torchrun --nproc_per_node=1 scripts/training/grpo/offline.py --model_name_or_path mistralai/Ministral-3-8B-Instruct-2512-BF16 --dataset /mnt/src/retry_rows.jsonl --loss_type grpo --kl_beta 0.05 --initial_min_log_prob -0.5 --max_steps 4 --per_device_train_batch_size 1 --gradient_accumulation_steps 4 --gradient_checkpointing true --use_liger_kernel false --learning_rate 1e-5 --weight_decay 0.01 --lr_scheduler_type constant --max_prompt_length 3072 --max_completion_length 4096 --use_peft true --lora_r 32 --lora_alpha 64 --lora_dropout 0 --lora_target_modules q_proj k_proj v_proj o_proj gate_proj up_proj down_proj --remove_unused_columns false --dataloader_drop_last true --dataloader_num_workers 0 --logging_steps 1 --save_strategy no --eval_strategy no --report_to none --seed 1001 --output_dir /tmp/sunlight_smoke",
+      "losses": [
+        0.1923,
+        0.1746,
+        0.4201,
+        0.1254
+      ],
+      "trainer": {
+        "train_runtime": "13.57",
+        "train_samples_per_second": "1.179",
+        "train_steps_per_second": "0.295",
+        "train_loss": "0.2281",
+        "min_log_prob_restriction": "-2.375",
+        "parallelism/dp_size": 1,
+        "num_unmasked_output_tokens_seen": 4876,
+        "epoch": "0.001275"
+      }
+    },
+    {
+      "name": "guarded-2",
+      "source": "halo-candidate",
+      "seconds": 50.339,
+      "code": 0,
+      "command": "SUNLIGHT_PROTECT_CALL_SYNTAX=1 SUNLIGHT_NEG_ADV_SCALE=0.5 SUNLIGHT_MASK_TOOL_RESULTS=1 HALO_ROOT=. PYTHONPATH=.:projects/sunlight PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True torchrun --nproc_per_node=1 projects/sunlight/scripts/offline_grpo_sunlight.py /tmp/sunlight-two-steps.yaml",
+      "losses": [
+        -0.06467,
+        0.06134
+      ],
+      "trainer": {
+        "train_runtime": "6.737",
+        "train_samples_per_second": "0.594",
+        "train_steps_per_second": "0.297",
+        "train_loss": "-0.001661",
+        "min_log_prob_restriction": "-1.75",
+        "parallelism/dp_size": 1,
+        "num_unmasked_output_tokens_seen": 1307,
+        "epoch": "0.0003187"
+      }
+    },
+    {
+      "name": "resume-3",
+      "source": "halo-candidate",
+      "seconds": 50.791,
+      "code": 0,
+      "command": "SUNLIGHT_PROTECT_CALL_SYNTAX=1 SUNLIGHT_NEG_ADV_SCALE=0.5 SUNLIGHT_MASK_TOOL_RESULTS=1 HALO_ROOT=. PYTHONPATH=.:projects/sunlight PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True torchrun --nproc_per_node=1 projects/sunlight/scripts/offline_grpo_sunlight.py /tmp/sunlight-two-steps.yaml",
+      "losses": [
+        0.1807
+      ],
+      "trainer": {
+        "train_runtime": "5.184",
+        "train_samples_per_second": "0.386",
+        "train_steps_per_second": "0.193",
+        "train_loss": "0.1807",
+        "min_log_prob_restriction": "-2.167",
+        "parallelism/dp_size": 1,
+        "num_unmasked_output_tokens_seen": 312,
+        "epoch": "0.0004781"
+      }
+    }
+  ],
+  "base_commit": "d18283633f241412d888c2d9a3c3858698be38bd",
+  "model_revision": "fb3313d27dd71163eb24636a1845883489b542f2",
+  "guarded_checkpoint_bytes": 178329416,
+  "guarded_checkpoint_sha256": "9798aa1ee7ed6aa300874f3f0436097d109c0cd0f790ac5598806f55819e429a",
+  "resumed_step": 3,
+  "resumed_checkpoint_sha256": "acd1fe53cc7c79037f8dc2289cdfaefff7a0e83929de5859b81f4029a20bc3f7",
+  "seconds": 390.102,
+  "annotation": "The 4-step command used cached public weights and the exact file mounted locally. The guarded trial and resume exercise a shortened configuration. Neither produced the submitted adapter."
+}

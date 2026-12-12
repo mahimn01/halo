@@ -1,0 +1,130 @@
+/* The story is fully readable with or without graphics. */
+.sr-copy{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.story .lesson h2{font-size:clamp(47px,min(5.56vw,9.4svh),96px);line-height:1.02}
+.story .lesson .toggle{margin-top:23px}
+.story .lesson .subtle{margin-top:16px}
+.story .lesson .subtle svg{color:var(--warm)}
+.story .lesson .dek{max-width:min(23em,94%)}
+.story .lesson .secondary{max-width:min(23.8em,96%)}
+.story #mistake .secondary,.story #lesson .secondary{min-height:4.29em}
+.rig:is([data-page="job"],[data-page="mistake"],[data-page="lesson"]) .rotate-zone{display:none}
+.rig:is([data-page="job"],[data-page="mistake"],[data-page="lesson"]) .still img{display:none}
+.paper-holder{position:absolute;top:var(--light-top,48%);left:min(72.2%,50% + 40.9svh);transform:translate(-50%,-50%);display:none;width:calc(var(--light-size)*.675);container-type:inline-size}
+.rig[data-page=job] .first-sheet,.rig[data-page=mistake] .last-sheet,.rig[data-page=lesson] .grade-sheet{display:block}
+.fallback-paper{font-size:4.38cqw;min-height:89cqw;background:#fffef8;padding:7% 8%;transform:perspective(145cqw) rotateY(-8deg) rotateX(6deg) rotateZ(-4deg);box-shadow:1cqw 1cqw #e9e6dc,1.45cqw 1.55cqw #d5d1c4,1.55cqw 5cqw 6cqw -2cqw #22130538}
+.last-sheet .fallback-paper{transform:perspective(185cqw) rotateY(8deg) rotateX(4deg) rotateZ(4deg)}
+.fallback-paper>div{display:flex;align-items:center;font-size:1.55em;font-weight:600;padding-bottom:4%;border-bottom:1px solid;margin-bottom:4%;letter-spacing:-.04em}
+.fallback-paper em{width:.94em;height:.94em;background:var(--red);border-radius:50%;margin-right:.36em}
+.fallback-paper p{display:grid;grid-template-columns:1fr .9fr .7fr;gap:6%;border-bottom:1px solid var(--rule);text-align:right;padding:3.5% 2%}
+.fallback-paper p span:first-child{text-align:left}
+.fallback-paper p.called{background:#fce7dd;color:var(--warm)}
+.fallback-paper strong{display:block;font-weight:510;font-size:1.45em;margin:6% 0 8%}
+.grade-sheet p{display:flex;justify-content:space-between;border-top:1px solid}
+.grade-sheet p b{color:var(--warm)}
+@media(max-width:760px) and (min-height:560px),(max-aspect-ratio:98/100){
+  .paper-holder{left:50%;width:calc(var(--light-size)*.748)}
+  .story .lesson{padding-bottom:3.1svh}
+  .story .lesson h2{font-size:clamp(34px,min(10.7vw,5.58svh),64px);margin:1.92svh 0 1.5svh}
+  .story .lesson .dek,.story .lesson .secondary{max-width:33em}
+  .story .lesson .toggle{margin-top:1.86svh}
+  .story .lesson .subtle{margin-top:1.12svh;padding:9px 0}
+  .story .lesson .toggle button{padding:10px 14px}
+  .story .lesson .secondary{margin-top:1.5svh}
+}
+@media(max-height:690px),(max-width:360px){
+  .story .lesson .toggle{margin-top:13px}
+  .story .lesson .toggle button{padding:9px 11px;font-size:13px}
+  .story .lesson h2{font-size:min(10vw,6.3svh);margin:12px 0}
+  .story .lesson .subtle{margin-top:5px;padding-block:9px}
+  .story .lesson .secondary{margin-top:9px}
+}
+@media(max-height:600px) and (min-aspect-ratio:1/1){
+  .story .lesson h2{font-size:min(5.65vw,9svh)}
+  .story .lesson .dek{font-size:15px;line-height:1.39}
+  .story .lesson .toggle button{padding:7px 11px}
+  .story .lesson .toggle{margin-top:10px}
+  .story .lesson .subtle{padding-block:7px}
+  .story .lesson .secondary{margin-top:8px}
+}
+
+/* In a short landscape window keep the drawing on the right, and give
+   the words a wider column. The explanatory footnotes remain in flow. */
+@media(max-height:520px) and (min-aspect-ratio:1/1){
+  .story{--vh:max(385px,var(--screen))}
+  .story .page{padding-block:calc(var(--nav) + 12px) 14px}
+  .story .copy,.story .chapter .copy{width:55.3%}
+  .story .lesson h2,.story #experiment h2,.story #model h2{font-size:clamp(28px,4.3vw,42px);line-height:1.03;margin:9px 0}
+  .story .lesson h2 br{display:none}
+  .story .lesson h2 br:after{content:' '}
+  .story .chapter .dek,.story .lesson .secondary{width:100%;max-width:100%;font-size:15px;line-height:1.35}
+  .story .hero .dek{font-size:15px;line-height:1.35}
+  .story .lesson .subtle{font-size:14px}
+  .intro-tag,.eyebrow{font-size:10px}
+  .inspector label,.story .inspector p,.story .dial p{font-size:13px}
+  .inspector .toggle button{padding-block:8px}
+  .inspector label{margin:9px 0 0}
+  .scrubber{height:33px;margin:2px 0 8px}
+  .answers>div{min-height:20px}
+  .rail{height:23px}
+  .dial{margin-top:4px}
+  .dial p{margin-top:5px;padding-top:5px}
+  .story #experiment{padding-block:calc(var(--nav) + 9px) 12px}
+  .story .hero .actions{margin-top:15px;gap:12px}
+  .hero .ink-link{font-size:15px;gap:7px}
+}
+@media(max-height:379px) and (min-aspect-ratio:1/1){
+  .story{--vh:max(340px,var(--screen))}
+  .story .chapter .dek,.story .lesson .secondary,.story .hero .dek{font-size:14px}
+  .story .lesson h2,.story #experiment h2,.story #model h2{font-size:clamp(24px,4.5vw,32px)}
+  .story .inspector{margin-top:7px}
+  .story .inspector label{margin-top:5px}
+  .story .inspector p,.story .dial p{font-size:12px;line-height:1.3}
+}
+
+@media(max-height:415px) and (min-aspect-ratio:1/1){
+  :root{--nav:45px}
+  .mast .tools .round{height:38px}
+  .story{--vh:max(320px,var(--screen))}
+  .story .chapter{padding-block:calc(var(--nav) + 7px) 9px}
+  .story #experiment{padding-block:calc(var(--nav) + 6px) 9px}
+  .story .lesson h2,.story #model h2,.story #experiment h2{margin:6px 0 8px}
+  .story .lesson .toggle{margin-top:8px}
+  .story .lesson .secondary{margin-top:6px}
+  .story #lesson .secondary,.story #mistake .secondary{min-height:0}
+  .story .lesson .subtle{margin:1px 0 0;padding-block:7px}
+  .story #experiment .eyebrow{display:none}
+  .story #experiment .dek{font-size:14px}
+  .dial{max-width:100%}
+  .dial .dose-line label{font-size:12px}
+  .dial .dose-line{font-size:13px;gap:4px}
+  .dial .dose-line button{min-height:29px}
+  .story .inspector p,.story .dial p{font-size:12px}
+  .story .inspector{max-width:99%}
+  .answers>div{min-height:19px}
+}
+@media(max-height:354px) and (min-aspect-ratio:1/1){
+  .story .chapter .eyebrow{display:none}
+  .story .chapter .dek,.story .lesson .secondary{font-size:14px;line-height:1.29}
+  .story .lesson h2,.story #model h2,.story #experiment h2{margin:3px 0 6px}
+  .story #model .inspector label{font-size:13px}
+  .story #model .inspector{margin-top:5px}
+  .story #model .toggle button{font-size:13px;padding-block:6px}
+  .story #model .scrubber{height:29px;margin:0 0 4px}
+  .story #experiment .answers>div{min-height:18px}
+  .story #experiment .dial p{padding-top:3px;margin-top:3px}
+}
+
+.story .next-step{margin-top:9px;line-height:1.3;padding:10px 0}
+.story .next-step svg{color:var(--warm)}
+@media(max-height:760px),(max-width:760px){
+  .story .next-step{margin-top:5px;padding:8px 0;font-size:14px}
+}
+@media(max-height:590px) and (min-aspect-ratio:1/1){
+  .story .next-step{font-size:13px;padding:6px 0;margin-top:1px}
+}
+@media(max-height:419px) and (min-aspect-ratio:1/1){
+  .story .next-step{font-size:12px;padding:4px 0}
+  #experiment .dial p,#model .inspector p{display:inline}
+  .story #experiment .dial p{border:0;padding:0;margin:0}
+  .story :is(#model,#experiment) .next-step{display:inline-flex;vertical-align:baseline;gap:3px;padding:2px 0 3px 8px;min-height:23px}
+}

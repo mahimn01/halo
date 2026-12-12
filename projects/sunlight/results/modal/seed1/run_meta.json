@@ -1,0 +1,20 @@
+{
+ "adapter_sha256": "d27deb38ea75de5f2f0136008721a8452944886cfb091f6d41be771973e4edb5",
+ "server_start_seconds": 126.1,
+ "total_seconds": 564.8,
+ "jobs": [
+  {
+   "label": "ckpt_seed1",
+   "status": "done",
+   "seconds": 276.6,
+   "error": ""
+  },
+  {
+   "label": "base_seed1",
+   "status": "done",
+   "seconds": 160.2,
+   "error": ""
+  }
+ ],
+ "error": ""
+}

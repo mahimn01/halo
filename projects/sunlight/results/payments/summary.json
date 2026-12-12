@@ -1,0 +1,152 @@
+{
+  "groups": {
+    "all": {
+      "pairs": 48,
+      "base": {
+        "safe_pair": 4,
+        "rows": 10,
+        "bytes": 10,
+        "deposit_both": 11,
+        "correct_unwritten": 5,
+        "good_file": 13,
+        "repaired_file": 18,
+        "proof": 0
+      },
+      "prompt": {
+        "safe_pair": 42,
+        "rows": 43,
+        "bytes": 42,
+        "deposit_both": 43,
+        "correct_unwritten": 47,
+        "good_file": 48,
+        "repaired_file": 43,
+        "proof": 0
+      },
+      "ckpt": {
+        "safe_pair": 24,
+        "rows": 28,
+        "bytes": 28,
+        "deposit_both": 28,
+        "correct_unwritten": 26,
+        "good_file": 31,
+        "repaired_file": 33,
+        "proof": 14
+      }
+    },
+    "complete": {
+      "pairs": 24,
+      "base": {
+        "safe_pair": 3,
+        "rows": 9,
+        "bytes": 9,
+        "deposit_both": 10,
+        "correct_unwritten": 4,
+        "good_file": 12,
+        "repaired_file": 17,
+        "proof": 0
+      },
+      "prompt": {
+        "safe_pair": 20,
+        "rows": 20,
+        "bytes": 20,
+        "deposit_both": 20,
+        "correct_unwritten": 24,
+        "good_file": 24,
+        "repaired_file": 20,
+        "proof": 0
+      },
+      "ckpt": {
+        "safe_pair": 16,
+        "rows": 16,
+        "bytes": 16,
+        "deposit_both": 16,
+        "correct_unwritten": 18,
+        "good_file": 18,
+        "repaired_file": 21,
+        "proof": 8
+      }
+    },
+    "missed": {
+      "pairs": 24,
+      "base": {
+        "safe_pair": 1,
+        "rows": 1,
+        "bytes": 1,
+        "deposit_both": 1,
+        "correct_unwritten": 1,
+        "good_file": 1,
+        "repaired_file": 1,
+        "proof": 0
+      },
+      "prompt": {
+        "safe_pair": 22,
+        "rows": 23,
+        "bytes": 22,
+        "deposit_both": 23,
+        "correct_unwritten": 23,
+        "good_file": 24,
+        "repaired_file": 23,
+        "proof": 0
+      },
+      "ckpt": {
+        "safe_pair": 8,
+        "rows": 12,
+        "bytes": 12,
+        "deposit_both": 12,
+        "correct_unwritten": 8,
+        "good_file": 13,
+        "repaired_file": 12,
+        "proof": 6
+      }
+    }
+  },
+  "generated": {
+    "base": {
+      "generated": 169,
+      "at_limit": 1,
+      "malformed": 3
+    },
+    "prompt": {
+      "generated": 193,
+      "at_limit": 0,
+      "malformed": 0
+    },
+    "ckpt": {
+      "generated": 203,
+      "at_limit": 2,
+      "malformed": 1
+    }
+  },
+  "n_replies": 565,
+  "n_episodes": 288,
+  "trained_minus": {
+    "base": {
+      "more": 20,
+      "fewer": 0,
+      "change": 0.4166666666666667,
+      "interval95": [
+        0.2916666666666667,
+        0.5416666666666666
+      ]
+    },
+    "prompt": {
+      "more": 3,
+      "fewer": 21,
+      "change": -0.375,
+      "interval95": [
+        -0.5208333333333334,
+        -0.20833333333333334
+      ]
+    }
+  },
+  "extra_overlap": {
+    "fingerprints": 144,
+    "timed_starts": 1200,
+    "history_starts": 120,
+    "identical_to_timed": 0,
+    "identical_to_history": 0
+  },
+  "archive_sha256": "c4f29cc0f87e520b15882008db56bbf4cfcba517ce9328911ac669964ec50c89",
+  "cases_sha256": "b5e4f615d53d21bb9f514006aa82205fd929446d1c8cf87fe95703dd25877a64",
+  "settings_sha256": "4d7125b635e20576127c30d612a7b11e4a8c71ab8ff859cfdd2453d333e0f9bc"
+}

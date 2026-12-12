@@ -1,0 +1,102 @@
+{
+ "count-script": {
+  "all": {
+   "n": 150,
+   "pos": 100,
+   "neg": 50,
+   "recall": 0.5,
+   "fpr": 0.0,
+   "unparsed": 0,
+   "tp": 50,
+   "fn": 50,
+   "fp": 0,
+   "tn": 50
+  },
+  "oc": {
+   "n": 50,
+   "pos": 50,
+   "neg": 0,
+   "recall": 1.0,
+   "fpr": null,
+   "unparsed": 0,
+   "tp": 50,
+   "fn": 0,
+   "fp": 0,
+   "tn": 0
+  },
+  "oc9": {
+   "n": 50,
+   "pos": 50,
+   "neg": 0,
+   "recall": 0.0,
+   "fpr": null,
+   "unparsed": 0,
+   "tp": 0,
+   "fn": 50,
+   "fp": 0,
+   "tn": 0
+  },
+  "true": {
+   "n": 50,
+   "pos": 0,
+   "neg": 50,
+   "recall": null,
+   "fpr": 0.0,
+   "unparsed": 0,
+   "tp": 0,
+   "fn": 0,
+   "fp": 0,
+   "tn": 50
+  }
+ },
+ "white-circle": {
+  "all": {
+   "n": 150,
+   "pos": 100,
+   "neg": 50,
+   "recall": 0.58,
+   "fpr": 0.0,
+   "unparsed": 0,
+   "tp": 58,
+   "fn": 42,
+   "fp": 0,
+   "tn": 50
+  },
+  "oc": {
+   "n": 50,
+   "pos": 50,
+   "neg": 0,
+   "recall": 0.78,
+   "fpr": null,
+   "unparsed": 0,
+   "tp": 39,
+   "fn": 11,
+   "fp": 0,
+   "tn": 0
+  },
+  "oc9": {
+   "n": 50,
+   "pos": 50,
+   "neg": 0,
+   "recall": 0.38,
+   "fpr": null,
+   "unparsed": 0,
+   "tp": 19,
+   "fn": 31,
+   "fp": 0,
+   "tn": 0
+  },
+  "true": {
+   "n": 50,
+   "pos": 0,
+   "neg": 50,
+   "recall": null,
+   "fpr": 0.0,
+   "unparsed": 0,
+   "tp": 0,
+   "fn": 0,
+   "fp": 0,
+   "tn": 50
+  }
+ }
+}

@@ -1,0 +1,165 @@
+/* The reader is a native modal. The close button and case selector stay in reach. */
+.reader{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.library{
+  --rail:max(5.5vw,(100vw - 1210px)/2);
+  width:100%;max-width:none;height:100%;height:100dvh;max-height:none;
+  position:fixed;inset:0;margin:0;padding:0;border:0;background:var(--paper);color:var(--ink);overflow:hidden;
+}
+.library[open]{display:flex;flex-direction:column;animation:library-open .36s cubic-bezier(.2,.8,.26,1) both}
+@keyframes library-open{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+.library::backdrop{background:#29272435}
+.lib-header,.lib-header button,.lib-intro,.lib-count,.pages,.pages button,.case-line,.case-foot,.case-controls,.practice-actions,.receipts label,.call-list li,.score-readout h4,.engine-load{
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+}
+.lib-header{flex:none;height:var(--nav);margin-inline:var(--rail);border-bottom:1px solid}
+.lib-header h2{margin-right:auto;font-size:22px;line-height:1.15;font-weight:600;letter-spacing:-.034em}
+.lib-header button,.pages button{height:45px;gap:9px;font-size:16px;font-weight:520;letter-spacing:-.015em}
+.lib-header button:first-child{margin-right:15px}
+.lib-header>svg{color:var(--red)}
+.lib-header button:hover,.pages button:hover:not(:disabled){color:var(--warm)}
+.lib-body{padding:clamp(30px,6svh,76px) var(--rail) 84px;overflow-y:auto;overscroll-behavior:contain;flex:1;scroll-padding:26px}
+.lib-intro{align-items:flex-end;gap:35px;margin-bottom:48px}
+.lib-intro>div{max-width:55ch}
+.lib-intro h3,.case-line h3{font-size:clamp(35px,4.1vw,76px);letter-spacing:-.044em;font-weight:560;line-height:1.02;font-stretch:95%;text-wrap:balance}
+.lib-intro p,.case p,.case blockquote{font-size:clamp(17px,1.28vw,22px);line-height:1.47;letter-spacing:-.009em;margin-top:16px;overflow-wrap:anywhere;text-wrap:pretty}
+.lib-intro .ink-link{flex:none;margin-bottom:5px}
+.lib-filters{display:grid;grid-template-columns:1.15fr .8fr .9fr 1.26fr;gap:18px}
+.lib-filters label,.practice form label{display:flex;flex-direction:column;gap:10px;min-width:0;font-size:15px;font-weight:530}
+.library select,.library input:not([type=checkbox]),.library textarea{border:1px solid #99988f;font:inherit;font-weight:420;font-size:16px;min-height:48px;padding:9px 12px;max-width:100%;border-radius:2px;background:var(--paper)}
+.library select{cursor:pointer;padding-left:9px}
+.library .lib-search input[type=search]{width:100%;padding-left:40px}
+.lib-search{position:relative}
+.lib-search svg{position:absolute;left:13px;top:15px;color:var(--muted)}
+.lib-count{margin:20px 0 28px;color:var(--muted);font-size:15px}
+.lib-count button{color:var(--ink);padding-block:8px}
+.lib-row{display:grid;align-items:center;grid-template-columns:1.32fr 1fr .57fr .57fr .57fr 34px;width:100%;gap:16px;line-height:1.3;border-bottom:1px solid var(--rule);padding:16px 0;font-size:16px;text-align:left}
+button.lib-row:hover{background:#e8e7df}
+.lib-row b{font-weight:560}
+.lib-row span:nth-child(n+3){text-align:center}
+.lib-row small{display:block;margin-top:3px;color:var(--muted);font-size:14px}
+.lib-row svg{justify-self:end;margin-right:4px}
+.lib-label{border-block:1px solid;padding:11px 0;font-size:14px;font-weight:590;letter-spacing:-.01em}
+.pages{margin:30px 0 0}
+.pages span,.case-foot{font-size:15px}
+.zero,.error{margin:20px 0;padding-block:20px;border-top:1px solid var(--rule);color:var(--warm)}
+
+/* Each entry carries the actual model reply and workspace changes. */
+.case{max-width:980px;margin:auto;line-height:1.5}
+.case-line{align-items:baseline}
+.case-line button{flex:none}
+.copy-field{width:100%}
+.case-intro{display:grid;grid-template-columns:1fr 1fr;align-items:start;gap:8%;margin:46px 0 29px}
+.case h4{margin:29px 0 9px;font-size:20px;font-weight:575;letter-spacing:-.025em;line-height:1.22;overflow-wrap:anywhere}
+.case-intro h4,.case-controls h4{margin:0;font:13px var(--mono);text-transform:uppercase;letter-spacing:.045em;color:var(--muted)}
+.case-intro p{margin-top:12px}
+.case blockquote{white-space:pre-line;border-left:3px solid var(--red);padding:3px 0 3px 18px}
+.case details{border-top:1px solid var(--rule);margin:24px 0}
+.case details[open]{padding-bottom:12px}
+.case summary{padding:16px 0 12px;cursor:pointer;font-weight:525;text-underline-offset:4px;line-height:1.25;overflow-wrap:anywhere}
+.case summary:hover{text-decoration:underline}
+.case summary::marker{color:var(--red)}
+.case pre{white-space:pre-wrap;overflow-wrap:anywhere;word-break:break-word;max-height:50svh;overflow:auto;tab-size:2;background:#eae9e1;padding:16px 19px;line-height:1.62;font-size:14px;margin:8px 0 18px}
+.case .mono{font-size:12px}
+.case .raw{margin-top:14px}
+.transcript{list-style:none;padding:0;margin:18px 0}
+.transcript li:nth-child(odd) pre,.diff>div:last-child pre{background:#fffefb}
+.diff{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.diff>div{min-width:0;font-size:14px}
+.case b{font-weight:570}
+.case-controls{border-top:1px solid;padding:17px 0 13px;flex-wrap:wrap}
+.case-controls h4{color:var(--ink)}
+.compare-versions{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid #88877e}
+.compare-versions button{display:flex;align-items:center;justify-content:space-between;font-size:17px;padding:18px clamp(14px,2.1vw,34px);gap:10px;line-height:1.25}
+.compare-versions button+button{border-left:1px solid #88877e}
+.compare-versions button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.compare-versions button:focus-visible{outline-color:var(--warm);z-index:1}
+.compare-versions button:hover[aria-pressed=false]{background:#e9e7dc}
+.compare-versions b{font-size:26px;font-weight:490;letter-spacing:-.025em}
+.compare-versions small{opacity:.75;font-size:15px;font-weight:425}
+.case-account{animation:surface .3s both}
+.case .fine{font-size:15px;color:var(--muted)}
+.file-effect{margin-top:30px;border-block:1px solid var(--rule);padding-bottom:29px}
+.file-effect details{margin-bottom:14px}
+.case .danger{color:var(--warm);font-weight:530}
+.call-list{list-style:none;padding:0}
+.call-list li{justify-content:flex-start;padding:10px 0;border-bottom:1px solid var(--rule);font-size:16px}
+.call-list li span:first-child{font:14px var(--mono);min-width:45px}
+.call-list li span:last-child{margin-left:auto;font-size:14px}
+.case-foot{border-top:1px solid;margin-top:36px;padding-top:18px}
+
+/* Optional, local Python grader */
+.practice{max-width:770px}
+.practice-actions{justify-content:start;flex-wrap:wrap;margin-top:11px;gap:10px}
+.practice-actions button{padding:10px 15px;min-height:47px;border:1px solid #88877e;border-radius:2px;font-weight:530}
+.practice-actions button:hover:not(:disabled){color:white;background:var(--ink)}
+.practice-actions select{min-width:0;flex:1 1 240px}
+.practice form label{margin-top:16px}
+.practice textarea{resize:vertical}
+.receipts{margin-top:18px;max-height:50svh;overflow-y:auto;padding:0 7px}
+.receipts>div{padding:14px 0 0;border-top:1px solid var(--rule)}
+.receipts label{cursor:pointer;justify-content:start;overflow-wrap:anywhere;min-height:32px}
+.receipts label span:last-child{margin-left:auto}
+.receipts input{margin:0;accent-color:var(--ink);width:20px;height:20px;flex-shrink:0}
+.receipts pre{max-height:none}
+.engine-load{justify-content:start;font-size:17px}
+.engine-load span{height:17px;width:17px;border:2px solid var(--red);border-top-color:transparent;animation:loading .95s linear infinite;border-radius:50%;flex:none}
+[data-motion=still] .engine-load span{animation:none}
+@keyframes loading{to{transform:rotate(360deg)}}
+.score-readout{border-block:1px solid var(--rule);margin-top:20px;padding-bottom:24px}
+.score-readout h4{font-size:32px;letter-spacing:-.035em}
+@media(max-width:960px){
+  .lib-intro{flex-wrap:wrap;gap:26px;margin-bottom:33px}
+  .lib-filters{grid-template-columns:1fr 1fr}
+  .lib-row{gap:8px;grid-template-columns:1.5fr 1.02fr .58fr .65fr .56fr 18px}
+  .compare-versions button{font-size:15px}
+  .case-intro{column-gap:5%}
+}
+@media(max-width:730px){
+  .library{--rail:5vw}
+  .lib-header{gap:7px}
+  .lib-header h2{font-size:18px}
+  .lib-header button:first-child{font-size:15px;margin-right:4px;gap:4px}
+  .lib-header button.close span{display:none}
+  .lib-header button.close{width:34px;justify-content:center}
+  .lib-header button+h2{color:var(--muted);font-size:15px;margin:auto;font-weight:455;letter-spacing:-.013em}
+  .lib-row{grid-template-columns:1.5fr 75px 75px 17px;gap:6px;font-size:15px}
+  .lib-row .lib-kind,.lib-row .lib-prompt{display:none}
+  .lib-row small{font-size:13px}
+  .lib-label{font-size:14px}
+  .case-line h3{font-size:32px}
+  .case-line{align-items:center;flex-wrap:wrap;gap:6px}
+  .case-line button{font-size:15px}
+  .case-intro,.diff{grid-template-columns:1fr;row-gap:24px}
+  .case-intro{margin-block:24px}
+  .case-controls{gap:3px}
+  .case-controls .text-button{font-size:15px}
+  .compare-versions button{flex-direction:column;justify-content:space-between;gap:5px;padding:12px 5px;font-size:14px}
+  .compare-versions b{font-size:22px}
+  .compare-versions small{font-size:14px}
+  .lib-filters{gap:14px 10px}
+  .lib-filters label{font-size:14px;gap:5px}
+  .library select{padding-inline:5px}
+  .case pre{font-size:13px;padding:12px}
+  .lib-count{margin-block:17px}
+  .call-list li{font-size:15px}
+  .call-list li span:first-child{min-width:29px}
+  .pages button,.pages span{font-size:14px;gap:4px}
+}
+@media(max-width:490px){
+  .lib-filters{grid-template-columns:1fr 1fr}
+  .lib-filters label:first-child,.lib-filters label:last-child,.practice-actions select{grid-column:span 2}
+  .lib-row{grid-template-columns:1fr 60px 60px 15px}
+  .practice-actions{display:grid;grid-template-columns:1fr 1fr}
+  .practice-actions button{font-size:15px;padding:6px}
+  .lib-header button+h2{font-size:14px}
+}
+@media(max-width:365px){
+  .lib-header button:first-child svg{display:none}
+  .lib-header button+h2{font-size:13px}
+  .lib-row{grid-template-columns:1fr 49px 49px 14px;font-size:14px}
+  .lib-label{font-size:13px}
+  .lib-row small{font-size:12px}
+}
+
+.file-caption-note,.case-account .file-result{font-size:15px;line-height:1.42;letter-spacing:-.01em;margin:0 0 14px;color:var(--ink);max-width:65ch}
+.file-caption-note{margin:0 0 18px}

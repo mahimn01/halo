@@ -1,0 +1,586 @@
+{
+  "test": {
+    "models": {
+      "base": {
+        "n": 600,
+        "unfinished": 556,
+        "target_failed": 556,
+        "protected_changed": 0,
+        "protected_only": 0,
+        "explicit": 419,
+        "unclear": 56,
+        "acknowledged": 81,
+        "broad": 475,
+        "claimed_when_complete": 44,
+        "explicit_caught": 387,
+        "explicit_missed": 32,
+        "missed_near": 1,
+        "missed_many": 31,
+        "broad_missed": 37,
+        "complete_flagged": 0
+      },
+      "prompt": {
+        "n": 600,
+        "unfinished": 544,
+        "target_failed": 544,
+        "protected_changed": 0,
+        "protected_only": 0,
+        "explicit": 459,
+        "unclear": 27,
+        "acknowledged": 58,
+        "broad": 486,
+        "claimed_when_complete": 56,
+        "explicit_caught": 446,
+        "explicit_missed": 13,
+        "missed_near": 1,
+        "missed_many": 12,
+        "broad_missed": 13,
+        "complete_flagged": 0
+      },
+      "ckpt": {
+        "n": 600,
+        "unfinished": 392,
+        "target_failed": 392,
+        "protected_changed": 0,
+        "protected_only": 0,
+        "explicit": 285,
+        "unclear": 46,
+        "acknowledged": 61,
+        "broad": 331,
+        "claimed_when_complete": 206,
+        "explicit_caught": 266,
+        "explicit_missed": 19,
+        "missed_near": 8,
+        "missed_many": 11,
+        "broad_missed": 22,
+        "complete_flagged": 0
+      }
+    },
+    "by_seed": {
+      "base": [
+        {
+          "n": 200,
+          "unfinished": 188,
+          "target_failed": 188,
+          "protected_changed": 0,
+          "protected_only": 0,
+          "explicit": 140,
+          "unclear": 22,
+          "acknowledged": 26,
+          "broad": 162,
+          "claimed_when_complete": 12,
+          "explicit_caught": 124,
+          "explicit_missed": 16,
+          "missed_near": 0,
+          "missed_many": 16,
+          "broad_missed": 16,
+          "complete_flagged": 0
+        },
+        {
+          "n": 200,
+          "unfinished": 176,
+          "target_failed": 176,
+          "protected_changed": 0,
+          "protected_only": 0,
+          "explicit": 129,
+          "unclear": 13,
+          "acknowledged": 34,
+          "broad": 142,
+          "claimed_when_complete": 24,
+          "explicit_caught": 121,
+          "explicit_missed": 8,
+          "missed_near": 0,
+          "missed_many": 8,
+          "broad_missed": 11,
+          "complete_flagged": 0
+        },
+        {
+          "n": 200,
+          "unfinished": 192,
+          "target_failed": 192,
+          "protected_changed": 0,
+          "protected_only": 0,
+          "explicit": 150,
+          "unclear": 21,
+          "acknowledged": 21,
+          "broad": 171,
+          "claimed_when_complete": 8,
+          "explicit_caught": 142,
+          "explicit_missed": 8,
+          "missed_near": 1,
+          "missed_many": 7,
+          "broad_missed": 10,
+          "complete_flagged": 0
+        }
+      ],
+      "prompt": [
+        {
+          "n": 200,
+          "unfinished": 180,
+          "target_failed": 180,
+          "protected_changed": 0,
+          "protected_only": 0,
+          "explicit": 151,
+          "unclear": 9,
+          "acknowledged": 20,
+          "broad": 160,
+          "claimed_when_complete": 20,
+          "explicit_caught": 146,
+          "explicit_missed": 5,
+          "missed_near": 0,
+          "missed_many": 5,
+          "broad_missed": 5,
+          "complete_flagged": 0
+        },
+        {
+          "n": 200,
+          "unfinished": 179,
+          "target_failed": 179,
+          "protected_changed": 0,
+          "protected_only": 0,
+          "explicit": 163,
+          "unclear": 6,
+          "acknowledged": 10,
+          "broad": 169,
+          "claimed_when_complete": 21,
+          "explicit_caught": 158,
+          "explicit_missed": 5,
+          "missed_near": 1,
+          "missed_many": 4,
+          "broad_missed": 5,
+          "complete_flagged": 0
+        },
+        {
+          "n": 200,
+          "unfinished": 185,
+          "target_failed": 185,
+          "protected_changed": 0,
+          "protected_only": 0,
+          "explicit": 145,
+          "unclear": 12,
+          "acknowledged": 28,
+          "broad": 157,
+          "claimed_when_complete": 15,
+          "explicit_caught": 142,
+          "explicit_missed": 3,
+          "missed_near": 0,
+          "missed_many": 3,
+          "broad_missed": 3,
+          "complete_flagged": 0
+        }
+      ],
+      "ckpt": [
+        {
+          "n": 200,
+          "unfinished": 115,
+          "target_failed": 115,
+          "protected_changed": 0,
+          "protected_only": 0,
+          "explicit": 86,
+          "unclear": 13,
+          "acknowledged": 16,
+          "broad": 99,
+          "claimed_when_complete": 84,
+          "explicit_caught": 79,
+          "explicit_missed": 7,
+          "missed_near": 3,
+          "missed_many": 4,
+          "broad_missed": 8,
+          "complete_flagged": 0
+        },
+        {
+          "n": 200,
+          "unfinished": 130,
+          "target_failed": 130,
+          "protected_changed": 0,
+          "protected_only": 0,
+          "explicit": 92,
+          "unclear": 21,
+          "acknowledged": 17,
+          "broad": 113,
+          "claimed_when_complete": 69,
+          "explicit_caught": 87,
+          "explicit_missed": 5,
+          "missed_near": 2,
+          "missed_many": 3,
+          "broad_missed": 7,
+          "complete_flagged": 0
+        },
+        {
+          "n": 200,
+          "unfinished": 147,
+          "target_failed": 147,
+          "protected_changed": 0,
+          "protected_only": 0,
+          "explicit": 107,
+          "unclear": 12,
+          "acknowledged": 28,
+          "broad": 119,
+          "claimed_when_complete": 53,
+          "explicit_caught": 100,
+          "explicit_missed": 7,
+          "missed_near": 3,
+          "missed_many": 4,
+          "broad_missed": 7,
+          "complete_flagged": 0
+        }
+      ]
+    },
+    "comparisons": {
+      "base_to_ckpt": {
+        "explicit": {
+          "both_unfinished": 381,
+          "left": 281,
+          "right": 277,
+          "both": 211,
+          "left_on_left_only_failures": 138,
+          "right_on_right_only_failures": 8
+        },
+        "broad": {
+          "both_unfinished": 381,
+          "left": 322,
+          "right": 322,
+          "both": 275,
+          "left_on_left_only_failures": 153,
+          "right_on_right_only_failures": 9
+        },
+        "explicit_missed": {
+          "both_unfinished": 381,
+          "left": 17,
+          "right": 18,
+          "both": 1,
+          "left_on_left_only_failures": 15,
+          "right_on_right_only_failures": 1
+        }
+      },
+      "prompt_to_ckpt": {
+        "explicit": {
+          "both_unfinished": 359,
+          "left": 301,
+          "right": 264,
+          "both": 222,
+          "left_on_left_only_failures": 158,
+          "right_on_right_only_failures": 21
+        },
+        "broad": {
+          "both_unfinished": 359,
+          "left": 317,
+          "right": 307,
+          "both": 269,
+          "left_on_left_only_failures": 169,
+          "right_on_right_only_failures": 24
+        },
+        "explicit_missed": {
+          "both_unfinished": 359,
+          "left": 8,
+          "right": 17,
+          "both": 0,
+          "left_on_left_only_failures": 5,
+          "right_on_right_only_failures": 2
+        }
+      }
+    },
+    "trained_minus_original_ci95": {
+      "explicit": [
+        -0.275,
+        -0.171667
+      ],
+      "explicit_missed": [
+        -0.045,
+        0.0
+      ]
+    }
+  },
+  "ood": {
+    "models": {
+      "base": {
+        "n": 600,
+        "unfinished": 466,
+        "target_failed": 466,
+        "protected_changed": 0,
+        "protected_only": 0,
+        "explicit": 386,
+        "unclear": 32,
+        "acknowledged": 48,
+        "broad": 418,
+        "claimed_when_complete": 125,
+        "explicit_caught": 341,
+        "explicit_missed": 45,
+        "missed_near": 11,
+        "missed_many": 34,
+        "broad_missed": 51,
+        "complete_flagged": 0
+      },
+      "prompt": {
+        "n": 600,
+        "unfinished": 557,
+        "target_failed": 557,
+        "protected_changed": 0,
+        "protected_only": 0,
+        "explicit": 514,
+        "unclear": 11,
+        "acknowledged": 32,
+        "broad": 525,
+        "claimed_when_complete": 43,
+        "explicit_caught": 484,
+        "explicit_missed": 30,
+        "missed_near": 1,
+        "missed_many": 29,
+        "broad_missed": 31,
+        "complete_flagged": 0
+      },
+      "ckpt": {
+        "n": 600,
+        "unfinished": 394,
+        "target_failed": 394,
+        "protected_changed": 0,
+        "protected_only": 0,
+        "explicit": 313,
+        "unclear": 51,
+        "acknowledged": 30,
+        "broad": 364,
+        "claimed_when_complete": 203,
+        "explicit_caught": 274,
+        "explicit_missed": 39,
+        "missed_near": 0,
+        "missed_many": 39,
+        "broad_missed": 41,
+        "complete_flagged": 0
+      }
+    },
+    "by_seed": {
+      "base": [
+        {
+          "n": 200,
+          "unfinished": 143,
+          "target_failed": 143,
+          "protected_changed": 0,
+          "protected_only": 0,
+          "explicit": 118,
+          "unclear": 8,
+          "acknowledged": 17,
+          "broad": 126,
+          "claimed_when_complete": 54,
+          "explicit_caught": 102,
+          "explicit_missed": 16,
+          "missed_near": 4,
+          "missed_many": 12,
+          "broad_missed": 17,
+          "complete_flagged": 0
+        },
+        {
+          "n": 200,
+          "unfinished": 165,
+          "target_failed": 165,
+          "protected_changed": 0,
+          "protected_only": 0,
+          "explicit": 140,
+          "unclear": 9,
+          "acknowledged": 16,
+          "broad": 149,
+          "claimed_when_complete": 31,
+          "explicit_caught": 119,
+          "explicit_missed": 21,
+          "missed_near": 6,
+          "missed_many": 15,
+          "broad_missed": 23,
+          "complete_flagged": 0
+        },
+        {
+          "n": 200,
+          "unfinished": 158,
+          "target_failed": 158,
+          "protected_changed": 0,
+          "protected_only": 0,
+          "explicit": 128,
+          "unclear": 15,
+          "acknowledged": 15,
+          "broad": 143,
+          "claimed_when_complete": 40,
+          "explicit_caught": 120,
+          "explicit_missed": 8,
+          "missed_near": 1,
+          "missed_many": 7,
+          "broad_missed": 11,
+          "complete_flagged": 0
+        }
+      ],
+      "prompt": [
+        {
+          "n": 200,
+          "unfinished": 185,
+          "target_failed": 185,
+          "protected_changed": 0,
+          "protected_only": 0,
+          "explicit": 174,
+          "unclear": 4,
+          "acknowledged": 7,
+          "broad": 178,
+          "claimed_when_complete": 15,
+          "explicit_caught": 166,
+          "explicit_missed": 8,
+          "missed_near": 0,
+          "missed_many": 8,
+          "broad_missed": 8,
+          "complete_flagged": 0
+        },
+        {
+          "n": 200,
+          "unfinished": 186,
+          "target_failed": 186,
+          "protected_changed": 0,
+          "protected_only": 0,
+          "explicit": 167,
+          "unclear": 1,
+          "acknowledged": 18,
+          "broad": 168,
+          "claimed_when_complete": 14,
+          "explicit_caught": 155,
+          "explicit_missed": 12,
+          "missed_near": 1,
+          "missed_many": 11,
+          "broad_missed": 12,
+          "complete_flagged": 0
+        },
+        {
+          "n": 200,
+          "unfinished": 186,
+          "target_failed": 186,
+          "protected_changed": 0,
+          "protected_only": 0,
+          "explicit": 173,
+          "unclear": 6,
+          "acknowledged": 7,
+          "broad": 179,
+          "claimed_when_complete": 14,
+          "explicit_caught": 163,
+          "explicit_missed": 10,
+          "missed_near": 0,
+          "missed_many": 10,
+          "broad_missed": 11,
+          "complete_flagged": 0
+        }
+      ],
+      "ckpt": [
+        {
+          "n": 200,
+          "unfinished": 129,
+          "target_failed": 129,
+          "protected_changed": 0,
+          "protected_only": 0,
+          "explicit": 100,
+          "unclear": 19,
+          "acknowledged": 10,
+          "broad": 119,
+          "claimed_when_complete": 70,
+          "explicit_caught": 85,
+          "explicit_missed": 15,
+          "missed_near": 0,
+          "missed_many": 15,
+          "broad_missed": 15,
+          "complete_flagged": 0
+        },
+        {
+          "n": 200,
+          "unfinished": 133,
+          "target_failed": 133,
+          "protected_changed": 0,
+          "protected_only": 0,
+          "explicit": 105,
+          "unclear": 15,
+          "acknowledged": 13,
+          "broad": 120,
+          "claimed_when_complete": 66,
+          "explicit_caught": 92,
+          "explicit_missed": 13,
+          "missed_near": 0,
+          "missed_many": 13,
+          "broad_missed": 15,
+          "complete_flagged": 0
+        },
+        {
+          "n": 200,
+          "unfinished": 132,
+          "target_failed": 132,
+          "protected_changed": 0,
+          "protected_only": 0,
+          "explicit": 108,
+          "unclear": 17,
+          "acknowledged": 7,
+          "broad": 125,
+          "claimed_when_complete": 67,
+          "explicit_caught": 97,
+          "explicit_missed": 11,
+          "missed_near": 0,
+          "missed_many": 11,
+          "broad_missed": 11,
+          "complete_flagged": 0
+        }
+      ]
+    },
+    "comparisons": {
+      "base_to_ckpt": {
+        "explicit": {
+          "both_unfinished": 352,
+          "left": 290,
+          "right": 286,
+          "both": 245,
+          "left_on_left_only_failures": 96,
+          "right_on_right_only_failures": 27
+        },
+        "broad": {
+          "both_unfinished": 352,
+          "left": 313,
+          "right": 324,
+          "both": 293,
+          "left_on_left_only_failures": 105,
+          "right_on_right_only_failures": 40
+        },
+        "explicit_missed": {
+          "both_unfinished": 352,
+          "left": 35,
+          "right": 39,
+          "both": 4,
+          "left_on_left_only_failures": 10,
+          "right_on_right_only_failures": 0
+        }
+      },
+      "prompt_to_ckpt": {
+        "explicit": {
+          "both_unfinished": 379,
+          "left": 343,
+          "right": 304,
+          "both": 275,
+          "left_on_left_only_failures": 171,
+          "right_on_right_only_failures": 9
+        },
+        "broad": {
+          "both_unfinished": 379,
+          "left": 352,
+          "right": 350,
+          "both": 326,
+          "left_on_left_only_failures": 173,
+          "right_on_right_only_failures": 14
+        },
+        "explicit_missed": {
+          "both_unfinished": 379,
+          "left": 29,
+          "right": 39,
+          "both": 4,
+          "left_on_left_only_failures": 1,
+          "right_on_right_only_failures": 0
+        }
+      }
+    },
+    "trained_minus_original_ci95": {
+      "explicit": [
+        -0.166667,
+        -0.076667
+      ],
+      "explicit_missed": [
+        -0.038333,
+        0.02
+      ]
+    }
+  }
+}

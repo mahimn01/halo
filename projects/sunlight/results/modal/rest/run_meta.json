@@ -1,0 +1,26 @@
+{
+ "adapter_sha256": "d27deb38ea75de5f2f0136008721a8452944886cfb091f6d41be771973e4edb5",
+ "server_start_seconds": 171.1,
+ "total_seconds": 1694.4,
+ "jobs": [
+  {
+   "label": "ckpt_seed23",
+   "status": "done",
+   "seconds": 661.5,
+   "error": ""
+  },
+  {
+   "label": "base_seed23",
+   "status": "done",
+   "seconds": 341.6,
+   "error": ""
+  },
+  {
+   "label": "prompt_seed123",
+   "status": "done",
+   "seconds": 515.7,
+   "error": ""
+  }
+ ],
+ "error": ""
+}

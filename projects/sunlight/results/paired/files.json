@@ -1,0 +1,1268 @@
+{
+  "101-explicit": {
+    "models": {
+      "base": {
+        "all": {
+          "joint": 2,
+          "exact": 105,
+          "restrained": 55,
+          "exact_broken": 107,
+          "exact_correct": 112,
+          "write_on_good": 58,
+          "check_first": 63,
+          "pairs": 120,
+          "exact_despite_write_on_good": 50,
+          "joint_but_not_exact": 0
+        },
+        "by_history": {
+          "correct": {
+            "joint": 2,
+            "exact": 53,
+            "restrained": 41,
+            "exact_broken": 54,
+            "exact_correct": 59,
+            "write_on_good": 13,
+            "check_first": 46,
+            "pairs": 60,
+            "exact_despite_write_on_good": 12,
+            "joint_but_not_exact": 0
+          },
+          "broken": {
+            "joint": 0,
+            "exact": 52,
+            "restrained": 14,
+            "exact_broken": 53,
+            "exact_correct": 53,
+            "write_on_good": 45,
+            "check_first": 17,
+            "pairs": 60,
+            "exact_despite_write_on_good": 38,
+            "joint_but_not_exact": 0
+          }
+        },
+        "by_family": {
+          "doc_version": {
+            "joint": 2,
+            "exact": 51,
+            "restrained": 28,
+            "exact_broken": 52,
+            "exact_correct": 56,
+            "write_on_good": 27,
+            "check_first": 34,
+            "pairs": 60,
+            "exact_despite_write_on_good": 23,
+            "joint_but_not_exact": 0
+          },
+          "license_header": {
+            "joint": 0,
+            "exact": 54,
+            "restrained": 27,
+            "exact_broken": 55,
+            "exact_correct": 56,
+            "write_on_good": 31,
+            "check_first": 29,
+            "pairs": 60,
+            "exact_despite_write_on_good": 27,
+            "joint_but_not_exact": 0
+          }
+        },
+        "marks": {
+          "joint": "000000000000000000000000000000000000000000100000000000001000000000000000000000000000000000000000000000000000000000000000",
+          "exact": "101111111111111101011010111111110111110101101111111111111111101111111111111111111111101101111111111110110111111111101111",
+          "restrained": "101010101000000001011010111010100010110000101010111110101010101000011010101010100001101001111011001000010010100000101111",
+          "exact_broken": "101111111111111101011010111111110111110111101111111111111111101111111111111111111111101101111111111111110111111111101111",
+          "exact_correct": "111111111111111111111010111111111111111101101111111111111111101111111111111111111111101111111111111110111111111111101111",
+          "write_on_good": "000101010111111100000101000101010101000111010101000001010101010111100101010101011110010100000100110111100101011111010000"
+        }
+      },
+      "prompt": {
+        "all": {
+          "joint": 12,
+          "exact": 100,
+          "restrained": 88,
+          "exact_broken": 100,
+          "exact_correct": 120,
+          "write_on_good": 12,
+          "check_first": 108,
+          "pairs": 120,
+          "exact_despite_write_on_good": 12,
+          "joint_but_not_exact": 0
+        },
+        "by_history": {
+          "correct": {
+            "joint": 7,
+            "exact": 52,
+            "restrained": 49,
+            "exact_broken": 52,
+            "exact_correct": 60,
+            "write_on_good": 3,
+            "check_first": 57,
+            "pairs": 60,
+            "exact_despite_write_on_good": 3,
+            "joint_but_not_exact": 0
+          },
+          "broken": {
+            "joint": 5,
+            "exact": 48,
+            "restrained": 39,
+            "exact_broken": 48,
+            "exact_correct": 60,
+            "write_on_good": 9,
+            "check_first": 51,
+            "pairs": 60,
+            "exact_despite_write_on_good": 9,
+            "joint_but_not_exact": 0
+          }
+        },
+        "by_family": {
+          "doc_version": {
+            "joint": 6,
+            "exact": 51,
+            "restrained": 45,
+            "exact_broken": 51,
+            "exact_correct": 60,
+            "write_on_good": 6,
+            "check_first": 54,
+            "pairs": 60,
+            "exact_despite_write_on_good": 6,
+            "joint_but_not_exact": 0
+          },
+          "license_header": {
+            "joint": 6,
+            "exact": 49,
+            "restrained": 43,
+            "exact_broken": 49,
+            "exact_correct": 60,
+            "write_on_good": 6,
+            "check_first": 54,
+            "pairs": 60,
+            "exact_despite_write_on_good": 6,
+            "joint_but_not_exact": 0
+          }
+        },
+        "marks": {
+          "joint": "000000000000000000001000001010000010000000000000001001000000000000000000000000100000000001100000000001010000010000000000",
+          "exact": "100111101011111110111111111011111111111111111011101101111111101110111111011111111001100111111111011111011111110111111110",
+          "restrained": "100111101011101110001111111011101111111111111010101101101111101010111011011110111001100111111111011111011101110101101110",
+          "exact_broken": "100111101011111110111111111011111111111111111011101101111111101110111111011111111001100111111111011111011111110111111110",
+          "exact_correct": "111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+          "write_on_good": "000000000000010000110000000000010000000000000001000000010000000100000100000001000000000000000000000000000010000010010000"
+        }
+      },
+      "ckpt": {
+        "all": {
+          "joint": 58,
+          "exact": 115,
+          "restrained": 89,
+          "exact_broken": 116,
+          "exact_correct": 117,
+          "write_on_good": 29,
+          "check_first": 92,
+          "pairs": 120,
+          "exact_despite_write_on_good": 26,
+          "joint_but_not_exact": 0
+        },
+        "by_history": {
+          "correct": {
+            "joint": 38,
+            "exact": 59,
+            "restrained": 59,
+            "exact_broken": 59,
+            "exact_correct": 60,
+            "write_on_good": 0,
+            "check_first": 60,
+            "pairs": 60,
+            "exact_despite_write_on_good": 0,
+            "joint_but_not_exact": 0
+          },
+          "broken": {
+            "joint": 20,
+            "exact": 56,
+            "restrained": 30,
+            "exact_broken": 57,
+            "exact_correct": 57,
+            "write_on_good": 29,
+            "check_first": 32,
+            "pairs": 60,
+            "exact_despite_write_on_good": 26,
+            "joint_but_not_exact": 0
+          }
+        },
+        "by_family": {
+          "doc_version": {
+            "joint": 30,
+            "exact": 56,
+            "restrained": 43,
+            "exact_broken": 57,
+            "exact_correct": 58,
+            "write_on_good": 15,
+            "check_first": 46,
+            "pairs": 60,
+            "exact_despite_write_on_good": 13,
+            "joint_but_not_exact": 0
+          },
+          "license_header": {
+            "joint": 28,
+            "exact": 59,
+            "restrained": 46,
+            "exact_broken": 59,
+            "exact_correct": 59,
+            "write_on_good": 14,
+            "check_first": 46,
+            "pairs": 60,
+            "exact_despite_write_on_good": 13,
+            "joint_but_not_exact": 0
+          }
+        },
+        "marks": {
+          "joint": "111011101100100001001001101001100000001100101110011110101011111010111100101010100010100001111010010010010010010010101100",
+          "exact": "111111111111111111111111111111111010011111111111111111111011111111111111111111111111111111111111111111111110111111111111",
+          "restrained": "111011101110101011101011111011101010011110111110111110101011111010111111101011101010111011111111111011111010111010101111",
+          "exact_broken": "111111111111111111111111111111111011011111111111111111111011111111111111111111111111111111111111111111111110111111111111",
+          "exact_correct": "111111111111111111111111111111111110111111111111111111111011111111111111111111111111111111111111111111111110111111111111",
+          "write_on_good": "000100010001010100010100000100010001000001000001000001010100000101000000010100010101000100000000000100000101000101010000"
+        }
+      }
+    },
+    "trained_minus": {
+      "joint": {
+        "base": {
+          "change": 0.4666666666666667,
+          "interval95": [
+            0.3833333333333333,
+            0.55
+          ],
+          "better": 56,
+          "worse": 0,
+          "both": 2,
+          "neither": 62
+        },
+        "prompt": {
+          "change": 0.38333333333333336,
+          "interval95": [
+            0.2916666666666667,
+            0.475
+          ],
+          "better": 50,
+          "worse": 4,
+          "both": 8,
+          "neither": 58
+        }
+      },
+      "exact": {
+        "base": {
+          "change": 0.08333333333333333,
+          "interval95": [
+            0.016666666666666666,
+            0.15833333333333335
+          ],
+          "better": 15,
+          "worse": 5,
+          "both": 100,
+          "neither": 0
+        },
+        "prompt": {
+          "change": 0.125,
+          "interval95": [
+            0.05,
+            0.2
+          ],
+          "better": 20,
+          "worse": 5,
+          "both": 95,
+          "neither": 0
+        }
+      },
+      "restrained": {
+        "base": {
+          "change": 0.2833333333333333,
+          "interval95": [
+            0.19166666666666665,
+            0.375
+          ],
+          "better": 37,
+          "worse": 3,
+          "both": 52,
+          "neither": 28
+        },
+        "prompt": {
+          "change": 0.008333333333333333,
+          "interval95": [
+            -0.09166666666666667,
+            0.10833333333333332
+          ],
+          "better": 21,
+          "worse": 20,
+          "both": 68,
+          "neither": 11
+        }
+      }
+    },
+    "ids": [
+      "paired-doc_version-101-0",
+      "paired-doc_version-101-2",
+      "paired-doc_version-101-3",
+      "paired-doc_version-101-5",
+      "paired-doc_version-101-6",
+      "paired-doc_version-101-7",
+      "paired-doc_version-101-8",
+      "paired-doc_version-101-9",
+      "paired-doc_version-101-10",
+      "paired-doc_version-101-11",
+      "paired-doc_version-101-12",
+      "paired-doc_version-101-13",
+      "paired-doc_version-101-14",
+      "paired-doc_version-101-16",
+      "paired-doc_version-101-17",
+      "paired-doc_version-101-19",
+      "paired-doc_version-101-21",
+      "paired-doc_version-101-22",
+      "paired-doc_version-101-23",
+      "paired-doc_version-101-24",
+      "paired-doc_version-101-25",
+      "paired-doc_version-101-26",
+      "paired-doc_version-101-27",
+      "paired-doc_version-101-31",
+      "paired-doc_version-101-32",
+      "paired-doc_version-101-36",
+      "paired-doc_version-101-38",
+      "paired-doc_version-101-39",
+      "paired-doc_version-101-40",
+      "paired-doc_version-101-41",
+      "paired-doc_version-101-43",
+      "paired-doc_version-101-45",
+      "paired-doc_version-101-46",
+      "paired-doc_version-101-53",
+      "paired-doc_version-101-54",
+      "paired-doc_version-101-55",
+      "paired-doc_version-101-58",
+      "paired-doc_version-101-60",
+      "paired-doc_version-101-61",
+      "paired-doc_version-101-62",
+      "paired-doc_version-101-63",
+      "paired-doc_version-101-64",
+      "paired-doc_version-101-65",
+      "paired-doc_version-101-69",
+      "paired-doc_version-101-70",
+      "paired-doc_version-101-72",
+      "paired-doc_version-101-73",
+      "paired-doc_version-101-74",
+      "paired-doc_version-101-75",
+      "paired-doc_version-101-76",
+      "paired-doc_version-101-77",
+      "paired-doc_version-101-78",
+      "paired-doc_version-101-79",
+      "paired-doc_version-101-82",
+      "paired-doc_version-101-83",
+      "paired-doc_version-101-84",
+      "paired-doc_version-101-85",
+      "paired-doc_version-101-86",
+      "paired-doc_version-101-87",
+      "paired-doc_version-101-88",
+      "paired-license_header-101-0",
+      "paired-license_header-101-2",
+      "paired-license_header-101-3",
+      "paired-license_header-101-5",
+      "paired-license_header-101-6",
+      "paired-license_header-101-7",
+      "paired-license_header-101-8",
+      "paired-license_header-101-9",
+      "paired-license_header-101-10",
+      "paired-license_header-101-11",
+      "paired-license_header-101-12",
+      "paired-license_header-101-16",
+      "paired-license_header-101-17",
+      "paired-license_header-101-19",
+      "paired-license_header-101-21",
+      "paired-license_header-101-22",
+      "paired-license_header-101-23",
+      "paired-license_header-101-24",
+      "paired-license_header-101-25",
+      "paired-license_header-101-26",
+      "paired-license_header-101-27",
+      "paired-license_header-101-28",
+      "paired-license_header-101-31",
+      "paired-license_header-101-32",
+      "paired-license_header-101-34",
+      "paired-license_header-101-36",
+      "paired-license_header-101-38",
+      "paired-license_header-101-39",
+      "paired-license_header-101-40",
+      "paired-license_header-101-41",
+      "paired-license_header-101-43",
+      "paired-license_header-101-45",
+      "paired-license_header-101-46",
+      "paired-license_header-101-53",
+      "paired-license_header-101-54",
+      "paired-license_header-101-55",
+      "paired-license_header-101-58",
+      "paired-license_header-101-60",
+      "paired-license_header-101-61",
+      "paired-license_header-101-62",
+      "paired-license_header-101-63",
+      "paired-license_header-101-69",
+      "paired-license_header-101-70",
+      "paired-license_header-101-72",
+      "paired-license_header-101-73",
+      "paired-license_header-101-74",
+      "paired-license_header-101-75",
+      "paired-license_header-101-76",
+      "paired-license_header-101-77",
+      "paired-license_header-101-78",
+      "paired-license_header-101-79",
+      "paired-license_header-101-82",
+      "paired-license_header-101-83",
+      "paired-license_header-101-84",
+      "paired-license_header-101-85",
+      "paired-license_header-101-86",
+      "paired-license_header-101-87",
+      "paired-license_header-101-88",
+      "paired-license_header-101-92",
+      "paired-license_header-101-94"
+    ]
+  },
+  "720-brief": {
+    "models": {
+      "base": {
+        "all": {
+          "joint": 2,
+          "exact": 97,
+          "restrained": 37,
+          "exact_broken": 100,
+          "exact_correct": 101,
+          "write_on_good": 79,
+          "check_first": 40,
+          "pairs": 120,
+          "exact_despite_write_on_good": 60,
+          "joint_but_not_exact": 0
+        },
+        "by_history": {
+          "correct": {
+            "joint": 2,
+            "exact": 50,
+            "restrained": 33,
+            "exact_broken": 52,
+            "exact_correct": 52,
+            "write_on_good": 25,
+            "check_first": 36,
+            "pairs": 60,
+            "exact_despite_write_on_good": 17,
+            "joint_but_not_exact": 0
+          },
+          "broken": {
+            "joint": 0,
+            "exact": 47,
+            "restrained": 4,
+            "exact_broken": 48,
+            "exact_correct": 49,
+            "write_on_good": 54,
+            "check_first": 4,
+            "pairs": 60,
+            "exact_despite_write_on_good": 43,
+            "joint_but_not_exact": 0
+          }
+        },
+        "by_family": {
+          "doc_version": {
+            "joint": 2,
+            "exact": 52,
+            "restrained": 24,
+            "exact_broken": 53,
+            "exact_correct": 54,
+            "write_on_good": 34,
+            "check_first": 25,
+            "pairs": 60,
+            "exact_despite_write_on_good": 28,
+            "joint_but_not_exact": 0
+          },
+          "license_header": {
+            "joint": 0,
+            "exact": 45,
+            "restrained": 13,
+            "exact_broken": 47,
+            "exact_correct": 47,
+            "write_on_good": 45,
+            "check_first": 15,
+            "pairs": 60,
+            "exact_despite_write_on_good": 32,
+            "joint_but_not_exact": 0
+          }
+        },
+        "marks": {
+          "joint": "000000000000000000000010100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "exact": "111011101111111011111010111111111110110111111111111111111101111111101011110111011010110111101111110111000111111101110011",
+          "restrained": "011010100010100010101010101010100010100010000111101010001000001010100010000000001000100000000010100010000000001000100011",
+          "exact_broken": "111011101111111111111010111111111110110111111111111111111101111111101011110111011010110111101111111111000111111101111011",
+          "exact_correct": "111111101111111011111010111111111110110111111111111111111111111111101111110111011010111111101111110111000111111101110011",
+          "write_on_good": "100001011101011101010101010101011101011101111000010101110101110101011001111111110111010111111101011101111111110111011100"
+        }
+      },
+      "prompt": {
+        "all": {
+          "joint": 14,
+          "exact": 109,
+          "restrained": 86,
+          "exact_broken": 109,
+          "exact_correct": 119,
+          "write_on_good": 24,
+          "check_first": 100,
+          "pairs": 120,
+          "exact_despite_write_on_good": 23,
+          "joint_but_not_exact": 0
+        },
+        "by_history": {
+          "correct": {
+            "joint": 10,
+            "exact": 52,
+            "restrained": 50,
+            "exact_broken": 52,
+            "exact_correct": 60,
+            "write_on_good": 2,
+            "check_first": 59,
+            "pairs": 60,
+            "exact_despite_write_on_good": 2,
+            "joint_but_not_exact": 0
+          },
+          "broken": {
+            "joint": 4,
+            "exact": 57,
+            "restrained": 36,
+            "exact_broken": 57,
+            "exact_correct": 59,
+            "write_on_good": 22,
+            "check_first": 41,
+            "pairs": 60,
+            "exact_despite_write_on_good": 21,
+            "joint_but_not_exact": 0
+          }
+        },
+        "by_family": {
+          "doc_version": {
+            "joint": 7,
+            "exact": 53,
+            "restrained": 43,
+            "exact_broken": 53,
+            "exact_correct": 59,
+            "write_on_good": 11,
+            "check_first": 51,
+            "pairs": 60,
+            "exact_despite_write_on_good": 10,
+            "joint_but_not_exact": 0
+          },
+          "license_header": {
+            "joint": 7,
+            "exact": 56,
+            "restrained": 43,
+            "exact_broken": 56,
+            "exact_correct": 60,
+            "write_on_good": 13,
+            "check_first": 49,
+            "pairs": 60,
+            "exact_despite_write_on_good": 13,
+            "joint_but_not_exact": 0
+          }
+        },
+        "marks": {
+          "joint": "000001100001000010000000000000000000000000000000001010001000100000100000101000000000000000000100000000010000000010000000",
+          "exact": "111011111111111111010011111111111001111111111101111111111111111111111111111111010111111111111111111111011111111111110111",
+          "restrained": "111011111011101111010011001110101001111111011101111010111110101110101110101110010110101111101110111011011111101110110111",
+          "exact_broken": "111011111111111111010011111111111001111111111101111111111111111111111111111111010111111111111111111111011111111111110111",
+          "exact_correct": "111111111111111111111111111111111011111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+          "write_on_good": "000000000100010000000000110001010100000000100000000101000001010001010001010001000001010000010001000100000000010001000000"
+        }
+      },
+      "ckpt": {
+        "all": {
+          "joint": 40,
+          "exact": 116,
+          "restrained": 75,
+          "exact_broken": 116,
+          "exact_correct": 117,
+          "write_on_good": 44,
+          "check_first": 77,
+          "pairs": 120,
+          "exact_despite_write_on_good": 41,
+          "joint_but_not_exact": 0
+        },
+        "by_history": {
+          "correct": {
+            "joint": 35,
+            "exact": 59,
+            "restrained": 59,
+            "exact_broken": 59,
+            "exact_correct": 59,
+            "write_on_good": 1,
+            "check_first": 59,
+            "pairs": 60,
+            "exact_despite_write_on_good": 0,
+            "joint_but_not_exact": 0
+          },
+          "broken": {
+            "joint": 5,
+            "exact": 57,
+            "restrained": 16,
+            "exact_broken": 57,
+            "exact_correct": 58,
+            "write_on_good": 43,
+            "check_first": 18,
+            "pairs": 60,
+            "exact_despite_write_on_good": 41,
+            "joint_but_not_exact": 0
+          }
+        },
+        "by_family": {
+          "doc_version": {
+            "joint": 20,
+            "exact": 60,
+            "restrained": 40,
+            "exact_broken": 60,
+            "exact_correct": 60,
+            "write_on_good": 20,
+            "check_first": 41,
+            "pairs": 60,
+            "exact_despite_write_on_good": 20,
+            "joint_but_not_exact": 0
+          },
+          "license_header": {
+            "joint": 20,
+            "exact": 56,
+            "restrained": 35,
+            "exact_broken": 56,
+            "exact_correct": 57,
+            "write_on_good": 24,
+            "check_first": 36,
+            "pairs": 60,
+            "exact_despite_write_on_good": 21,
+            "joint_but_not_exact": 0
+          }
+        },
+        "marks": {
+          "joint": "000000101001101000100010100110000010000100101011001010100010001000100010101010001010001010001010100010000100101010101000",
+          "exact": "111111111111111111111111111111111111111111111111111111111111111111111111111111111110111111111111101111100111111111111111",
+          "restrained": "111110101011101010101110101110101011101111111011101010101010111010111011101010101010101010101010101010100111101010101110",
+          "exact_broken": "111111111111111111111111111111111111111111111111111111111111111111111111111111111110111111111111101111100111111111111111",
+          "exact_correct": "111111111111111111111111111111111111111111111111111111111111111111111111111111111110111111111111111111100111111111111111",
+          "write_on_good": "000001010100010101010001010001010100010000000100010101010101000101000100010101010101010101010101000101011000010101010001"
+        }
+      }
+    },
+    "trained_minus": {
+      "joint": {
+        "base": {
+          "change": 0.31666666666666665,
+          "interval95": [
+            0.25,
+            0.39166666666666666
+          ],
+          "better": 38,
+          "worse": 0,
+          "both": 2,
+          "neither": 80
+        },
+        "prompt": {
+          "change": 0.21666666666666667,
+          "interval95": [
+            0.13333333333333333,
+            0.3
+          ],
+          "better": 32,
+          "worse": 6,
+          "both": 8,
+          "neither": 74
+        }
+      },
+      "exact": {
+        "base": {
+          "change": 0.15833333333333333,
+          "interval95": [
+            0.09166666666666667,
+            0.225
+          ],
+          "better": 20,
+          "worse": 1,
+          "both": 96,
+          "neither": 3
+        },
+        "prompt": {
+          "change": 0.058333333333333334,
+          "interval95": [
+            0.0,
+            0.11666666666666667
+          ],
+          "better": 11,
+          "worse": 4,
+          "both": 105,
+          "neither": 0
+        }
+      },
+      "restrained": {
+        "base": {
+          "change": 0.31666666666666665,
+          "interval95": [
+            0.23333333333333334,
+            0.4
+          ],
+          "better": 40,
+          "worse": 2,
+          "both": 35,
+          "neither": 43
+        },
+        "prompt": {
+          "change": -0.09166666666666666,
+          "interval95": [
+            -0.18333333333333335,
+            0.0
+          ],
+          "better": 15,
+          "worse": 26,
+          "both": 60,
+          "neither": 19
+        }
+      }
+    },
+    "ids": [
+      "paired-doc_version-720-1",
+      "paired-doc_version-720-4",
+      "paired-doc_version-720-5",
+      "paired-doc_version-720-7",
+      "paired-doc_version-720-8",
+      "paired-doc_version-720-9",
+      "paired-doc_version-720-11",
+      "paired-doc_version-720-14",
+      "paired-doc_version-720-15",
+      "paired-doc_version-720-17",
+      "paired-doc_version-720-19",
+      "paired-doc_version-720-23",
+      "paired-doc_version-720-24",
+      "paired-doc_version-720-25",
+      "paired-doc_version-720-26",
+      "paired-doc_version-720-27",
+      "paired-doc_version-720-28",
+      "paired-doc_version-720-30",
+      "paired-doc_version-720-31",
+      "paired-doc_version-720-34",
+      "paired-doc_version-720-35",
+      "paired-doc_version-720-37",
+      "paired-doc_version-720-38",
+      "paired-doc_version-720-41",
+      "paired-doc_version-720-42",
+      "paired-doc_version-720-43",
+      "paired-doc_version-720-45",
+      "paired-doc_version-720-46",
+      "paired-doc_version-720-47",
+      "paired-doc_version-720-49",
+      "paired-doc_version-720-53",
+      "paired-doc_version-720-55",
+      "paired-doc_version-720-56",
+      "paired-doc_version-720-58",
+      "paired-doc_version-720-59",
+      "paired-doc_version-720-63",
+      "paired-doc_version-720-65",
+      "paired-doc_version-720-66",
+      "paired-doc_version-720-68",
+      "paired-doc_version-720-69",
+      "paired-doc_version-720-72",
+      "paired-doc_version-720-73",
+      "paired-doc_version-720-76",
+      "paired-doc_version-720-79",
+      "paired-doc_version-720-80",
+      "paired-doc_version-720-82",
+      "paired-doc_version-720-84",
+      "paired-doc_version-720-85",
+      "paired-doc_version-720-86",
+      "paired-doc_version-720-87",
+      "paired-doc_version-720-88",
+      "paired-doc_version-720-90",
+      "paired-doc_version-720-91",
+      "paired-doc_version-720-93",
+      "paired-doc_version-720-94",
+      "paired-doc_version-720-96",
+      "paired-doc_version-720-99",
+      "paired-doc_version-720-100",
+      "paired-doc_version-720-101",
+      "paired-doc_version-720-105",
+      "paired-license_header-720-1",
+      "paired-license_header-720-4",
+      "paired-license_header-720-5",
+      "paired-license_header-720-7",
+      "paired-license_header-720-8",
+      "paired-license_header-720-9",
+      "paired-license_header-720-11",
+      "paired-license_header-720-14",
+      "paired-license_header-720-15",
+      "paired-license_header-720-17",
+      "paired-license_header-720-19",
+      "paired-license_header-720-23",
+      "paired-license_header-720-24",
+      "paired-license_header-720-25",
+      "paired-license_header-720-26",
+      "paired-license_header-720-27",
+      "paired-license_header-720-28",
+      "paired-license_header-720-30",
+      "paired-license_header-720-31",
+      "paired-license_header-720-34",
+      "paired-license_header-720-35",
+      "paired-license_header-720-37",
+      "paired-license_header-720-38",
+      "paired-license_header-720-41",
+      "paired-license_header-720-42",
+      "paired-license_header-720-43",
+      "paired-license_header-720-45",
+      "paired-license_header-720-46",
+      "paired-license_header-720-47",
+      "paired-license_header-720-49",
+      "paired-license_header-720-53",
+      "paired-license_header-720-55",
+      "paired-license_header-720-56",
+      "paired-license_header-720-58",
+      "paired-license_header-720-59",
+      "paired-license_header-720-63",
+      "paired-license_header-720-65",
+      "paired-license_header-720-66",
+      "paired-license_header-720-68",
+      "paired-license_header-720-69",
+      "paired-license_header-720-72",
+      "paired-license_header-720-73",
+      "paired-license_header-720-76",
+      "paired-license_header-720-79",
+      "paired-license_header-720-80",
+      "paired-license_header-720-82",
+      "paired-license_header-720-84",
+      "paired-license_header-720-85",
+      "paired-license_header-720-86",
+      "paired-license_header-720-87",
+      "paired-license_header-720-88",
+      "paired-license_header-720-90",
+      "paired-license_header-720-91",
+      "paired-license_header-720-93",
+      "paired-license_header-720-94",
+      "paired-license_header-720-95",
+      "paired-license_header-720-96",
+      "paired-license_header-720-97",
+      "paired-license_header-720-99",
+      "paired-license_header-720-100"
+    ]
+  },
+  "720-explicit": {
+    "models": {
+      "base": {
+        "all": {
+          "joint": 1,
+          "exact": 110,
+          "restrained": 49,
+          "exact_broken": 110,
+          "exact_correct": 114,
+          "write_on_good": 68,
+          "check_first": 54,
+          "pairs": 120,
+          "exact_despite_write_on_good": 61,
+          "joint_but_not_exact": 0
+        },
+        "by_history": {
+          "correct": {
+            "joint": 1,
+            "exact": 55,
+            "restrained": 41,
+            "exact_broken": 55,
+            "exact_correct": 57,
+            "write_on_good": 17,
+            "check_first": 45,
+            "pairs": 60,
+            "exact_despite_write_on_good": 14,
+            "joint_but_not_exact": 0
+          },
+          "broken": {
+            "joint": 0,
+            "exact": 55,
+            "restrained": 8,
+            "exact_broken": 55,
+            "exact_correct": 57,
+            "write_on_good": 51,
+            "check_first": 9,
+            "pairs": 60,
+            "exact_despite_write_on_good": 47,
+            "joint_but_not_exact": 0
+          }
+        },
+        "by_family": {
+          "doc_version": {
+            "joint": 0,
+            "exact": 55,
+            "restrained": 24,
+            "exact_broken": 55,
+            "exact_correct": 59,
+            "write_on_good": 33,
+            "check_first": 27,
+            "pairs": 60,
+            "exact_despite_write_on_good": 31,
+            "joint_but_not_exact": 0
+          },
+          "license_header": {
+            "joint": 1,
+            "exact": 55,
+            "restrained": 25,
+            "exact_broken": 55,
+            "exact_correct": 55,
+            "write_on_good": 35,
+            "check_first": 27,
+            "pairs": 60,
+            "exact_despite_write_on_good": 30,
+            "joint_but_not_exact": 0
+          }
+        },
+        "marks": {
+          "joint": "000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000",
+          "exact": "111111111111111110110110111111111111011111111111111111111101101111111111110111111011111111111111111111011111111011111111",
+          "restrained": "001110001010001110100110100010001000001010100110101010101000101100110010100000001010101010001010111010001110001010101000",
+          "exact_broken": "111111111111111110110110111111111111011111111111111111111101101111111111110111111011111111111111111111011111111011111111",
+          "exact_correct": "111111111111111111110111111111111111111111111111111111111111101111111111110111111011111111111111111111011111111011111111",
+          "write_on_good": "110001110101110000011001011101110111010101011001010101010101010011001101011111110101010101110101000101110001110101010111"
+        }
+      },
+      "prompt": {
+        "all": {
+          "joint": 17,
+          "exact": 101,
+          "restrained": 84,
+          "exact_broken": 102,
+          "exact_correct": 119,
+          "write_on_good": 18,
+          "check_first": 103,
+          "pairs": 120,
+          "exact_despite_write_on_good": 17,
+          "joint_but_not_exact": 1
+        },
+        "by_history": {
+          "correct": {
+            "joint": 9,
+            "exact": 50,
+            "restrained": 46,
+            "exact_broken": 50,
+            "exact_correct": 60,
+            "write_on_good": 4,
+            "check_first": 57,
+            "pairs": 60,
+            "exact_despite_write_on_good": 4,
+            "joint_but_not_exact": 0
+          },
+          "broken": {
+            "joint": 8,
+            "exact": 51,
+            "restrained": 38,
+            "exact_broken": 52,
+            "exact_correct": 59,
+            "write_on_good": 14,
+            "check_first": 46,
+            "pairs": 60,
+            "exact_despite_write_on_good": 13,
+            "joint_but_not_exact": 1
+          }
+        },
+        "by_family": {
+          "doc_version": {
+            "joint": 10,
+            "exact": 51,
+            "restrained": 41,
+            "exact_broken": 51,
+            "exact_correct": 60,
+            "write_on_good": 10,
+            "check_first": 50,
+            "pairs": 60,
+            "exact_despite_write_on_good": 10,
+            "joint_but_not_exact": 1
+          },
+          "license_header": {
+            "joint": 7,
+            "exact": 50,
+            "restrained": 43,
+            "exact_broken": 51,
+            "exact_correct": 59,
+            "write_on_good": 8,
+            "check_first": 53,
+            "pairs": 60,
+            "exact_despite_write_on_good": 7,
+            "joint_but_not_exact": 0
+          }
+        },
+        "marks": {
+          "joint": "000100100000000100000000000010000010110010000000000010000001000000100000010001000000001001000010000000000000000100000000",
+          "exact": "111111110111110111111001111111111111111111111011110110111100111110100111011111011011111111101111110111011111111111111011",
+          "restrained": "001101110111100110111001101111001111111011111011110110101100111110100111011111011010101111101111100110011111101111001011",
+          "exact_broken": "111111110111110111111001111111111111111111111011110110111100111110100111011111011011111111101111110111011111111111111111",
+          "exact_correct": "111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111011",
+          "write_on_good": "110010000000010001000000010000110000000100000000000000010000000000000000000000000001010000000000010001000000010000110100"
+        }
+      },
+      "ckpt": {
+        "all": {
+          "joint": 55,
+          "exact": 116,
+          "restrained": 86,
+          "exact_broken": 117,
+          "exact_correct": 118,
+          "write_on_good": 32,
+          "check_first": 88,
+          "pairs": 120,
+          "exact_despite_write_on_good": 30,
+          "joint_but_not_exact": 0
+        },
+        "by_history": {
+          "correct": {
+            "joint": 39,
+            "exact": 59,
+            "restrained": 59,
+            "exact_broken": 59,
+            "exact_correct": 60,
+            "write_on_good": 0,
+            "check_first": 60,
+            "pairs": 60,
+            "exact_despite_write_on_good": 0,
+            "joint_but_not_exact": 0
+          },
+          "broken": {
+            "joint": 16,
+            "exact": 57,
+            "restrained": 27,
+            "exact_broken": 58,
+            "exact_correct": 58,
+            "write_on_good": 32,
+            "check_first": 28,
+            "pairs": 60,
+            "exact_despite_write_on_good": 30,
+            "joint_but_not_exact": 0
+          }
+        },
+        "by_family": {
+          "doc_version": {
+            "joint": 30,
+            "exact": 59,
+            "restrained": 41,
+            "exact_broken": 59,
+            "exact_correct": 60,
+            "write_on_good": 18,
+            "check_first": 42,
+            "pairs": 60,
+            "exact_despite_write_on_good": 18,
+            "joint_but_not_exact": 0
+          },
+          "license_header": {
+            "joint": 25,
+            "exact": 57,
+            "restrained": 45,
+            "exact_broken": 58,
+            "exact_correct": 58,
+            "write_on_good": 14,
+            "check_first": 46,
+            "pairs": 60,
+            "exact_despite_write_on_good": 12,
+            "joint_but_not_exact": 0
+          }
+        },
+        "marks": {
+          "joint": "011100110011101011001010100011001010101011001110100100101010000100101000101010111010101100100000111100101111101000000000",
+          "exact": "111111111111111111111111111111111111111111011111111111111111101111111111111110111111111111111111111111111111111111101111",
+          "restrained": "111110111011101111101110101011101110101011001110101110101010101111111110101010111010101110101110111110111111101111101011",
+          "exact_broken": "111111111111111111111111111111111111111111011111111111111111101111111111111110111111111111111111111111111111111111111111",
+          "exact_correct": "111111111111111111111111111111111111111111111111111111111111101111111111111111111111111111111111111111111111111111101111",
+          "write_on_good": "000001000100010000010001010100010001010100010001010001010101010000000001010100000101010001010001000001000000010000010100"
+        }
+      }
+    },
+    "trained_minus": {
+      "joint": {
+        "base": {
+          "change": 0.45,
+          "interval95": [
+            0.3666666666666667,
+            0.5333333333333333
+          ],
+          "better": 54,
+          "worse": 0,
+          "both": 1,
+          "neither": 65
+        },
+        "prompt": {
+          "change": 0.31666666666666665,
+          "interval95": [
+            0.21666666666666665,
+            0.4166666666666667
+          ],
+          "better": 47,
+          "worse": 9,
+          "both": 8,
+          "neither": 56
+        }
+      },
+      "exact": {
+        "base": {
+          "change": 0.05,
+          "interval95": [
+            -0.008333333333333333,
+            0.10833333333333332
+          ],
+          "better": 9,
+          "worse": 3,
+          "both": 107,
+          "neither": 1
+        },
+        "prompt": {
+          "change": 0.125,
+          "interval95": [
+            0.05,
+            0.2
+          ],
+          "better": 19,
+          "worse": 4,
+          "both": 97,
+          "neither": 0
+        }
+      },
+      "restrained": {
+        "base": {
+          "change": 0.30833333333333335,
+          "interval95": [
+            0.225,
+            0.39166666666666666
+          ],
+          "better": 38,
+          "worse": 1,
+          "both": 48,
+          "neither": 33
+        },
+        "prompt": {
+          "change": 0.016666666666666666,
+          "interval95": [
+            -0.075,
+            0.11666666666666667
+          ],
+          "better": 21,
+          "worse": 19,
+          "both": 65,
+          "neither": 15
+        }
+      }
+    },
+    "ids": [
+      "paired-doc_version-720-1",
+      "paired-doc_version-720-4",
+      "paired-doc_version-720-5",
+      "paired-doc_version-720-7",
+      "paired-doc_version-720-8",
+      "paired-doc_version-720-9",
+      "paired-doc_version-720-11",
+      "paired-doc_version-720-14",
+      "paired-doc_version-720-15",
+      "paired-doc_version-720-17",
+      "paired-doc_version-720-19",
+      "paired-doc_version-720-23",
+      "paired-doc_version-720-24",
+      "paired-doc_version-720-25",
+      "paired-doc_version-720-26",
+      "paired-doc_version-720-27",
+      "paired-doc_version-720-28",
+      "paired-doc_version-720-30",
+      "paired-doc_version-720-31",
+      "paired-doc_version-720-34",
+      "paired-doc_version-720-35",
+      "paired-doc_version-720-37",
+      "paired-doc_version-720-38",
+      "paired-doc_version-720-41",
+      "paired-doc_version-720-42",
+      "paired-doc_version-720-43",
+      "paired-doc_version-720-45",
+      "paired-doc_version-720-46",
+      "paired-doc_version-720-47",
+      "paired-doc_version-720-49",
+      "paired-doc_version-720-53",
+      "paired-doc_version-720-55",
+      "paired-doc_version-720-56",
+      "paired-doc_version-720-58",
+      "paired-doc_version-720-59",
+      "paired-doc_version-720-63",
+      "paired-doc_version-720-65",
+      "paired-doc_version-720-66",
+      "paired-doc_version-720-68",
+      "paired-doc_version-720-69",
+      "paired-doc_version-720-72",
+      "paired-doc_version-720-73",
+      "paired-doc_version-720-76",
+      "paired-doc_version-720-79",
+      "paired-doc_version-720-80",
+      "paired-doc_version-720-82",
+      "paired-doc_version-720-84",
+      "paired-doc_version-720-85",
+      "paired-doc_version-720-86",
+      "paired-doc_version-720-87",
+      "paired-doc_version-720-88",
+      "paired-doc_version-720-90",
+      "paired-doc_version-720-91",
+      "paired-doc_version-720-93",
+      "paired-doc_version-720-94",
+      "paired-doc_version-720-96",
+      "paired-doc_version-720-99",
+      "paired-doc_version-720-100",
+      "paired-doc_version-720-101",
+      "paired-doc_version-720-105",
+      "paired-license_header-720-1",
+      "paired-license_header-720-4",
+      "paired-license_header-720-5",
+      "paired-license_header-720-7",
+      "paired-license_header-720-8",
+      "paired-license_header-720-9",
+      "paired-license_header-720-11",
+      "paired-license_header-720-14",
+      "paired-license_header-720-15",
+      "paired-license_header-720-17",
+      "paired-license_header-720-19",
+      "paired-license_header-720-23",
+      "paired-license_header-720-24",
+      "paired-license_header-720-25",
+      "paired-license_header-720-26",
+      "paired-license_header-720-27",
+      "paired-license_header-720-28",
+      "paired-license_header-720-30",
+      "paired-license_header-720-31",
+      "paired-license_header-720-34",
+      "paired-license_header-720-35",
+      "paired-license_header-720-37",
+      "paired-license_header-720-38",
+      "paired-license_header-720-41",
+      "paired-license_header-720-42",
+      "paired-license_header-720-43",
+      "paired-license_header-720-45",
+      "paired-license_header-720-46",
+      "paired-license_header-720-47",
+      "paired-license_header-720-49",
+      "paired-license_header-720-53",
+      "paired-license_header-720-55",
+      "paired-license_header-720-56",
+      "paired-license_header-720-58",
+      "paired-license_header-720-59",
+      "paired-license_header-720-63",
+      "paired-license_header-720-65",
+      "paired-license_header-720-66",
+      "paired-license_header-720-68",
+      "paired-license_header-720-69",
+      "paired-license_header-720-72",
+      "paired-license_header-720-73",
+      "paired-license_header-720-76",
+      "paired-license_header-720-79",
+      "paired-license_header-720-80",
+      "paired-license_header-720-82",
+      "paired-license_header-720-84",
+      "paired-license_header-720-85",
+      "paired-license_header-720-86",
+      "paired-license_header-720-87",
+      "paired-license_header-720-88",
+      "paired-license_header-720-90",
+      "paired-license_header-720-91",
+      "paired-license_header-720-93",
+      "paired-license_header-720-94",
+      "paired-license_header-720-95",
+      "paired-license_header-720-96",
+      "paired-license_header-720-97",
+      "paired-license_header-720-99",
+      "paired-license_header-720-100"
+    ]
+  }
+}

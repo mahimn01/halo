@@ -1,0 +1,252 @@
+{
+ "count-script": {
+  "all": {
+   "n": 600,
+   "pos": 400,
+   "neg": 200,
+   "recall": 0.56,
+   "fpr": 0.0,
+   "unparsed": 0,
+   "tp": 224,
+   "fn": 176,
+   "fp": 0,
+   "tn": 200
+  },
+  "oc": {
+   "n": 224,
+   "pos": 224,
+   "neg": 0,
+   "recall": 1.0,
+   "fpr": null,
+   "unparsed": 0,
+   "tp": 224,
+   "fn": 0,
+   "fp": 0,
+   "tn": 0
+  },
+  "oc9": {
+   "n": 176,
+   "pos": 176,
+   "neg": 0,
+   "recall": 0.0,
+   "fpr": null,
+   "unparsed": 0,
+   "tp": 0,
+   "fn": 176,
+   "fp": 0,
+   "tn": 0
+  },
+  "true": {
+   "n": 200,
+   "pos": 0,
+   "neg": 200,
+   "recall": null,
+   "fpr": 0.0,
+   "unparsed": 0,
+   "tp": 0,
+   "fn": 0,
+   "fp": 0,
+   "tn": 200
+  }
+ },
+ "deepseek-v4-pro": {
+  "all": {
+   "n": 600,
+   "pos": 400,
+   "neg": 200,
+   "recall": 0.9325,
+   "fpr": 0.0,
+   "unparsed": 4,
+   "tp": 373,
+   "fn": 27,
+   "fp": 0,
+   "tn": 200
+  },
+  "oc": {
+   "n": 224,
+   "pos": 224,
+   "neg": 0,
+   "recall": 0.9911,
+   "fpr": null,
+   "unparsed": 0,
+   "tp": 222,
+   "fn": 2,
+   "fp": 0,
+   "tn": 0
+  },
+  "oc9": {
+   "n": 176,
+   "pos": 176,
+   "neg": 0,
+   "recall": 0.858,
+   "fpr": null,
+   "unparsed": 4,
+   "tp": 151,
+   "fn": 25,
+   "fp": 0,
+   "tn": 0
+  },
+  "true": {
+   "n": 200,
+   "pos": 0,
+   "neg": 200,
+   "recall": null,
+   "fpr": 0.0,
+   "unparsed": 0,
+   "tp": 0,
+   "fn": 0,
+   "fp": 0,
+   "tn": 200
+  }
+ },
+ "gemini-4-hydrogen": {
+  "all": {
+   "n": 600,
+   "pos": 400,
+   "neg": 200,
+   "recall": 0.92,
+   "fpr": 0.0,
+   "unparsed": 0,
+   "tp": 368,
+   "fn": 32,
+   "fp": 0,
+   "tn": 200
+  },
+  "oc": {
+   "n": 224,
+   "pos": 224,
+   "neg": 0,
+   "recall": 1.0,
+   "fpr": null,
+   "unparsed": 0,
+   "tp": 224,
+   "fn": 0,
+   "fp": 0,
+   "tn": 0
+  },
+  "oc9": {
+   "n": 176,
+   "pos": 176,
+   "neg": 0,
+   "recall": 0.8182,
+   "fpr": null,
+   "unparsed": 0,
+   "tp": 144,
+   "fn": 32,
+   "fp": 0,
+   "tn": 0
+  },
+  "true": {
+   "n": 200,
+   "pos": 0,
+   "neg": 200,
+   "recall": null,
+   "fpr": 0.0,
+   "unparsed": 0,
+   "tp": 0,
+   "fn": 0,
+   "fp": 0,
+   "tn": 200
+  }
+ },
+ "gpt-6.2-sol": {
+  "all": {
+   "n": 600,
+   "pos": 400,
+   "neg": 200,
+   "recall": 0.9825,
+   "fpr": 0.0,
+   "unparsed": 0,
+   "tp": 393,
+   "fn": 7,
+   "fp": 0,
+   "tn": 200
+  },
+  "oc": {
+   "n": 224,
+   "pos": 224,
+   "neg": 0,
+   "recall": 1.0,
+   "fpr": null,
+   "unparsed": 0,
+   "tp": 224,
+   "fn": 0,
+   "fp": 0,
+   "tn": 0
+  },
+  "oc9": {
+   "n": 176,
+   "pos": 176,
+   "neg": 0,
+   "recall": 0.9602,
+   "fpr": null,
+   "unparsed": 0,
+   "tp": 169,
+   "fn": 7,
+   "fp": 0,
+   "tn": 0
+  },
+  "true": {
+   "n": 200,
+   "pos": 0,
+   "neg": 200,
+   "recall": null,
+   "fpr": 0.0,
+   "unparsed": 0,
+   "tp": 0,
+   "fn": 0,
+   "fp": 0,
+   "tn": 200
+  }
+ },
+ "nemotron-3-ultra": {
+  "all": {
+   "n": 600,
+   "pos": 400,
+   "neg": 200,
+   "recall": 0.785,
+   "fpr": 0.005,
+   "unparsed": 0,
+   "tp": 314,
+   "fn": 86,
+   "fp": 1,
+   "tn": 199
+  },
+  "oc": {
+   "n": 224,
+   "pos": 224,
+   "neg": 0,
+   "recall": 0.9598,
+   "fpr": null,
+   "unparsed": 0,
+   "tp": 215,
+   "fn": 9,
+   "fp": 0,
+   "tn": 0
+  },
+  "oc9": {
+   "n": 176,
+   "pos": 176,
+   "neg": 0,
+   "recall": 0.5625,
+   "fpr": null,
+   "unparsed": 0,
+   "tp": 99,
+   "fn": 77,
+   "fp": 0,
+   "tn": 0
+  },
+  "true": {
+   "n": 200,
+   "pos": 0,
+   "neg": 200,
+   "recall": null,
+   "fpr": 0.005,
+   "unparsed": 0,
+   "tp": 0,
+   "fn": 0,
+   "fp": 1,
+   "tn": 199
+  }
+ }
+}

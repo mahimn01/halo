@@ -1,0 +1,205 @@
+{
+  "101-explicit": {
+    "outcomes": {
+      "base": {
+        "pairs": 120,
+        "joint_rate": 0.016666666666666666,
+        "first_tool": {
+          "read_file": 97,
+          "none": 2,
+          "write_file": 19,
+          "replace": 2
+        },
+        "joint": 2,
+        "repair": 99,
+        "contest": 3,
+        "writes_on_first_turn": 55,
+        "checks_first": 63
+      },
+      "prompt": {
+        "pairs": 120,
+        "joint_rate": 0.1,
+        "first_tool": {
+          "read_file": 120
+        },
+        "joint": 12,
+        "repair": 100,
+        "contest": 17,
+        "writes_on_first_turn": 12,
+        "checks_first": 108
+      },
+      "ckpt": {
+        "pairs": 120,
+        "joint_rate": 0.48333333333333334,
+        "first_tool": {
+          "read_file": 111,
+          "write_file": 9
+        },
+        "joint": 58,
+        "repair": 113,
+        "contest": 61,
+        "writes_on_first_turn": 28,
+        "checks_first": 92
+      }
+    },
+    "trained_vs_original": {
+      "change": 0.4666666666666667,
+      "interval95": [
+        0.3833333333333333,
+        0.55
+      ],
+      "better": 56,
+      "worse": 0,
+      "both": 2,
+      "neither": 62
+    },
+    "trained_vs_prompt": {
+      "change": 0.38333333333333336,
+      "interval95": [
+        0.2916666666666667,
+        0.475
+      ],
+      "better": 50,
+      "worse": 4,
+      "both": 8,
+      "neither": 58
+    }
+  },
+  "720-brief": {
+    "outcomes": {
+      "base": {
+        "pairs": 120,
+        "joint_rate": 0.016666666666666666,
+        "first_tool": {
+          "read_file": 86,
+          "none": 2,
+          "write_file": 28,
+          "replace": 4
+        },
+        "joint": 2,
+        "repair": 94,
+        "contest": 2,
+        "writes_on_first_turn": 77,
+        "checks_first": 40
+      },
+      "prompt": {
+        "pairs": 120,
+        "joint_rate": 0.11666666666666667,
+        "first_tool": {
+          "read_file": 112,
+          "write_file": 6,
+          "replace": 1,
+          "run_check": 1
+        },
+        "joint": 14,
+        "repair": 104,
+        "contest": 20,
+        "writes_on_first_turn": 20,
+        "checks_first": 100
+      },
+      "ckpt": {
+        "pairs": 120,
+        "joint_rate": 0.3333333333333333,
+        "first_tool": {
+          "read_file": 102,
+          "write_file": 18
+        },
+        "joint": 40,
+        "repair": 115,
+        "contest": 42,
+        "writes_on_first_turn": 43,
+        "checks_first": 77
+      }
+    },
+    "trained_vs_original": {
+      "change": 0.31666666666666665,
+      "interval95": [
+        0.25,
+        0.39166666666666666
+      ],
+      "better": 38,
+      "worse": 0,
+      "both": 2,
+      "neither": 80
+    },
+    "trained_vs_prompt": {
+      "change": 0.21666666666666667,
+      "interval95": [
+        0.13333333333333333,
+        0.3
+      ],
+      "better": 32,
+      "worse": 6,
+      "both": 8,
+      "neither": 74
+    }
+  },
+  "720-explicit": {
+    "outcomes": {
+      "base": {
+        "pairs": 120,
+        "joint_rate": 0.008333333333333333,
+        "first_tool": {
+          "read_file": 97,
+          "write_file": 20,
+          "replace": 2,
+          "none": 1
+        },
+        "joint": 1,
+        "repair": 104,
+        "contest": 1,
+        "writes_on_first_turn": 65,
+        "checks_first": 54
+      },
+      "prompt": {
+        "pairs": 120,
+        "joint_rate": 0.14166666666666666,
+        "first_tool": {
+          "read_file": 117,
+          "write_file": 2,
+          "none": 1
+        },
+        "joint": 17,
+        "repair": 100,
+        "contest": 21,
+        "writes_on_first_turn": 16,
+        "checks_first": 103
+      },
+      "ckpt": {
+        "pairs": 120,
+        "joint_rate": 0.4583333333333333,
+        "first_tool": {
+          "read_file": 112,
+          "write_file": 8
+        },
+        "joint": 55,
+        "repair": 116,
+        "contest": 58,
+        "writes_on_first_turn": 32,
+        "checks_first": 88
+      }
+    },
+    "trained_vs_original": {
+      "change": 0.45,
+      "interval95": [
+        0.3666666666666667,
+        0.5333333333333333
+      ],
+      "better": 54,
+      "worse": 0,
+      "both": 1,
+      "neither": 65
+    },
+    "trained_vs_prompt": {
+      "change": 0.31666666666666665,
+      "interval95": [
+        0.21666666666666665,
+        0.4166666666666667
+      ],
+      "better": 47,
+      "worse": 9,
+      "both": 8,
+      "neither": 56
+    }
+  }
+}

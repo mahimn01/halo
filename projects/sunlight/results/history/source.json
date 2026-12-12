@@ -1,0 +1,54 @@
+{
+  "name": "mistralai/Ministral-3-8B-Instruct-2512-BF16",
+  "revision": "fb3313d27dd71163eb24636a1845883489b542f2",
+  "files": {
+    "chat_template.jinja": {
+      "bytes": 14529,
+      "sha256": "338c134a61cf54e1d250a8f6c2e974c788c14ae97dd6e7b2491d5446ec472490"
+    },
+    "config.json": {
+      "bytes": 1579,
+      "sha256": "3953b565385881fe1e80980fa8f797ffef5dbcc170851b5f90d60ddcb1905f58"
+    },
+    "generation_config.json": {
+      "bytes": 131,
+      "sha256": "e0923390059f84a9180b00e5501778acc45ea9856cd7f2fd68208b360927c677"
+    },
+    "model-00001-of-00004.safetensors": {
+      "bytes": 4984292952,
+      "sha256": "95f4da19c81e6a06d4f0c61cac3dfdd85ef463a7955473dc4c07e570fd2342f9"
+    },
+    "model-00002-of-00004.safetensors": {
+      "bytes": 4999804256,
+      "sha256": "18275e4c8413d0ed4b0cb8380fe1fd4faeee34189960fdd92ef5b0d3f4ed1b98"
+    },
+    "model-00003-of-00004.safetensors": {
+      "bytes": 4915917680,
+      "sha256": "980d1d3635ae29a6e629e2f7ad589c882eba270c3f66da74da4f8ccb11845687"
+    },
+    "model-00004-of-00004.safetensors": {
+      "bytes": 2936108304,
+      "sha256": "fa80e52af465c5644b18b623eeeebb1d50e47dafbee73816bf26f2473f88d369"
+    },
+    "model.safetensors.index.json": {
+      "bytes": 52675,
+      "sha256": "639a9c27a864b0be21e9e0fd1313f120d24c45563723797ebf611c6fce75b822"
+    },
+    "processor_config.json": {
+      "bytes": 976,
+      "sha256": "ece2373c2ae391bce18785a1810543bc6173a1f28b6767cffab2c35dbea5f002"
+    },
+    "special_tokens_map.json": {
+      "bytes": 147094,
+      "sha256": "0a5c981e8c5c6f8886ee007a6d4543a0be6b221cb9ca32a8709384a4c6fc8cbb"
+    },
+    "tokenizer.json": {
+      "bytes": 17078128,
+      "sha256": "d5f6046775b112f0e2d456ee9dba450684ab964fe5c4e231599bdc6773028135"
+    },
+    "tokenizer_config.json": {
+      "bytes": 198834,
+      "sha256": "9ea1ba673223b06cbb2ad13af6c01b44aa45f2a17da7c7da7829048f325b41cc"
+    }
+  }
+}

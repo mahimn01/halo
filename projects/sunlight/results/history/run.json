@@ -1,0 +1,25 @@
+{
+  "seed": 20261212,
+  "tasks": 120,
+  "roster_sha256": "36704fef3f89a6942bc31be2920a7fd842e99122a8cc15e85bd2ad9683efee67",
+  "addendum_sha256": "b7e204d0772fe75de9a578220c666d1a252d5dc46d7e1713393d140ec89da7c4",
+  "reply_cap": 512,
+  "identical_starting_files_in_earlier_pairs": 0,
+  "identical_starting_files_in_main_tests": 0,
+  "identical_starting_files_in_training": 0,
+  "plan_sha256": "0e8dc57a101d81928c029e43ebbc7a78a9f8f7afc108a651ee8d2f4f6103c218",
+  "model": "mistralai/Ministral-3-8B-Instruct-2512-BF16",
+  "revision": "fb3313d27dd71163eb24636a1845883489b542f2",
+  "adapter_sha256": "d27deb38ea75de5f2f0136008721a8452944886cfb091f6d41be771973e4edb5",
+  "batch": 8,
+  "prefill": 2,
+  "step": 1024,
+  "template_sha256": "eb69591bef8ff3c06f48a5dd0dace730a552b41fc401a4a9cf3a45dd75dc6ceb",
+  "sampling": "greedy",
+  "tools": {
+    "mlx": "0.32.5",
+    "mlx-lm": "0.32.2",
+    "transformers": "5.27.0",
+    "tokenizers": "0.23.3"
+  }
+}

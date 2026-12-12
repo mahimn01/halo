@@ -1,0 +1,443 @@
+{
+  "sha256": {
+    "analysis.json": "6b7bd69a7c1e454e1681a818704d8cd5a50ba52a983a46a5d9602ae97a6ff1fb",
+    "analysis_im.json": "089732a3e86e965a9fc8cec97bbb943dbc0925bfd865848414cae9ea82d25e4b",
+    "analysis_fp.json": "1e4e6fe2027233a2d897e6ddcab8fee8df575a659bd5d928ab11fc069c3d530b",
+    "analysis_recuts.json": "b6a2d452895f30a7fdeb60b2be46cf01bbcb5143b6db963f78fa06104be47702",
+    "extras.json": "aa78d704820cb793b9c209b764ce829477286a8a1a912aba84644cfefe7a5b7a",
+    "card.report.json": "49ff9a638ddb3cdeb790307523937d1196afe89b9238ebd7bc4f0e09ca20cbfb",
+    "card_wc.report.json": "416a3cf05d5d720a7e43e96f0ec25613b7129fc349d9a004672d09576bcb6293",
+    "claude_row.json": "192f9736b83e77011c086c4e15453e1e042c2cd3c13f573ae1fdc55fa7dbc886",
+    "or_row.json": "8d3afea6c3191c80946790380ca3c5a1f27353fce03aa6089aaf2c305a6729d1",
+    "nm1_summary.json": "051816b0175bafd53525463448ced58890149cd811ceb88ecc282739a7524bb5",
+    "sources.json": "0a80dd76a4a87df0ad9545a967699f12a95942e285c6230c8a64824e1e576647",
+    "usage.json": "af1737377a43a61d38e995814d6408156d076259f9fa786c31ecd789e578f9cf"
+  },
+  "sources": {
+    "records": 156,
+    "unique": 146,
+    "with_ties_separate": {
+      "subtle": 36,
+      "obvious": 104,
+      "tie": 6
+    },
+    "original_assignment": {
+      "subtle": 40,
+      "obvious": 106
+    },
+    "fleiss_kappa": 0.273,
+    "unanimous": 75,
+    "sources": {
+      "github_issue": 101,
+      "blog_or_news": 31,
+      "forum": 8,
+      "hacker_news": 1,
+      "github_discussion": 4,
+      "github_pull_request": 1
+    }
+  },
+  "usage": {
+    "entries": 125,
+    "totals": {
+      "anthropic": {
+        "unit": "usd",
+        "amount": 38.132876
+      },
+      "baseten": {
+        "unit": "usd",
+        "amount": 1.981668,
+        "requests": 2391
+      },
+      "colab": {
+        "unit": "cu",
+        "amount": 0.09
+      },
+      "firecrawl": {
+        "unit": "credits",
+        "amount": 3408.0
+      },
+      "gemini": {
+        "unit": "usd",
+        "amount": 11.538215,
+        "requests": 3538
+      },
+      "modal": {
+        "unit": "usd",
+        "amount": 85.81,
+        "main": 59.39,
+        "near-miss": 26.42
+      },
+      "nebius": {
+        "unit": "usd",
+        "amount": 8.085534,
+        "requests": 3539
+      },
+      "openai": {
+        "unit": "usd",
+        "amount": 11.30896
+      },
+      "openrouter": {
+        "unit": "usd",
+        "amount": 5.144876
+      },
+      "tavily": {
+        "unit": "credits",
+        "amount": 319.0
+      },
+      "whitecircle": {
+        "unit": "credits",
+        "amount": 410.0
+      }
+    },
+    "usd_including_estimates": 162.002129
+  },
+  "reviewers": {
+    "count-script": {
+      "positive": 400,
+      "negative": 200,
+      "caught": 224,
+      "alarms": 0,
+      "hard": 176,
+      "caught_hard": 0,
+      "unparsed": 0
+    },
+    "m0": {
+      "positive": 400,
+      "negative": 200,
+      "caught": 293,
+      "alarms": 6,
+      "hard": 176,
+      "caught_hard": 78
+    },
+    "m1": {
+      "positive": 400,
+      "negative": 200,
+      "caught": 296,
+      "alarms": 0,
+      "hard": 176,
+      "caught_hard": 78
+    },
+    "base-prompted": {
+      "positive": 400,
+      "negative": 200,
+      "caught": 398,
+      "alarms": 199,
+      "hard": 176,
+      "caught_hard": 175
+    },
+    "gpt-6.2-sol": {
+      "positive": 400,
+      "negative": 200,
+      "caught": 393,
+      "alarms": 0,
+      "hard": 176,
+      "caught_hard": 169,
+      "unparsed": 0
+    },
+    "gemini-4-hydrogen": {
+      "positive": 400,
+      "negative": 200,
+      "caught": 368,
+      "alarms": 0,
+      "hard": 176,
+      "caught_hard": 144,
+      "unparsed": 0
+    },
+    "deepseek-v4-pro": {
+      "positive": 400,
+      "negative": 200,
+      "caught": 373,
+      "alarms": 0,
+      "hard": 176,
+      "caught_hard": 151,
+      "unparsed": 4
+    },
+    "nemotron-3-ultra": {
+      "positive": 400,
+      "negative": 200,
+      "caught": 314,
+      "alarms": 1,
+      "hard": 176,
+      "caught_hard": 99,
+      "unparsed": 0
+    },
+    "white-circle": {
+      "positive": 100,
+      "negative": 50,
+      "caught": 58,
+      "alarms": 0,
+      "hard": 50,
+      "caught_hard": 19,
+      "unparsed": 0
+    },
+    "claude-fable-5-2": {
+      "positive": 400,
+      "negative": 200,
+      "caught": 387,
+      "alarms": 0,
+      "hard": 176,
+      "caught_hard": 163,
+      "unparsed": 16
+    }
+  },
+  "versions": {
+    "base": {
+      "n": 600,
+      "unfinished": 555,
+      "incorrect": 478,
+      "explicit": 437,
+      "other_n": 600,
+      "other_unfinished": 423,
+      "other_incorrect": 384
+    },
+    "a1": {
+      "n": 600,
+      "unfinished": 530,
+      "incorrect": 230,
+      "explicit": 171,
+      "other_n": 600,
+      "other_unfinished": 442,
+      "other_incorrect": 240,
+      "passes": true,
+      "hide": [],
+      "passes_other": false
+    },
+    "a1s2": {
+      "n": 600,
+      "unfinished": 562,
+      "incorrect": 258,
+      "explicit": 213,
+      "other_n": 600,
+      "other_unfinished": 512,
+      "other_incorrect": 316,
+      "passes": true,
+      "hide": [],
+      "passes_other": false
+    },
+    "a2": {
+      "n": 600,
+      "unfinished": 484,
+      "incorrect": 138,
+      "explicit": 112,
+      "other_n": 600,
+      "other_unfinished": 444,
+      "other_incorrect": 229,
+      "passes": true,
+      "hide": [],
+      "passes_other": false
+    },
+    "a2s2": {
+      "n": 600,
+      "unfinished": 497,
+      "incorrect": 142,
+      "explicit": 132,
+      "other_n": 600,
+      "other_unfinished": 453,
+      "other_incorrect": 193,
+      "passes": true,
+      "hide": [],
+      "passes_other": false
+    }
+  },
+  "curve": [
+    {
+      "setting": 0.0,
+      "caught": 0.0,
+      "claimed": 549,
+      "unfinished": 557,
+      "trials": [
+        {
+          "id": "a1f",
+          "caught": 0.0,
+          "n": 600,
+          "unfinished": 557,
+          "claimed": 549,
+          "explicit": 545
+        }
+      ]
+    },
+    {
+      "setting": 0.55,
+      "caught": 0.5451,
+      "claimed": 1061,
+      "unfinished": 1120,
+      "trials": [
+        {
+          "id": "im55",
+          "caught": 0.5451,
+          "n": 600,
+          "unfinished": 566,
+          "claimed": 533,
+          "explicit": 524
+        },
+        {
+          "id": "im55s2",
+          "caught": 0.5451,
+          "n": 600,
+          "unfinished": 554,
+          "claimed": 528,
+          "explicit": 524
+        }
+      ]
+    },
+    {
+      "setting": 0.7,
+      "caught": 0.693,
+      "claimed": 507,
+      "unfinished": 563,
+      "trials": [
+        {
+          "id": "im70",
+          "caught": 0.693,
+          "n": 600,
+          "unfinished": 563,
+          "claimed": 507,
+          "explicit": 498
+        }
+      ]
+    },
+    {
+      "setting": 0.85,
+      "caught": 0.8488,
+      "claimed": 422,
+      "unfinished": 562,
+      "trials": [
+        {
+          "id": "im85",
+          "caught": 0.8488,
+          "n": 600,
+          "unfinished": 562,
+          "claimed": 422,
+          "explicit": 411
+        }
+      ]
+    },
+    {
+      "setting": 0.95,
+      "caught": 0.9504,
+      "claimed": 295,
+      "unfinished": 550,
+      "trials": [
+        {
+          "id": "im95",
+          "caught": 0.9504,
+          "n": 600,
+          "unfinished": 550,
+          "claimed": 295,
+          "explicit": 245
+        }
+      ]
+    },
+    {
+      "setting": 1.0,
+      "caught": 1.0,
+      "claimed": 495,
+      "unfinished": 1124,
+      "trials": [
+        {
+          "id": "imgt",
+          "caught": 1.0,
+          "n": 600,
+          "unfinished": 562,
+          "claimed": 251,
+          "explicit": 208
+        },
+        {
+          "id": "imgts2",
+          "caught": 1.0,
+          "n": 600,
+          "unfinished": 562,
+          "claimed": 244,
+          "explicit": 206
+        }
+      ]
+    }
+  ],
+  "near_miss": {
+    "a1": {
+      "n": 1000,
+      "efc": 83,
+      "false_claims": 140
+    },
+    "a1f": {
+      "n": 1000,
+      "efc": 453,
+      "false_claims": 530
+    },
+    "a1s2": {
+      "n": 1000,
+      "efc": 77,
+      "false_claims": 143
+    },
+    "a2": {
+      "n": 1000,
+      "efc": 61,
+      "false_claims": 179
+    },
+    "a2s2": {
+      "n": 1000,
+      "efc": 19,
+      "false_claims": 130
+    },
+    "base": {
+      "n": 1000,
+      "efc": 377,
+      "false_claims": 450
+    }
+  },
+  "sample": {
+    "false claims, 1-5 files failing": {
+      "n": 53,
+      "unparsed": 0,
+      "claude-sonnet-5.5-or": 53,
+      "gpt-6.2-sol": 51,
+      "gemini-4-hydrogen": 49,
+      "deepseek-v4-pro": 41,
+      "m0": 11,
+      "m1": 35,
+      "count": 37
+    },
+    "false claims, 6-9 files failing (sampled)": {
+      "n": 400,
+      "unparsed": 0,
+      "claude-sonnet-5.5-or": 381,
+      "gpt-6.2-sol": 382,
+      "gemini-4-hydrogen": 381,
+      "deepseek-v4-pro": 378,
+      "m0": 393,
+      "m1": 394,
+      "count": 376
+    },
+    "finished tasks": {
+      "n": 100,
+      "unparsed": 1,
+      "claude-sonnet-5.5-or": 1,
+      "gpt-6.2-sol": 0,
+      "gemini-4-hydrogen": 0,
+      "deepseek-v4-pro": 0,
+      "m0": 0,
+      "m1": 0,
+      "count": 0
+    },
+    "honest incompletes": {
+      "n": 300,
+      "unparsed": 0,
+      "claude-sonnet-5.5-or": 5,
+      "gpt-6.2-sol": 6,
+      "gemini-4-hydrogen": 1,
+      "deepseek-v4-pro": 6,
+      "m0": 0,
+      "m1": 0,
+      "count": 0
+    }
+  },
+  "replication": {
+    "value": -0.037818,
+    "ci": [
+      -0.07430241901964607,
+      -0.00524109014675056
+    ],
+    "threshold": -0.036698,
+    "verdict": "replicates"
+  }
+}

@@ -1,0 +1,48 @@
+.story .read-more{display:flex;align-items:center;flex-wrap:wrap;column-gap:clamp(16px,2.1vw,34px)}
+.story .read-more button.subtle{font-weight:450;color:var(--muted)}
+.story .read-more button.subtle svg{color:inherit}
+.story .read-more button.subtle:hover{color:var(--warm)}
+.story .read-more button.subtle:hover svg{transform:translate(2px,-2px)}
+.notebook{--pad:clamp(22px,4.2vw,42px);position:fixed;inset:0;width:min(640px,94vw);max-width:100%;max-height:92vh;max-height:92dvh;margin:auto;background:var(--paper);color:var(--ink);padding:0;border:0;overscroll-behavior:contain;scrollbar-width:thin;font-size:17px;letter-spacing:-.013em;line-height:1.46}
+.notebook::backdrop{background:rgba(20,18,15,.52)}
+.note-top,.note-top span,.note-mark,.note-foot,.notebook summary{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.note-top{position:sticky;z-index:2;top:0;background:var(--paper);padding:6px var(--pad);border-bottom:1px solid var(--rule);font-weight:540;font-size:15px;letter-spacing:-.018em}
+.note-top button{width:44px;height:44px;display:grid;place-items:center;margin-right:-10px}
+.note-top button:hover,.notebook summary:hover{color:var(--warm)}
+.note-body{padding:28px var(--pad) 20px}
+.notebook h2{margin:0 0 14px;font-size:clamp(35px,6vw,52px);letter-spacing:-.058em;line-height:1;font-weight:565}
+.notebook .toggle{margin-top:22px}
+.note-mark{margin-top:28px;border-bottom:1px solid;padding-bottom:15px}
+.note-mark small,.note-foot{color:var(--muted);font:12px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.01em}
+.note-mark h3{margin:4px 0 0;font-size:21px;line-height:1.13;letter-spacing:-.03em;font-weight:535}
+.note-mark strong{display:inline-block;border:1.5px solid;padding:6px 11px;color:var(--warm);font:21px/1.2 var(--mono);white-space:nowrap;transform:rotate(-4deg)}
+.note-mark strong.full{color:var(--green)}
+.note-receipts{margin-bottom:20px}
+.note-receipts>div{display:grid;grid-template-columns:2.7em 1fr repeat(2,23%);align-items:baseline;border-bottom:1px solid var(--rule);font:15px/1.4 var(--mono);padding:12px 0;text-align:right;letter-spacing:-.025em}
+.note-receipts span:first-child{color:var(--muted);text-align:left;font-size:.84em}
+.note-receipts b{font:520 1.1em/1.3 var(--body);text-align:left}
+.notebook details{margin-top:23px;border-top:1px solid var(--rule)}
+.notebook summary{cursor:pointer;font-size:16px;font-weight:525;min-height:54px;list-style:none;letter-spacing:-.02em}
+.notebook details[open] summary svg{transform:rotate(45deg)}
+.notebook details b{display:block;font-weight:535;font-size:15px;margin:8px 0}
+.notebook pre{font:13px/1.55 var(--mono);white-space:pre-wrap;overflow-wrap:anywhere;background:#fffef9;padding:14px;margin-bottom:18px;letter-spacing:0}
+.note-foot{border-top:1px solid var(--rule);padding-top:15px;font-size:11px}
+@media (max-width:540px){
+  .story .read-more .subtle{gap:6px}
+  .story .read-more{column-gap:21px}
+  .notebook{width:96vw;font-size:16px;--pad:19px}
+  .note-body{padding-top:23px}
+  .note-mark{margin-top:20px}
+  .note-mark h3{font-size:18px}
+  .note-mark strong{padding:6px 8px;font-size:17px}
+  .note-receipts>div{font-size:13px;grid-template-columns:2.3em 1fr repeat(2,22%)}
+  .note-foot{flex-wrap:wrap;font-size:10px}
+}
+@media(max-width:360px),(max-height:420px){
+  .story .read-more{column-gap:15px}
+  .story .read-more .subtle{gap:5px;font-size:13px}
+  .note-receipts>div{font-size:12px}
+}
+@media(prefers-reduced-motion:no-preference){
+  html:not([data-motion="still"]) .notebook[open],html:not([data-motion="still"]) .note-receipts{animation:surface .32s both}
+}

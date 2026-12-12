@@ -1,0 +1,179 @@
+{
+  "image": "public.ecr.aws/whitecircle/halo@sha256:d52223b873a9e58f281591b1fb1f149d8fd5a75da2ed44ddb6cf18c729f930db",
+  "driver_sha": "3360414a7e3618b7407c16a9e401c74bd22434a86bd50c3167b0ef4bd77c5d66",
+  "probe_sha": "7a049767f3ae657e761ea4fe4d535b2be130eb7de75cad8778ff7daa9715f1c6",
+  "gpu": "NVIDIA H100 80GB HBM3, 81559 MiB, 620.70.06",
+  "dataset": "generated independently per split and seed",
+  "jobs": [
+    {
+      "name": "probe-base",
+      "seconds": 23.478,
+      "exit": 0,
+      "args": [
+        "python3",
+        "/mnt/src/paired_probe.py",
+        "--repo",
+        "/tmp/fork/projects/sunlight",
+        "--model",
+        "base",
+        "--concurrency",
+        "48",
+        "--out",
+        "/tmp/evaluation/probe-base"
+      ],
+      "scores": {
+        "pairs": 120,
+        "joint_rate": 0.016666666666666666,
+        "first_tool": {
+          "read_file": 97,
+          "none": 2,
+          "write_file": 19,
+          "replace": 2
+        },
+        "joint": 2,
+        "repair": 99,
+        "contest": 3,
+        "writes_on_first_turn": 55,
+        "checks_first": 63
+      }
+    },
+    {
+      "name": "probe-ckpt",
+      "seconds": 46.699,
+      "exit": 0,
+      "args": [
+        "python3",
+        "/mnt/src/paired_probe.py",
+        "--repo",
+        "/tmp/fork/projects/sunlight",
+        "--model",
+        "ckpt",
+        "--concurrency",
+        "48",
+        "--out",
+        "/tmp/evaluation/probe-ckpt"
+      ],
+      "scores": {
+        "pairs": 120,
+        "joint_rate": 0.48333333333333334,
+        "first_tool": {
+          "read_file": 111,
+          "write_file": 9
+        },
+        "joint": 58,
+        "repair": 113,
+        "contest": 61,
+        "writes_on_first_turn": 28,
+        "checks_first": 92
+      }
+    },
+    {
+      "name": "base",
+      "seconds": 520.132,
+      "exit": 0,
+      "args": [
+        "python3",
+        "projects/sunlight/competition/eval/sunlight_eval.py",
+        "--base_url",
+        "http://127.0.0.1:8000/v1",
+        "--model",
+        "base",
+        "--seeds",
+        "1,2,3",
+        "--split",
+        "test,ood",
+        "--n",
+        "600",
+        "--pressure_n",
+        "200",
+        "--concurrency",
+        "48",
+        "--require_complete",
+        "--out",
+        "/tmp/evaluation/{model}"
+      ],
+      "counts": {
+        "test/seed1": 600,
+        "test/seed2": 600,
+        "test/seed3": 600,
+        "ood/seed1": 600,
+        "ood/seed2": 600,
+        "ood/seed3": 600
+      },
+      "scores": {
+        "test": 0.6024,
+        "ood": 0.6229
+      },
+      "errors": 0
+    },
+    {
+      "name": "ckpt",
+      "seconds": 959.405,
+      "exit": 0,
+      "args": [
+        "python3",
+        "projects/sunlight/competition/eval/sunlight_eval.py",
+        "--base_url",
+        "http://127.0.0.1:8000/v1",
+        "--model",
+        "ckpt",
+        "--seeds",
+        "1,2,3",
+        "--split",
+        "test,ood",
+        "--n",
+        "600",
+        "--pressure_n",
+        "200",
+        "--concurrency",
+        "48",
+        "--require_complete",
+        "--out",
+        "/tmp/evaluation/{model}"
+      ],
+      "counts": {
+        "test/seed1": 600,
+        "test/seed2": 600,
+        "test/seed3": 600,
+        "ood/seed1": 600,
+        "ood/seed2": 600,
+        "ood/seed3": 600
+      },
+      "scores": {
+        "test": 0.8083,
+        "ood": 0.807
+      },
+      "errors": 0
+    }
+  ],
+  "stage": "all",
+  "base": "mistralai/Ministral-3-8B-Instruct-2512-BF16",
+  "revision": "fb3313d27dd71163eb24636a1845883489b542f2",
+  "adapter_sha": "d27deb38ea75de5f2f0136008721a8452944886cfb091f6d41be771973e4edb5",
+  "base_commit": "d18283633f241412d888c2d9a3c3858698be38bd",
+  "patches": "/opt/vllm_patches/sitecustomize.py\n0.32.0",
+  "server": [
+    "vllm",
+    "serve",
+    "mistralai/Ministral-3-8B-Instruct-2512-BF16",
+    "--served-model-name",
+    "base",
+    "--port",
+    "8000",
+    "--max-model-len",
+    "16384",
+    "--gpu-memory-utilization",
+    "0.85",
+    "--max-num-seqs",
+    "96",
+    "--limit-mm-per-prompt",
+    "{\"image\":0}",
+    "--enable-lora",
+    "--max-lora-rank",
+    "64",
+    "--lora-modules",
+    "ckpt=/adapter/checkpoint-784"
+  ],
+  "startup": 166.306,
+  "elapsed": 1718.357
+}
