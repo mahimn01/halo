@@ -36,7 +36,7 @@ colorTo: yellow
 sdk: static
 app_file: index.html
 fullWidth: true
-header: mini
+header: default
 pinned: false
 license: apache-2.0
 short_description: Can a coding AI learn when to push back?
