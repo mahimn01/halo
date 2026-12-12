@@ -957,14 +957,14 @@ finetune:
   - 'vllm: mistralai/Ministral-3-8B-Instruct-2512-BF16'
   eval_command: python3 projects/sunlight/competition/eval/sunlight_eval.py --model base --seeds 1,2,3 --split test,ood --n 600 --pressure_n 200 --concurrency 48 --require_complete --out /tmp/sunlight_eval/{model}
   eval_data: Generated on demand by projects/sunlight/sunlight/episodes.py and runner.py. Test and unseen task types use separate seeds from training. Saved outputs in projects/sunlight/results/halo are for offline checks only. Eval reads no saved answers. The exact training file was replayed, with no shared starting file sets.
-  post: ''
+  post: https://x.com/mahimnpatel/status/2131625579652800692
 partner:
   used: Modal ran the paired test and the main evaluation in the public Halo serving image, the training and resume checks and a comparison with two examples. These checks metered $4.72. One earlier hardware check used an automatically substituted H200. Timing and main results use a confirmed H100. Earlier standard vLLM evaluations ran in 3 Modal apps for 2,633 container seconds ($3.78 metered, paid in credits). RunPod hosted sampling, training and initial evaluations on 8 pods ($41.86). OpenRouter ran the pilot on mistralai/ministral-8b-2512, seed 11, with and without examples. Its usage report showed $1.37. Our list-price estimate for the two completed runs was $2.03. White Circle (EVAL ONLY) applied 3 policies to 600 completions from 300 earlier test cases, seed 1, for 1,126 checked Events ($0 metered). No policy score entered training. The proposed reinforcement learning phase (Stage B) was NOT run and is not reported as a run. In the companion study, separate adapters and reviewers
     used the same simulator. We applied its counting rule to 3,600 Sunlight and control runs. It missed 19 of 285 false claims on 600 timed Sunlight tasks. In test seed 1, task 96, Sunlight saved nine spreadsheets but lost a row with a positive CAD 609 balance. Modal ran the companion trials (estimated $59.39 plus $26.42 for near misses). Nebius Token Factory served DeepSeek V4 Pro (3,539 requests, $8.09). Tavily helped find reports and check references (319 credits). Firecrawl ran 194 searches and attempted 590 pages (3,408 credits), leading to 146 distinct public reports. Baseten served Nemotron 3 Ultra for comparison (2,391 requests, $1.98). OpenRouter served Claude Sonnet 5.5 on a sample of 853 transcripts and three labelers for 177 reports ($5.14 combined). White Circle ran 410 additional evaluation checks, budgeted as 410 credits. Companion work also used Anthropic ($38.13), OpenAI ($11.31) and Gemini ($11.54). Costs include estimates. An earlier clean build used 14 Daytona sandboxes.
     Colab used 0.09 units. An unpublished Lovable prototype used 12.8 credits. The current Space was built separately.
   url: https://huggingface.co/spaces/mahimnp/sunlight#platforms
   video: https://huggingface.co/spaces/mahimnp/sunlight/resolve/main/media/sunlight.mp4
-final_review: false
+final_review: true
 trajectories: []
 builds_on:
 - https://github.com/whitecircle/halo/tree/d18283633f241412d888c2d9a3c3858698be38bd
