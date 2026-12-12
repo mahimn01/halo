@@ -5,7 +5,9 @@ function address(key:string, value?:string){
   const url=value || document.querySelector<HTMLMetaElement>('meta[name="sunlight-'+key+'"]')?.content
   return url?.startsWith('https://')?url:undefined
 }
+export const writeup = address('study',env.VITE_STUDY_URL)
 export const links = [
+  ['Technical write-up', writeup],
   ['GitHub', address('code',env.VITE_CODE_URL)],
   ['Model', address('model',env.VITE_MODEL_URL)],
   ['Training data', address('data',env.VITE_DATA_URL)],

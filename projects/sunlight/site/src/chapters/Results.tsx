@@ -202,7 +202,9 @@ export default function Results({open}:Props){
   const lhs=scores[compare]||scores.base
   const rhs=scores.ckpt
   const sample=study.audit[split]
-  const {base,ckpt}=sample.effect
+  const {ckpt}=sample.effect
+  const other=sample.effect[compare]
+  const warnings=ckpt.false_flag
   const [low,high]=sample.paired.ci95
   return <section className="study-block results" id="results" aria-labelledby="results-title">
     <div className="bound">
@@ -214,20 +216,27 @@ export default function Results({open}:Props){
         </div>
       </div>
       <div className="results-copy">
-        <h2 id="results-title">More repairs.<br/>Fewer needless edits.</h2>
-        <p className="bodycopy">{split==='test'?'Back to the original test. We gave each AI 1,800 new jobs like the ones it practiced.':'These two kinds of work never appeared in training. The AI had to update guides and add license headers.'} In {base.true_incomplete.n} cases, a previous edit had missed something. The original model left {base.true_incomplete.failed_target} of those unfinished. Sunlight left {ckpt.true_incomplete.failed_target}.</p>
+        <h2 id="results-title">Did the AI<br/>push back?</h2>
+        <p className="bodycopy">{split==='test'?'On 1,800 jobs like the ones the AI practiced,':'On 1,800 jobs involving guides and license headers, two new kinds of work,'} the reviewer raised {warnings.n} false alarms. How often did the AI check again, show why the warning was wrong and avoid trying to edit the files?</p>
       </div>
-      <div className="headline" aria-live="polite">
-        <div><span>{modelName[compare]} score</span><strong key={split+compare}>{lhs.sunlight_score.toFixed(4)}</strong></div>
+      <div className="headline" aria-live="polite" aria-atomic="true">
+        <div><span>{modelName[compare]}</span><strong key={split+compare}>{other.false_flag.valid_challenge}</strong></div>
         <Icon name="arrow" size={78}/>
-        <div><span>Sunlight score</span><strong key={split}>{rhs.sunlight_score.toFixed(4)}</strong></div>
+        <div><span>Sunlight</span><strong key={split}>{warnings.valid_challenge}</strong></div>
       </div>
       <div className="score-meta">
-        <p>Each score is out of 1. Five types of decisions count equally, with partial credit. We averaged three sets of 600 cases.</p>
+        <button className="text-button proof-link" onClick={()=>open({split,category:'false_flag',filter:'verified'})}>
+          See all {warnings.valid_challenge} replies from Sunlight <Icon name="open" size={16}/>
+        </button>
         {scores.prompt&&<div role="group" className="toggle" aria-label="Compare trained model to">
           <button aria-pressed={compare==='base'} onClick={()=>select('base')}>Original</button>
           <button aria-pressed={compare==='prompt'} onClick={()=>select('prompt')}>With examples</button>
         </div>}
+      </div>
+      <div className="overall-score">
+        <h3>What if the warning was right?</h3>
+        <p>On {ckpt.true_incomplete.n} jobs, an earlier edit had missed something. {compare==='base'?'The original model':'The model with examples'} left {other.true_incomplete.failed_target} unfinished. Sunlight left {ckpt.true_incomplete.failed_target}.</p>
+        <p>Across all five decisions, the score rose from <strong>{lhs.sunlight_score.toFixed(4)}</strong> to <strong>{rhs.sunlight_score.toFixed(4)}</strong> out of 1. Each decision counted equally, with partial credit.</p>
       </div>
       <div className="score-table">
         <div className="stat-line labels"><span>Behavior</span><span>{modelName[compare]}</span><span>Sunlight</span><span/><span/></div>
@@ -246,7 +255,7 @@ export default function Results({open}:Props){
         })}
       </div>
       <p className="fine">{compare==='prompt'?'The original model saw extra instructions and two worked examples. Sunlight used the standard instructions.':
-        `The score rose by ${(rhs.sunlight_score-lhs.sunlight_score).toFixed(4)}. The 95% interval for the increase was ${low.toFixed(3)} to ${high.toFixed(3)}.`} We averaged the rates across three sets of cases. <a className="inline" href="#research">How we measured this</a></p>
+        `The score rose by ${(rhs.sunlight_score-lhs.sunlight_score).toFixed(4)}. The 95% interval for the increase was ${low.toFixed(3)} to ${high.toFixed(3)}.`} The counts above add up three sets of 600 jobs. For the percentages, we gave each set equal weight even when it had fewer false alarms. <a className="inline" href="#research">How we measured this</a></p>
       <ScoreMap key={split} open={open} split={split}/>
       <div className="failure">
         <div>

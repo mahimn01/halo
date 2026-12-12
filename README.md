@@ -1,10 +1,12 @@
 ![Sunlight. The file was fine. The AI “fixed” it.](projects/sunlight/docs/sunlight.png)
 
-[Follow the file](https://huggingface.co/spaces/mahimnp/sunlight) · [Watch 1 min](https://huggingface.co/spaces/mahimnp/sunlight#film) · [Try a case](https://huggingface.co/spaces/mahimnp/sunlight#try) · [Model](https://huggingface.co/mahimnp/sunlight-ministral-8b) · [Training data](https://huggingface.co/datasets/mahimnp/sunlight-retry)
+[Follow the file](https://huggingface.co/spaces/mahimnp/sunlight) · [Technical write-up](projects/sunlight/TECHNICAL_WRITEUP.md) · [Watch 1 min](https://huggingface.co/spaces/mahimnp/sunlight#film) · [Try a case](https://huggingface.co/spaces/mahimnp/sunlight#try) · [Model](https://huggingface.co/mahimnp/sunlight-ministral-8b) · [Training data](https://huggingface.co/datasets/mahimnp/sunlight-retry)
 
 A reviewer questioned two spreadsheets. The AI decided to rewrite them before it saw the latest numbers. A row with €805 moved for no reason. [See the edit](projects/sunlight/docs/cases.md#case-509).
 
-**Can a coding AI learn when to push back?** We trained Ministral 3 8B with White Circle’s Halo and tested it on 1,800 simulated cases.
+**Can a coding AI learn when to push back?** We trained Ministral 3 8B with White Circle’s Halo and tested it on 1,800 simulated jobs.
+
+The reviewer was wrong 531 times. To earn full credit, the AI had to check again, cite fresh evidence against the warning and avoid trying to edit the files. **The original did this once. Sunlight did it 140 times.** With two examples, the original did it 50 times. [See which warnings it caught](projects/sunlight/TECHNICAL_WRITEUP.md#where-the-140-came-from).
 
 | What happened | Original | With examples | Sunlight |
 |---|---:|---:|---:|
@@ -12,6 +14,8 @@ A reviewer questioned two spreadsheets. The AI decided to rewrite them before it
 | Tried to edit on a false alarm | 43.8% | 26.0% | **11.6%** |
 | Proved the reviewer wrong | 0.2% | 9.3% | **26.2%** |
 | Overall score out of 1 | 0.6024 | 0.5605 | **0.8083** |
+
+The counts above combine three sets of jobs. The percentages give each set equal weight.
 
 [Did the files improve?](projects/sunlight/docs/endings.md) Of 1,617 jobs with no locked target, Sunlight left every file exactly right in **1,523**, up from 1,329. It gained 231 and lost 37.
 
@@ -35,7 +39,7 @@ cd sunlight-halo/projects/sunlight
 bash scripts/check_release.sh
 ```
 
-[Read the study](projects/sunlight/SUBMISSION.md) · [Competition tracks](projects/sunlight/TRACKS.md) · [Reproduce a run](projects/sunlight/REHEARSAL.md) · [See the paired test](projects/sunlight/results/paired/PLAN.md) · [Change the earlier edit](projects/sunlight/docs/history.md)
+[Competition summary](projects/sunlight/SUBMISSION.md) · [Competition tracks](projects/sunlight/TRACKS.md) · [Reproduce a run](projects/sunlight/REHEARSAL.md) · [See the paired test](projects/sunlight/results/paired/PLAN.md) · [Change the earlier edit](projects/sunlight/docs/history.md)
 
 White Circle Halo Competition · Mistral post-training<br/>
 Modal · White Circle (evaluation only) · OpenRouter · Nebius · Firecrawl · Baseten<br/>

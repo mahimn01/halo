@@ -1,5 +1,6 @@
 import { useEffect, useLayoutEffect, useState } from 'react'
 import { Icon, SolarMark } from './icons'
+import { writeup } from './config'
 import { Film } from './Film'
 import { Experiment } from './optics/Experiment'
 import { SetUp } from './optics/Opening'
@@ -170,12 +171,17 @@ export default function App(){
     <header className={`mast ${open?'expanded':''}`}>
       <nav className="nav" aria-label="Main">
         <a className="wordmark" href="#top" onClick={()=>menu(false)}><SolarMark size={29}/>Sunlight</a>
+        {writeup&&<a className="study-link" href={writeup} target="_blank" rel="noopener noreferrer"
+          aria-label="Read the technical write-up on GitHub">
+          <span>Read the technical write-up</span><span>Write-up</span><Icon name="open" size={15}/>
+        </a>}
         <div className="links" id="navlinks" onClick={()=>menu(false)}>
           <a href="#job">The story</a><a href="#model">The model</a><a href="#try">Try a case</a><a href="#results">Results</a><a href="#reviewers">Reviewers</a><a href="#research">Research</a>
         </div>
         <div className="tools">
           {!flat&&<button className="round motion" aria-label={paused?'Play animation':'Pause animation'} title={paused?'Play animation':'Pause animation'} onClick={()=>setPaused(!paused)}><Icon size={15} name={paused?'play':'pause'}/></button>}
-          <button className="pill ghost" onClick={()=>{menu(false);browse()}}>Case library <Icon name="open" size={16}/></button>
+          <button className="pill ghost" onClick={()=>{menu(false);browse()}}>
+            <span>Case library</span><span>Cases</span><Icon name="open" size={16}/></button>
           <button className="mobile round" aria-expanded={open} aria-controls="navlinks" aria-label={open?'Close menu':'Open menu'} onClick={()=>menu(!open)}><Icon name={open?'close':'menu'}/></button>
         </div>
       </nav>

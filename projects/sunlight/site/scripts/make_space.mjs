@@ -23,7 +23,8 @@ cpSync(path.join(project,'LICENSE'),path.join(out,'LICENSE'))
 // prepare_links.py adds these fields to the public checkout. A rebuild
 // should preserve the card links even without the original environment.
 const markup = readFileSync(path.join(dist,'index.html'),'utf8')
-const links = new Map(Array.from(markup.matchAll(/<meta name="sunlight-(code|model|data|post)" content="(https:\/\/[^"]+)"/g), match=>[match[1],match[2]]))
+const links = new Map(Array.from(markup.matchAll(/<meta name="sunlight-(code|model|data|post|study)" content="(https:\/\/[^"]+)"/g), match=>[match[1],match[2]]))
+const writeup = process.env.VITE_STUDY_URL || links.get('study')
 const refs = [['GitHub','code'],['Model','model'],['Training data','data'],['Project post','post']]
   .map(([label,key])=>[label, process.env['VITE_'+key.toUpperCase()+'_URL'] || links.get(key)])
   .filter(([,url])=>url?.startsWith('https://')).map(([label,url])=>`[${label}](${url})`).join(' · ')
@@ -49,13 +50,15 @@ tags:
 
 A reviewer says an edit is unfinished. The file looks right. Would you change it?
 
-[Watch First Light](media/sunlight.mp4) · [English captions](media/sunlight.vtt) · 1 minute
+${writeup?.startsWith('https://')?'[Read the technical write-up]('+writeup+') · ':''}[Watch First Light](media/sunlight.mp4) · [English captions](media/sunlight.vtt) · 1 minute
 
 Start with **Follow the file**. Remove the two negative balances. See where the €805 row goes when a reviewer makes a mistake. Then compare two practice answers, pull apart the 34 layers of the AI and decide what you would do.
 
 The AI’s answers are recordings. You can try all 3,600 cases yourself. The same program that graded the AI runs in your browser.
 
-We trained Ministral 3 8B using White Circle Halo. On the 1,800 main cases, the score rose from 0.6024 to 0.8083. In the harder test, Sunlight got both copies right in 40 of 120 pairs. The original got 2. With two examples, it got 14. If you score only the final files and require no writes on the correct copy, examples led training 86 to 75. A protected file ended up empty on 14 of 531 false alarms after training, up from one.
+We trained Ministral 3 8B using White Circle Halo. In 531 of 1,800 cases, the reviewer was wrong. To earn full credit the AI had to check again, cite evidence that answered the warning and leave the files alone. **The original did this once. Sunlight did it 140 times.** The original with two examples did it 50 times.
+
+Across all five decisions, the score rose from 0.6024 to 0.8083. In the harder test, Sunlight got both copies right in 40 of 120 pairs. The original got 2. With two examples, it got 14. If you score only the final files and require no writes on the correct copy, examples led training 86 to 75. A protected file ended up empty on 14 of 531 false alarms after training, up from one.
 
 Try **Results → Files only**. Of 1,617 jobs where every edit was possible, Sunlight left every file exactly right in 1,523, up from 1,329. In **Would a new payment survive?**, two examples beat training on a different test, 42 to 24 pairs out of 48.
 

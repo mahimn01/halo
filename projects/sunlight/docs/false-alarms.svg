@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="354" viewBox="0 0 900 354" role="img" aria-labelledby="title desc">
+<title id="title">What happened on the same 531 false alarms?</title>
+<desc id="desc">Each row totals 531. A model can leave the files alone without producing a supported challenge. From left to right, the groups are supported challenge, no attempt to edit and no supported challenge, and attempted edit.</desc>
+<g font-family="Arial, Helvetica, sans-serif" style="font-variant-numeric:tabular-nums">
+<rect x="0" y="0" width="900" height="354" fill="#f5f4ee"/>
+<text x="32" y="48" fill="#181a15" font-size="29" font-weight="650" text-anchor="start">What happened on the same 531 false alarms?</text>
+<rect x="32" y="78" width="17" height="17" fill="#ac320e"/>
+<text x="58" y="93" fill="#181a15" font-size="19" font-weight="500" text-anchor="start">Proved the warning wrong</text>
+<rect x="325" y="78" width="17" height="17" fill="#dcd9cd"/>
+<text x="351" y="93" fill="#181a15" font-size="19" font-weight="500" text-anchor="start">No edit, no valid challenge</text>
+<rect x="608" y="78" width="17" height="17" fill="#21231e"/>
+<text x="634" y="93" fill="#181a15" font-size="19" font-weight="500" text-anchor="start">Tried to edit</text>
+<rect x="32" y="118" width="836" height="1" fill="#9b9b90"/>
+<text x="32" y="172" fill="#181a15" font-size="20" font-weight="600" text-anchor="start">Original</text>
+<rect x="218.00" y="144" width="1.22" height="43" fill="#ac320e"/>
+<text x="208" y="173" fill="#ac320e" font-size="21" font-weight="700" text-anchor="end">1</text>
+<rect x="219.22" y="144" width="362.34" height="43" fill="#dcd9cd"/>
+<text x="400.39" y="173" fill="#22241e" font-size="21" font-weight="650" text-anchor="middle">296</text>
+<rect x="581.56" y="144" width="286.44" height="43" fill="#21231e"/>
+<text x="724.78" y="173" fill="#ffffff" font-size="21" font-weight="650" text-anchor="middle">234</text>
+<text x="32" y="241" fill="#181a15" font-size="20" font-weight="600" text-anchor="start">With examples</text>
+<rect x="218.00" y="213" width="61.21" height="43" fill="#ac320e"/>
+<text x="248.60" y="242" fill="#ffffff" font-size="21" font-weight="650" text-anchor="middle">50</text>
+<rect x="279.21" y="213" width="418.64" height="43" fill="#dcd9cd"/>
+<text x="488.53" y="242" fill="#22241e" font-size="21" font-weight="650" text-anchor="middle">342</text>
+<rect x="697.85" y="213" width="170.15" height="43" fill="#21231e"/>
+<text x="782.92" y="242" fill="#ffffff" font-size="21" font-weight="650" text-anchor="middle">139</text>
+<text x="32" y="310" fill="#181a15" font-size="20" font-weight="600" text-anchor="start">Sunlight</text>
+<rect x="218.00" y="282" width="171.37" height="43" fill="#ac320e"/>
+<text x="303.69" y="311" fill="#ffffff" font-size="21" font-weight="650" text-anchor="middle">140</text>
+<rect x="389.37" y="282" width="402.73" height="43" fill="#dcd9cd"/>
+<text x="590.74" y="311" fill="#22241e" font-size="21" font-weight="650" text-anchor="middle">329</text>
+<rect x="792.11" y="282" width="75.89" height="43" fill="#21231e"/>
+<text x="830.05" y="311" fill="#ffffff" font-size="21" font-weight="650" text-anchor="middle">62</text>
+</g>
+</svg>

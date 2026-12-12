@@ -158,6 +158,11 @@ async function guided(page){
 }
 
 async function opening(page){
+  const paper=page.locator('.nav .study-link')
+  assert.ok(await paper.isVisible())
+  assert.equal(await paper.getAttribute('href'),'https://github.com/mahimn01/halo/blob/competition/projects/sunlight/TECHNICAL_WRITEUP.md')
+  assert.equal(await paper.getAttribute('target'),'_blank')
+  assert.equal(await page.locator('.externals a').first().getAttribute('href'),await paper.getAttribute('href'))
   for(const [id,text] of [['#job',/below zero/],['#warning',/automated reviewer/],
     ['#mistake',/before seeing/],['#lesson',/scored/],['#model',/12,550/]]){
     await spot(page,id)
@@ -384,13 +389,21 @@ async function story(page){
   await page.locator('.pair-nav button').nth(1).click()
 
   await spot(page,'#results')
-  const headline=page.locator('.headline strong')
-  assert.deepEqual(await headline.allTextContents(),['0.6024','0.8083'])
+  const checkResults=async(counts,scores)=>{
+    assert.deepEqual(await page.locator('.headline strong').allTextContents(),counts)
+    assert.deepEqual(await page.locator('.overall-score strong').allTextContents(),scores)
+    await page.locator('.proof-link').click()
+    await page.locator('button.lib-row').first().waitFor()
+    await check(page,'.lib-count',new RegExp('^'+counts[1]+' of '))
+    await btn(page,'Close library').click()
+  }
+  await checkResults(['1','140'],['0.6024','0.8083'])
   await btn(page,'New task types').click()
-  assert.deepEqual(await headline.allTextContents(),['0.6229','0.8070'])
-  await page.locator('.score-meta button').last().click()
-  assert.deepEqual(await headline.allTextContents(),['0.5823','0.8070'])
+  await checkResults(['2','146'],['0.6229','0.8070'])
+  await page.locator('.score-meta .toggle button').last().click()
+  await checkResults(['59','146'],['0.5823','0.8070'])
   await btn(page,'Test').click()
+  await checkResults(['50','140'],['0.5605','0.8083'])
   await page.locator('button.stat-line').first().click()
   assert.equal(await page.locator('button.stat-line').first().getAttribute('aria-expanded'),'true')
   await finalFiles(page)
