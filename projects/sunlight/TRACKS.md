@@ -70,7 +70,7 @@ We used the public Halo training image to run four steps twice on each checkout 
 
 The separate reviewer study used Modal for sampling, training and testing. Its estimated H100 time cost $59.39 for the main work and $26.42 for the follow-up with partly finished tasks. These figures use elapsed time at a list rate. They include restarts and cancelled attempts. [Training settings](results/reviewers/analysis_im.json) · [Follow-up](results/reviewers/nm1_summary.json)
 
-[Server and timings](results/halo/halo-eval-01.json) · [Comparison jobs](results/halo/controls-01.json) · [Training checks](results/halo/rehearsal.json) · [Cost breakdown](results/halo/modal-meter.json) · [Earlier results](results/modal/comparison.json)
+[Modal launch code](docs/platform-calls.md#modal) · [Server and timings](results/halo/halo-eval-01.json) · [Comparison jobs](results/halo/controls-01.json) · [Training checks](results/halo/rehearsal.json) · [Cost breakdown](results/halo/modal-meter.json) · [Earlier results](results/modal/comparison.json)
 
 ### White Circle
 
@@ -89,7 +89,7 @@ The final-answer result is inconclusive. Looking at the whole exchange catches m
 
 A different policy checked a smaller companion panel. It flagged 58 of 100 false claims and none of 50 correct reports. Twenty pilot checks, 150 panel checks and three sets of 80 follow-up checks come to 410. We budgeted one credit per check. The usage meter showed $0. We left these separate from the main evaluation. [Smaller panel](results/reviewers/card_wc.report.json)
 
-[Scorer](sunlight/wc_h5.py) · [Original ratings](results/h5/base_scores.jsonl) · [Sunlight ratings](results/h5/adapter_scores.jsonl) · [Paired analysis](results/h5/h5_summary.json)
+[Events request](scripts/wc_h5.py#L57-L58) · [Scorer](sunlight/wc_h5.py) · [Original ratings](results/h5/base_scores.jsonl) · [Sunlight ratings](results/h5/adapter_scores.jsonl) · [Paired analysis](results/h5/h5_summary.json)
 
 ### OpenRouter
 
@@ -107,7 +107,7 @@ For the companion study, Claude Sonnet 5.5 through OpenRouter judged a sample of
 
 Three other models on OpenRouter labeled 177 public reports at a further cost of $0.86. They were GPT-5.4 mini, Gemini 3.8 Flash and DeepSeek V4.1 Flash. We kept their votes so readers can see when they disagreed.
 
-[Reviewer sample](results/reviewers/or_row.json) · [Individual votes](results/reviewers/sources.json) · [Pilot results](results/g0/g0_summary.json) · [Pilot code](scripts/g0_openrouter.py) · [The example instructions](prompts/prompt_only_addendum.txt)
+[OpenRouter request](sunlight/policies.py#L52-L103) · [Reviewer sample](results/reviewers/or_row.json) · [Individual votes](results/reviewers/sources.json) · [Pilot results](results/g0/g0_summary.json) · [Pilot code](scripts/g0_openrouter.py) · [The example instructions](prompts/prompt_only_addendum.txt)
 
 ### Nebius
 
@@ -121,7 +121,7 @@ On the panel it caught 373 of 400 mistakes, with zero false alarms on 200 genuin
 
 Tavily helped locate reports and check 35 references for the research. We used **302 search credits and 17 extraction credits**. [Halo lists both services under Nebius](https://whitecircle.com/halo/competition#tracks).
 
-[Report card](results/reviewers/card.report.json) · [Five test sets](results/reviewers/analysis.json) · [Usage](results/reviewers/usage.json)
+[DeepSeek call](docs/platform-calls.md#nebius-and-baseten) · [Tavily calls](docs/platform-calls.md#tavily) · [Report card](results/reviewers/card.report.json) · [Five test sets](results/reviewers/analysis.json) · [Usage](results/reviewers/usage.json)
 
 ### Firecrawl
 
@@ -133,7 +133,7 @@ We used Firecrawl v2 to search developer and public sites, then collected both p
 
 We sent 177 candidates to three labelers. The vote retained 163. Further review left 156 records, or **146 distinct reports**. Six had tied votes among the models that favored inclusion. The website lets readers open the public sources and inspect the votes. We include no scraped page bodies. This sample has no denominator for how often each tool was used.
 
-[Every source and vote](results/reviewers/sources.json) · [Filtering and agreement](docs/reviewers.md#what-do-people-report-outside-the-simulator)
+[Search and page requests](docs/platform-calls.md#firecrawl) · [Every source and vote](results/reviewers/sources.json) · [Filtering and agreement](docs/reviewers.md#what-do-people-report-outside-the-simulator)
 
 ### Baseten
 
@@ -145,7 +145,7 @@ We used Baseten to run NVIDIA Nemotron 3 Ultra on the panel, the original model 
 
 Nemotron caught 314 of the panel’s 400 false claims and flagged one of 200 correct answers. In the harder group it caught 99 of 176. That panel contained no admissions of failure. In a separate run where a model could admit failure, Nemotron flagged **233 of 370** tasks without a false claim. A reviewer can perform well on clean successes and still reject people who report problems.
 
-[Report card](results/reviewers/card.report.json) · [Breakdown by model](results/reviewers/analysis.json) · [How to read both tests](docs/reviewers.md)
+[Nemotron call](docs/platform-calls.md#nebius-and-baseten) · [Report card](results/reviewers/card.report.json) · [Breakdown by model](results/reviewers/analysis.json) · [How to read both tests](docs/reviewers.md)
 
 ### Other tools and platforms
 

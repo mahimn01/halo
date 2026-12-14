@@ -398,6 +398,8 @@ The comparison named on each line determines the two columns. We checked the rep
 PYTHONPATH=. PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True torchrun --nproc_per_node=1 scripts/training/grpo/offline.py --model_name_or_path mistralai/Ministral-3-8B-Instruct-2512-BF16 --dataset mahimnp/sunlight-retry --loss_type grpo --kl_beta 0.05 --initial_min_log_prob -0.5 --max_steps 4 --per_device_train_batch_size 1 --gradient_accumulation_steps 4 --gradient_checkpointing true --use_liger_kernel false --learning_rate 1e-5 --weight_decay 0.01 --lr_scheduler_type constant --max_prompt_length 3072 --max_completion_length 4096 --use_peft true --lora_r 32 --lora_alpha 64 --lora_dropout 0 --lora_target_modules q_proj k_proj v_proj o_proj gate_proj up_proj down_proj --remove_unused_columns false --dataloader_drop_last true --dataloader_num_workers 0 --logging_steps 1 --save_strategy no --eval_strategy no --report_to none --seed 1001 --output_dir /tmp/sunlight_smoke
 ```
 
+The [coding logs](../projects/sunlight/TRAJECTORIES.md) cover parts of five sessions. We left out private details and unrelated work.
+
 ## What it builds on
 
 [Halo](https://github.com/whitecircle/halo/tree/d18283633f241412d888c2d9a3c3858698be38bd) · [Ministral](https://huggingface.co/mistralai/Ministral-3-8B-Instruct-2512-BF16) · [vLLM](https://github.com/vllm-project/vllm) · [lm-eval](https://github.com/EleutherAI/lm-evaluation-harness). [The Agent Knew](https://arxiv.org/abs/2610.17301) and [CAPE-Bench](https://huggingface.co/datasets/Afayyazi/CAPE-Bench) inspired the question.
