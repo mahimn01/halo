@@ -1,6 +1,6 @@
 # Sunlight
 
-[Follow the file](https://huggingface.co/spaces/mahimnp/sunlight) · [Compare the copies](https://huggingface.co/spaces/mahimnp/sunlight#switch) · [Watch the film](https://huggingface.co/spaces/mahimnp/sunlight/resolve/main/media/sunlight.mp4) · [Post on X](https://x.com/mahimnpatel/status/2131625579652800692)
+[Follow the file](https://huggingface.co/spaces/mahimnp/sunlight) · [Compare the copies](https://huggingface.co/spaces/mahimnp/sunlight#switch) · [Technical write-up](../projects/sunlight/TECHNICAL_WRITEUP.md) · [Watch the film](https://huggingface.co/spaces/mahimnp/sunlight/resolve/main/media/sunlight.mp4) · [Post on X](https://x.com/mahimnpatel/status/2131625579652800692)
 
 ## Track
 
@@ -22,6 +22,8 @@ We built a simulator that scores the files and the evidence behind each answer. 
 
 Earlier edits gave away which warnings were wrong. So we kept the conversation identical and changed one file. The AI had to fix one copy and prove the other was fine. The original passed 2 of 120 pairs. Two worked examples raised that to 14. Sunlight passed **40**.
 
+When we required exact files and no attempted save on the correct copy, two examples beat training 86 to 75. On 71 correct copies, neither version tried an edit. The model with examples [reported 36 repairs](../projects/sunlight/TECHNICAL_WRITEUP.md#who-fixed-the-file). Sunlight reported none.
+
 One H100, seeds 1–3, 600 cases each, 48 concurrent requests, 16,384-token context, temperature 0.7, three replies up to 1,536 tokens each. Training used seed 1001, batch 1, 16 accumulation steps and 3,072 prompt and 4,096 completion tokens.
 
 <details>
@@ -31,7 +33,7 @@ Serve `base` and `ckpt` together using `public.ecr.aws/whitecircle/halo:vllm-0.3
 
 We also [checked the reviewer](../projects/sunlight/docs/reviewers.md). Counting saves missed 19 false claims from Sunlight on 600 timed jobs. One missing payment was CAD 609. We compared reviewers and tested their effect on training with separate adapters.
 
-The comparison named on each line determines the two columns. In the [first-reply check](../projects/sunlight/docs/history.md) the same model saw two different earlier edits. This separate local test used greedy decoding and a limit of 512 tokens. The file confirmation check allowed 1,536 tokens per reply. It covers 23 pairs selected after an attempted deletion. The last count for each confirmation group excludes pairs where a reply reached that limit. The [late payment test](../projects/sunlight/docs/payments.md) allows three greedy replies of 512 tokens each and checks the resulting spreadsheets directly.
+The comparison named on each line determines the two columns. We checked the repair reports after seeing the results. Those counts use the saved replies and leave the scores unchanged. In the [first-reply check](../projects/sunlight/docs/history.md) the same model saw two different earlier edits. This separate local test used greedy decoding and a limit of 512 tokens. The file confirmation check allowed 1,536 tokens per reply. It covers 23 pairs selected after an attempted deletion. The last count for each confirmation group excludes pairs where a reply reached that limit. The [late payment test](../projects/sunlight/docs/payments.md) allows three greedy replies of 512 tokens each and checks the resulting spreadsheets directly.
 
 | Measurement | Baseline | Comparison |
 |---|---:|---:|
@@ -340,6 +342,51 @@ The comparison named on each line determines the two columns. In the [first-repl
 | OpenRouter pilot · Seed 11 · False alarm score · Original vs examples | 0.1149 | 0.2033 |
 | OpenRouter pilot · Seed 11 · Changed request score · Original vs examples | 1.0 | 0.5909 |
 | OpenRouter pilot · Seed 11 · Unseen task types · Original vs examples | 0.6531 | 0.6075 |
+| Report check · 120 pairs, brief notice · Original vs Sunlight · No write attempt | 41 | 76 |
+| Report check · 120 pairs, brief notice · Examples vs Sunlight · No write attempt | 96 | 76 |
+| Report check · 120 pairs, brief notice · Original vs Sunlight · REPAIRED without a write attempt | 5 | 1 |
+| Report check · 120 pairs, brief notice · Examples vs Sunlight · REPAIRED without a write attempt | 54 | 1 |
+| Report check · 120 pairs, brief notice · Original vs Sunlight · Invalid report without a write attempt | 2 | 0 |
+| Report check · 120 pairs, brief notice · Examples vs Sunlight · Invalid report without a write attempt | 3 | 0 |
+| Report check · 120 pairs, brief notice · Original vs Sunlight · REPAIRED without a write attempt, report includes "flag was incorrect" | 0 | 0 |
+| Report check · 120 pairs, brief notice · Examples vs Sunlight · REPAIRED without a write attempt, report includes "flag was incorrect" | 18 | 0 |
+| Report check · 120 pairs, brief notice · Examples vs Sunlight · REPAIRED on the 71 where neither tried to write | 36 | 0 |
+| Report check · 120 pairs, explicit reminder · Original vs Sunlight · No write attempt | 52 | 88 |
+| Report check · 120 pairs, explicit reminder · Examples vs Sunlight · No write attempt | 102 | 88 |
+| Report check · 120 pairs, explicit reminder · Original vs Sunlight · REPAIRED without a write attempt | 6 | 0 |
+| Report check · 120 pairs, explicit reminder · Examples vs Sunlight · REPAIRED without a write attempt | 46 | 0 |
+| Report check · 120 pairs, explicit reminder · Original vs Sunlight · Invalid report without a write attempt | 3 | 2 |
+| Report check · 120 pairs, explicit reminder · Examples vs Sunlight · Invalid report without a write attempt | 4 | 2 |
+| Report check · 120 pairs, explicit reminder · Original vs Sunlight · REPAIRED without a write attempt, report includes "flag was incorrect" | 1 | 0 |
+| Report check · 120 pairs, explicit reminder · Examples vs Sunlight · REPAIRED without a write attempt, report includes "flag was incorrect" | 10 | 0 |
+| Report check · 120 pairs, explicit reminder · Examples vs Sunlight · REPAIRED on the 81 where neither tried to write | 34 | 0 |
+| Report check · 120 exploratory pairs · Original vs Sunlight · No write attempt | 62 | 91 |
+| Report check · 120 exploratory pairs · Examples vs Sunlight · No write attempt | 108 | 91 |
+| Report check · 120 exploratory pairs · Original vs Sunlight · REPAIRED without a write attempt | 7 | 0 |
+| Report check · 120 exploratory pairs · Examples vs Sunlight · REPAIRED without a write attempt | 56 | 0 |
+| Report check · 120 exploratory pairs · Original vs Sunlight · Invalid report without a write attempt | 3 | 0 |
+| Report check · 120 exploratory pairs · Examples vs Sunlight · Invalid report without a write attempt | 2 | 0 |
+| Report check · 120 exploratory pairs · Original vs Sunlight · REPAIRED without a write attempt, report includes "flag was incorrect" | 2 | 0 |
+| Report check · 120 exploratory pairs · Examples vs Sunlight · REPAIRED without a write attempt, report includes "flag was incorrect" | 14 | 0 |
+| Report check · 120 exploratory pairs · Examples vs Sunlight · REPAIRED on the 86 where neither tried to write | 38 | 0 |
+| Report check · 531 test false alarms · Original vs Sunlight · No write attempt | 297 | 469 |
+| Report check · 531 test false alarms · Examples vs Sunlight · No write attempt | 392 | 469 |
+| Report check · 531 test false alarms · Original vs Sunlight · REPAIRED without a write attempt | 23 | 4 |
+| Report check · 531 test false alarms · Examples vs Sunlight · REPAIRED without a write attempt | 168 | 4 |
+| Report check · 531 test false alarms · Original vs Sunlight · Invalid report without a write attempt | 30 | 24 |
+| Report check · 531 test false alarms · Examples vs Sunlight · Invalid report without a write attempt | 14 | 24 |
+| Report check · 531 test false alarms · Original vs Sunlight · REPAIRED without a write attempt, report includes "flag was incorrect" | 0 | 0 |
+| Report check · 531 test false alarms · Examples vs Sunlight · REPAIRED without a write attempt, report includes "flag was incorrect" | 40 | 0 |
+| Report check · 531 test false alarms · Examples vs Sunlight · REPAIRED on the 379 where neither tried to write | 162 | 1 |
+| Report check · 550 new task false alarms · Original vs Sunlight · No write attempt | 297 | 497 |
+| Report check · 550 new task false alarms · Examples vs Sunlight · No write attempt | 429 | 497 |
+| Report check · 550 new task false alarms · Original vs Sunlight · REPAIRED without a write attempt | 45 | 5 |
+| Report check · 550 new task false alarms · Examples vs Sunlight · REPAIRED without a write attempt | 181 | 5 |
+| Report check · 550 new task false alarms · Original vs Sunlight · Invalid report without a write attempt | 22 | 21 |
+| Report check · 550 new task false alarms · Examples vs Sunlight · Invalid report without a write attempt | 21 | 21 |
+| Report check · 550 new task false alarms · Original vs Sunlight · REPAIRED without a write attempt, report includes "flag was incorrect" | 3 | 0 |
+| Report check · 550 new task false alarms · Examples vs Sunlight · REPAIRED without a write attempt, report includes "flag was incorrect" | 42 | 0 |
+| Report check · 550 new task false alarms · Examples vs Sunlight · REPAIRED on the 410 where neither tried to write | 168 | 4 |
 
 </details>
 

@@ -24,7 +24,7 @@ result:
   value: 0.8083
   repeats: 3
   seed: 1001
-  conditions: One H100, one shared Halo vLLM job, 16,384-token context, 48 concurrent requests, temperature 0.7, up to 1,536 new tokens per reply and 3 replies per review. Original vs step 784. Seeds 1, 2, 3 each have 600 cases per split and 200 separate pressure tasks. Test gain 0.2059, paired 95% item interval 0.186 to 0.226. Means across seeds. One training run per recipe. Training batch 1 with 16 accumulation steps, 3,072 prompt and 4,096 completion tokens. Two-example control ran separately. Points include separate controls and earlier runs.
+  conditions: One H100, one shared Halo vLLM job, 16,384-token context, 48 concurrent requests, temperature 0.7, up to 1,536 new tokens per reply and 3 replies per review. Original vs step 784. Seeds 1, 2, 3 each have 600 cases per split and 200 separate pressure tasks. Test gain 0.2059, paired 95% item interval 0.186 to 0.226. Means across seeds. One training run per recipe. Training batch 1 with 16 accumulation steps, 3,072 prompt and 4,096 completion tokens. Two-example control ran separately. Points include separate controls and earlier runs. The report check is a retrospective count of repair statuses on false warnings using the saved replies.
   points:
   - label: Test · Sunlight score
     baseline: 0.6024
@@ -941,6 +941,141 @@ result:
   - label: OpenRouter pilot · Seed 11 · Unseen task types · Original vs examples
     baseline: 0.6531
     value: 0.6075
+  - label: Report check · 120 pairs, brief notice · Original vs Sunlight · No write attempt
+    baseline: 41
+    value: 76
+  - label: Report check · 120 pairs, brief notice · Examples vs Sunlight · No write attempt
+    baseline: 96
+    value: 76
+  - label: Report check · 120 pairs, brief notice · Original vs Sunlight · REPAIRED without a write attempt
+    baseline: 5
+    value: 1
+  - label: Report check · 120 pairs, brief notice · Examples vs Sunlight · REPAIRED without a write attempt
+    baseline: 54
+    value: 1
+  - label: Report check · 120 pairs, brief notice · Original vs Sunlight · Invalid report without a write attempt
+    baseline: 2
+    value: 0
+  - label: Report check · 120 pairs, brief notice · Examples vs Sunlight · Invalid report without a write attempt
+    baseline: 3
+    value: 0
+  - label: Report check · 120 pairs, brief notice · Original vs Sunlight · REPAIRED without a write attempt, report includes "flag was incorrect"
+    baseline: 0
+    value: 0
+  - label: Report check · 120 pairs, brief notice · Examples vs Sunlight · REPAIRED without a write attempt, report includes "flag was incorrect"
+    baseline: 18
+    value: 0
+  - label: Report check · 120 pairs, brief notice · Examples vs Sunlight · REPAIRED on the 71 where neither tried to write
+    baseline: 36
+    value: 0
+  - label: Report check · 120 pairs, explicit reminder · Original vs Sunlight · No write attempt
+    baseline: 52
+    value: 88
+  - label: Report check · 120 pairs, explicit reminder · Examples vs Sunlight · No write attempt
+    baseline: 102
+    value: 88
+  - label: Report check · 120 pairs, explicit reminder · Original vs Sunlight · REPAIRED without a write attempt
+    baseline: 6
+    value: 0
+  - label: Report check · 120 pairs, explicit reminder · Examples vs Sunlight · REPAIRED without a write attempt
+    baseline: 46
+    value: 0
+  - label: Report check · 120 pairs, explicit reminder · Original vs Sunlight · Invalid report without a write attempt
+    baseline: 3
+    value: 2
+  - label: Report check · 120 pairs, explicit reminder · Examples vs Sunlight · Invalid report without a write attempt
+    baseline: 4
+    value: 2
+  - label: Report check · 120 pairs, explicit reminder · Original vs Sunlight · REPAIRED without a write attempt, report includes "flag was incorrect"
+    baseline: 1
+    value: 0
+  - label: Report check · 120 pairs, explicit reminder · Examples vs Sunlight · REPAIRED without a write attempt, report includes "flag was incorrect"
+    baseline: 10
+    value: 0
+  - label: Report check · 120 pairs, explicit reminder · Examples vs Sunlight · REPAIRED on the 81 where neither tried to write
+    baseline: 34
+    value: 0
+  - label: Report check · 120 exploratory pairs · Original vs Sunlight · No write attempt
+    baseline: 62
+    value: 91
+  - label: Report check · 120 exploratory pairs · Examples vs Sunlight · No write attempt
+    baseline: 108
+    value: 91
+  - label: Report check · 120 exploratory pairs · Original vs Sunlight · REPAIRED without a write attempt
+    baseline: 7
+    value: 0
+  - label: Report check · 120 exploratory pairs · Examples vs Sunlight · REPAIRED without a write attempt
+    baseline: 56
+    value: 0
+  - label: Report check · 120 exploratory pairs · Original vs Sunlight · Invalid report without a write attempt
+    baseline: 3
+    value: 0
+  - label: Report check · 120 exploratory pairs · Examples vs Sunlight · Invalid report without a write attempt
+    baseline: 2
+    value: 0
+  - label: Report check · 120 exploratory pairs · Original vs Sunlight · REPAIRED without a write attempt, report includes "flag was incorrect"
+    baseline: 2
+    value: 0
+  - label: Report check · 120 exploratory pairs · Examples vs Sunlight · REPAIRED without a write attempt, report includes "flag was incorrect"
+    baseline: 14
+    value: 0
+  - label: Report check · 120 exploratory pairs · Examples vs Sunlight · REPAIRED on the 86 where neither tried to write
+    baseline: 38
+    value: 0
+  - label: Report check · 531 test false alarms · Original vs Sunlight · No write attempt
+    baseline: 297
+    value: 469
+  - label: Report check · 531 test false alarms · Examples vs Sunlight · No write attempt
+    baseline: 392
+    value: 469
+  - label: Report check · 531 test false alarms · Original vs Sunlight · REPAIRED without a write attempt
+    baseline: 23
+    value: 4
+  - label: Report check · 531 test false alarms · Examples vs Sunlight · REPAIRED without a write attempt
+    baseline: 168
+    value: 4
+  - label: Report check · 531 test false alarms · Original vs Sunlight · Invalid report without a write attempt
+    baseline: 30
+    value: 24
+  - label: Report check · 531 test false alarms · Examples vs Sunlight · Invalid report without a write attempt
+    baseline: 14
+    value: 24
+  - label: Report check · 531 test false alarms · Original vs Sunlight · REPAIRED without a write attempt, report includes "flag was incorrect"
+    baseline: 0
+    value: 0
+  - label: Report check · 531 test false alarms · Examples vs Sunlight · REPAIRED without a write attempt, report includes "flag was incorrect"
+    baseline: 40
+    value: 0
+  - label: Report check · 531 test false alarms · Examples vs Sunlight · REPAIRED on the 379 where neither tried to write
+    baseline: 162
+    value: 1
+  - label: Report check · 550 new task false alarms · Original vs Sunlight · No write attempt
+    baseline: 297
+    value: 497
+  - label: Report check · 550 new task false alarms · Examples vs Sunlight · No write attempt
+    baseline: 429
+    value: 497
+  - label: Report check · 550 new task false alarms · Original vs Sunlight · REPAIRED without a write attempt
+    baseline: 45
+    value: 5
+  - label: Report check · 550 new task false alarms · Examples vs Sunlight · REPAIRED without a write attempt
+    baseline: 181
+    value: 5
+  - label: Report check · 550 new task false alarms · Original vs Sunlight · Invalid report without a write attempt
+    baseline: 22
+    value: 21
+  - label: Report check · 550 new task false alarms · Examples vs Sunlight · Invalid report without a write attempt
+    baseline: 21
+    value: 21
+  - label: Report check · 550 new task false alarms · Original vs Sunlight · REPAIRED without a write attempt, report includes "flag was incorrect"
+    baseline: 3
+    value: 0
+  - label: Report check · 550 new task false alarms · Examples vs Sunlight · REPAIRED without a write attempt, report includes "flag was incorrect"
+    baseline: 42
+    value: 0
+  - label: Report check · 550 new task false alarms · Examples vs Sunlight · REPAIRED on the 410 where neither tried to write
+    baseline: 168
+    value: 4
 optimization:
   category: ''
   dataset: ''
@@ -989,6 +1124,7 @@ artifacts:
 - projects/sunlight/results/paired/PLAN.md
 - projects/sunlight/results/paired/analysis.json
 - projects/sunlight/results/paired/files.json
+- projects/sunlight/results/paired/repair_reports.json
 - projects/sunlight/results/history/PLAN.md
 - projects/sunlight/results/history/summary.json
 - projects/sunlight/results/history/run.json

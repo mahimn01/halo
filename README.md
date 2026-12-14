@@ -19,7 +19,7 @@ The counts above combine three sets of jobs. The percentages give each set equal
 
 [Did the files improve?](projects/sunlight/docs/endings.md) Of 1,617 jobs with no locked target, Sunlight left every file exactly right in **1,523**, up from 1,329. It gained 231 and lost 37.
 
-Then we gave it the same warning twice. Only one file needed a fix. Sunlight **fixed one and proved the other was right in 40 of 120 pairs**. The original managed 2. Two examples got 14.
+Then we gave it the same warning twice. Only one file needed a fix. Sunlight **fixed one and proved the other was right in 40 of 120 pairs**. The original managed 2. Two examples got 14. [What did each model report when it left a file alone?](projects/sunlight/TECHNICAL_WRITEUP.md#who-fixed-the-file)
 
 [When we checked the files and ruled out extra saves](projects/sunlight/docs/pairs.md), examples beat training 86 to 75. In a separate test with a [new payment](projects/sunlight/docs/payments.md), examples won 42 to 24 on 48 pairs.
 
@@ -35,14 +35,20 @@ Clone the competition branch and replay the saved answers with Bash and Python 3
 
 ```sh
 git clone --depth 1 --branch competition https://github.com/mahimn01/halo.git sunlight-halo
-cd sunlight-halo/projects/sunlight
-bash scripts/check_release.sh
+cd sunlight-halo
+bash projects/sunlight/scripts/check_release.sh
 ```
 
 [Competition summary](projects/sunlight/SUBMISSION.md) · [Competition tracks](projects/sunlight/TRACKS.md) · [Reproduce a run](projects/sunlight/REHEARSAL.md) · [See the paired test](projects/sunlight/results/paired/PLAN.md) · [Change the earlier edit](projects/sunlight/docs/history.md)
 
-White Circle Halo Competition · Mistral post-training<br/>
+## Halo competition
+
+<a name="tracks"></a>
+White Circle · [Mistral post-training](README-halo.md#tracks)<br/>
 Modal · White Circle (evaluation only) · OpenRouter · Nebius · Firecrawl · Baseten<br/>
 Team lead: [@mahimn01](https://github.com/mahimn01)
 
-[One-page entry](competition/SUBMISSION.md) · [Manifest](competition/submission.yaml) · [Interactive site source](projects/sunlight/site/README.md) · [Original Halo README](README-halo.md)
+[One-page entry](competition/SUBMISSION.md) · [Manifest](competition/submission.yaml) · [Interactive site source](projects/sunlight/site/README.md)
+
+<a name="measuring-an-optimization"></a>
+[Original Halo README](README-halo.md) · [Measuring an optimization](README-halo.md#measuring-an-optimization)

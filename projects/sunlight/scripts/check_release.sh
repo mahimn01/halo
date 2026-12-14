@@ -8,6 +8,7 @@ python3 scripts/replay_pairs.py
 python3 scripts/audit_evaluation.py
 python3 scripts/audit_endings.py
 python3 scripts/audit_pairs.py
+python3 scripts/audit_repair_reports.py
 python3 scripts/audit_writes.py
 python3 scripts/audit_confirmation.py
 python3 scripts/audit_pressure.py

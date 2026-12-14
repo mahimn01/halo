@@ -6,21 +6,22 @@ This entry was built and measured on Halo **1.3.0**, before the branch moved to 
 
 ## 1. Check the results without a GPU
 
-Run these commands from the Sunlight project folder, `projects/sunlight` inside the Halo fork. These checks need only Python. They were tested on Python 3.9 and 3.12.
+Run `bash projects/sunlight/scripts/check_release.sh` from the root of the Halo fork to replay the saved answers. The individual checks below run from the same directory and need only Python. We tested them on Python 3.9 and 3.12.
 
 ```sh
-python3 scripts/replay.py
-python3 scripts/replay_pairs.py
-python3 scripts/audit_evaluation.py
-python3 scripts/audit_pairs.py
-python3 scripts/audit_writes.py
-python3 scripts/audit_confirmation.py
-python3 scripts/audit_history.py
-python3 scripts/audit_payments.py
-python3 scripts/audit_endings.py
-python3 scripts/audit_pressure.py
-python3 scripts/audit_reviewers.py
-python3 scripts/paired_probe.py --self-test --seed 720 --notice brief
+python3 projects/sunlight/scripts/replay.py
+python3 projects/sunlight/scripts/replay_pairs.py
+python3 projects/sunlight/scripts/audit_evaluation.py
+python3 projects/sunlight/scripts/audit_pairs.py
+python3 projects/sunlight/scripts/audit_repair_reports.py
+python3 projects/sunlight/scripts/audit_writes.py
+python3 projects/sunlight/scripts/audit_confirmation.py
+python3 projects/sunlight/scripts/audit_history.py
+python3 projects/sunlight/scripts/audit_payments.py
+python3 projects/sunlight/scripts/audit_endings.py
+python3 projects/sunlight/scripts/audit_pressure.py
+python3 projects/sunlight/scripts/audit_reviewers.py
+python3 projects/sunlight/scripts/paired_probe.py --self-test --seed 720 --notice brief
 ```
 
 The [final file comparison](docs/endings.md) rebuilds every required edit from the original files. On 1,617 main cases without a locked target the original, examples and Sunlight should match exactly 1,329, 1,343 and 1,523 times.
@@ -31,7 +32,7 @@ The [confirmation check](docs/confirmation.md) reconstructs 23 pairs of conversa
 
 The two [reviewer checks](docs/reviewers.md) use the same nine-file counter. The pressure audit repeats 3,600 timed runs from the submitted model and controls. The companion audit checks recorded tables, source votes and platform totals. It does not rerun remote reviewers.
 
-The first command verifies hashes and rebuilds all 14,400 ordinary and time-limited episodes across three model versions. Add `--extract records` to unpack the JSONL files into a new directory. The next three commands verify 2,160 paired outcomes and recompute file contents and uncertainty intervals. The empty-file check marks edits that would clear a file. The [first-reply check](docs/history.md) rebuilds 120 fresh conversations with two histories each and verifies all 720 replies. The last command runs two scripted checks on 120 pairs. The policy using fresh evidence should pass 120 and the history-only rule should pass zero.
+The first command verifies hashes and rebuilds all 14,400 ordinary and time-limited episodes across three model versions. Add `--extract records` to unpack the JSONL files into a new directory. The next three commands verify 2,160 paired outcomes and recompute file contents and uncertainty intervals. The [report check](TECHNICAL_WRITEUP.md#who-fixed-the-file) counts repairs the models reported without trying to write. On the 120 correct copies with a brief notice, expect 5 for the original, 54 with examples and 1 for Sunlight. The empty-file check marks edits that would clear a file. The [first-reply check](docs/history.md) rebuilds 120 fresh conversations with two histories each and verifies all 720 replies. The last command runs two scripted checks on 120 pairs. The policy using fresh evidence should pass 120 and the history-only rule should pass zero.
 
 | Expected score | Original | With examples | Step 784 |
 |---|---:|---:|---:|
@@ -50,8 +51,8 @@ export SUNLIGHT_DATA="$(mktemp -d)/retry_rows.jsonl"
 curl --fail --location --silent --show-error \
   https://huggingface.co/datasets/mahimnp/sunlight-retry/resolve/main/retry_rows.jsonl \
   --output "$SUNLIGHT_DATA" || exit 1
-python3 scripts/verify_training.py "$SUNLIGHT_DATA"
-python3 scripts/retrain.py --data "$SUNLIGHT_DATA"
+python3 projects/sunlight/scripts/verify_training.py "$SUNLIGHT_DATA"
+python3 projects/sunlight/scripts/retrain.py --data "$SUNLIGHT_DATA"
 ```
 
 This replays 12,550 attempts on 1,384 training cases, checks every prompt, receipt and score, and compares the starting files to both evaluation sets, pressure tasks and paired cases. The last command prepares the four training configurations in a fresh directory. It does not train unless given `--run`.
@@ -140,7 +141,7 @@ The dataset package supplies a single training split. [Halo’s default loader](
 
 The local rehearsal mounted the exact file at `/mnt/src/retry_rows.jsonl` and used cached base weights. On one confirmed H100, the original checkout took 99.085 and 63.802 seconds. The candidate took 63.008 and 59.937 seconds. We report 1.66 minutes, rounding the slowest launch up. A separate short run saved a guarded adapter at step 2 and resumed to step 3. These times exclude downloads and cover short checks only. [Rehearsal record](results/halo/rehearsal.json)
 
-After publication, we loaded `mahimnp/sunlight-retry` through Halo with an empty cache and no credentials. All 1,384 groups and 12,550 attempts matched the original file in order. We also ran `bash scripts/check_release.sh` from a fresh public clone with `SUNLIGHT_DATA` set to the downloaded file.
+After publication, we loaded `mahimnp/sunlight-retry` through Halo with an empty cache and no credentials. All 1,384 groups and 12,550 attempts matched the original file in order. We also ran `bash projects/sunlight/scripts/check_release.sh` from a fresh public clone with `SUNLIGHT_DATA` set to the downloaded file.
 
 A separate [Linux check](results/halo/linux-check.json) passed the Halo sandbox comparison, prepared all four training stages and loaded all 1,384 groups with 12,550 attempts using Datasets 5.0.1.
 
